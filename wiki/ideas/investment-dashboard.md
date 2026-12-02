@@ -3,7 +3,7 @@ type: Idea
 status: exploring
 title: 자산 통합과 투자 학습 앱 구상
 description: 개인용 자산 조회·주식 주문·투자 학습 앱의 목표와 단계별 범위, 사업화 검토 사항
-timestamp: '2026-12-03T00:03:28+09:00'
+timestamp: '2026-12-03T00:39:16+09:00'
 tags: [product-idea, investment, finance, ai, mydata]
 ---
 
@@ -76,6 +76,10 @@ tags: [product-idea, investment, finance, ai, mydata]
 유튜브 공개 영상도 무제한 수집 가능한 자료로 가정하지 않는다. 공식 자막 다운로드 API는 영상 편집 권한을 요구하며 API 정책은 스크래핑을 제한한다. 허락받은 자료, 직접 작성한 설명, 이용 조건이 명확한 자료를 우선한다. [자막 API](https://developers.google.com/youtube/data/reference/rest/v3/captions/download) · [개발자 정책](https://developers.google.com/youtube/terms/developer-policies)
 
 ## 경쟁 서비스에서 얻은 관찰
+
+2026년 12월 3일 [국내외 경쟁 서비스 조사](../research/investment-app-competitors.md)를 추가했다. 국내에서는 더리치·증권플러스·알파스퀘어·뱅크샐러드·핀트·토스, 해외에서는 getquin·Snowball Analytics·Public·TradingView·Simply Wall St·Composer를 비교했다. 자산 조회·실제 주문·AI 설명을 구분하고 공식 안내 기능과 아직 직접 검증하지 않은 항목을 기록했다.
+
+자산 통합·거래·AI라는 조합 자체는 이미 존재한다. 더리치의 매매일지처럼 앞서 제안한 학습·기록 기능도 기존 제품과 겹친다. ‘내가 배운 투자 지식을 보유 자산에 적용하고 근거와 결과를 복기하는 경험’은 후속 검증할 가설이며, 경쟁 부재나 유료 수요가 확인된 차별점은 아니다. 초기 개인용 개발과 개인별 투자자문 제외라는 사용자 방침은 유지한다.
 
 도미노 Google Play 리뷰를 살펴본 대화에서는 자산을 모아보는 편리함과 함께 동기화 지연, 잔고·배당 누락, 오류 복구와 고객지원에 대한 불만이 관찰되었다. 이는 일부 리뷰 작성자의 경험이며 실제 장애 원인을 검증한 결과나 전체 고객의 대표 통계가 아니다. 기능 수보다 데이터 기준 시점과 정확성, 장애 상황 설명이 중요하다는 제품 가설로 활용한다. 이 관찰만으로 통합 조회·거래·학습 기능 조합의 시장 수요가 입증된 것은 아니다. [도미노 Google Play](https://play.google.com/store/apps/details?hl=ko&id=com.favv.neo)
 
