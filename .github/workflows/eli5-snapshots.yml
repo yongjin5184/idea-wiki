@@ -1,0 +1,24 @@
+name: ELI5 스냅샷 동기화 검사
+
+# ELI5 HTML을 고쳤는데 그 장면을 뜬 PNG를 다시 만들지 않으면 실패한다.
+# 해결: node .github/scripts/eli5-snapshots.cjs render 실행 후 PNG와 wiki/assets/snapshots.json 을 함께 커밋.
+on:
+  push:
+    paths:
+      - 'wiki/assets/**'
+      - '.github/scripts/eli5-snapshots.cjs'
+  pull_request:
+    paths:
+      - 'wiki/assets/**'
+      - '.github/scripts/eli5-snapshots.cjs'
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node .github/scripts/eli5-snapshots.cjs check
