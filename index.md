@@ -12,6 +12,8 @@ okf_version: "0.1"
 
 ## 조사
 
+* [RE:Startup한성 멘토 공개 경력과 조 선택 검토](wiki/research/restartup-hanseong-mentors.md) - 멘토 8명의 공개 이력·출처, F조·B조 추천 근거와 미확인 사항
+
 * [자산 통합·매매·투자 학습 앱의 국내외 경쟁 서비스](wiki/research/investment-app-competitors.md) - 국내 5개·해외 6개 서비스와 토스의 기능 비교, 이용 제약, 차별화 가설과 후속 검증 항목
 
 ## 개념
