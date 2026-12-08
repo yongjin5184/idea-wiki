@@ -1,11 +1,16 @@
-name: Build Wiki Preview
+name: Deploy Idea Wiki
 
-# 비공개 저장소의 수동 빌드. Pages 배포나 공개 게시를 하지 않는다.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -15,10 +20,23 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/configure-pages@v5
       - run: pip install markdown pyyaml
       - run: python .github/scripts/build_site.py --base /idea-wiki --out _site
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-pages-artifact@v4
         with:
-          name: idea-wiki-preview
           path: _site
-          retention-days: 7
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

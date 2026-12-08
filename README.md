@@ -2,7 +2,7 @@
 type: Meta
 title: Idea Wiki
 description: 서비스 아이디어와 조사·실험·결정을 기록하는 개인 지식 위키
-timestamp: '2026-12-03T00:03:28+09:00'
+timestamp: '2026-12-09T08:30:11+09:00'
 ---
 
 # Idea Wiki
@@ -37,7 +37,13 @@ timestamp: '2026-12-03T00:03:28+09:00'
 
 `interview-wiki`의 README → 카탈로그 → 주제별 본문 구조, 문서 메타데이터, 변경 기록, 상대 링크 규칙을 이어받았습니다. 면접 자료와 회사별 기록은 포함하지 않습니다. `timestamp`는 문서 수정 시각이며 자료의 사실 확인 시점과 구분합니다.
 
-비공개 저장소이며 기본 열람 경로는 GitHub입니다. 원래 위키의 정적 HTML 레이아웃과 빌드 스크립트도 포함합니다. 수동 `Build Wiki Preview` 작업은 HTML 아티팩트만 생성하며 웹사이트를 공개 배포하지 않습니다.
+2026년 12월 9일 사용자 요청에 따라 공개 저장소와 GitHub Pages로 운영합니다.
+
+- [웹에서 위키 보기](https://yongjin5184.github.io/idea-wiki/)
+- [투자 앱 사업계획서](https://yongjin5184.github.io/idea-wiki/wiki/decisions/investment-app-business-plan.html)
+- [1단계 화면 시안](https://yongjin5184.github.io/idea-wiki/wiki/assets/investment-app-screens/index.html)
+
+`main`에 푸시하면 `Deploy Idea Wiki` 작업이 정적 HTML을 빌드하고 배포합니다. GitHub Actions에서 수동 실행할 수도 있습니다. 배포 완료 후 위 URL에 변경 내용이 반영되며 로컬 서버는 필요하지 않습니다.
 
 로컬 빌드에는 Python 3.12 이상과 `markdown`, `pyyaml`이 필요합니다.
 

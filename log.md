@@ -2,6 +2,8 @@
 
 ## 2026-12-09
 
+* **Update**: 사용자 요청으로 idea-wiki 공개 운영과 GitHub Pages 자동 배포를 설정했다. `main` 푸시 시 정적 위키를 빌드·배포하며, [사업계획서 웹 주소](https://yongjin5184.github.io/idea-wiki/wiki/decisions/investment-app-business-plan.html)를 README에 추가했다. 공개 운영 규약을 갱신하고 기존 커밋 이력은 유지했다.
+
 * **Update**: 제출용 문체 요청에 따라 [사업계획서](wiki/decisions/investment-app-business-plan.md)의 본문·서술형 제목·심사 문답을 합니다·입니다체로 통일했다. 표와 체크리스트의 간결한 항목명, 기존 수치·출처·가정 표시는 유지했다.
 
 * **Update**: [사업계획서](wiki/decisions/investment-app-business-plan.md)와 [1단계 시안](wiki/assets/investment-app-screens/index.html)의 문장을 핵심부터 짧게 정리했다. PSST와 세 화면 흐름은 유지하고 작성 경위는 부록으로 이동했다. 대표자 경력은 두 문단으로 축약했다. 시안은 출처·계산 상세를 접고, 용어와 예시 날짜를 통일했다. 기존 통계의 출처와 가정 표시는 유지했으며 새 시장·법률 조사는 수행하지 않았다.
