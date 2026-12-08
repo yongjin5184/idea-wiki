@@ -1,5 +1,9 @@
 # 연대기
 
+## 2026-12-08
+
+* **Capture**: [디저트 큐레이션 커머스 구상](wiki/ideas/dessert-curation-commerce.md), [시장·경쟁 조사](wiki/research/dessert-commerce-market.md), [크리에이터 후보](wiki/research/dessert-creator-candidates.md), [첫 판매 실험 계획](wiki/experiments/dessert-first-sale.md)을 추가했다. 12월 7~8일 브레인스토밍의 사용자 의도, 매칭 플랫폼으로 피봇하지 않는다는 정정, 빵순이 성과 미확인과 Goldbelly 지표의 한계, 창업자의 현재 자원·제약을 기록했다. 가격·예산·성과 목표는 예시이며 제휴·실험·매출은 아직 없음을 명시했다.
+
 ## 2026-12-03
 
 * **Capture**: [멘토 공개 경력과 조 선택 검토](wiki/research/restartup-hanseong-mentors.md)를 추가했다. 8명의 확인된 활동과 미확인 경력을 구분하고, 기존 C조 추천을 수정한 이유와 F조·B조 추천, 조 구성, 멘토링 질문과 신청 문구 초안을 기록했다. 사용자의 최종 선택·신청 제출은 미완료로 명시하고 투자앱 구상에 연결했다.

@@ -8,9 +8,14 @@ okf_version: "0.1"
 
 ## 아이디어
 
+* [크리에이터와 함께하는 디저트 큐레이션 커머스](wiki/ideas/dessert-curation-commerce.md) - 언스페셜티에서 출발한 디저트 발견·예약판매 구상과 창업자의 제약, 검증할 가설
+
 * [자산 통합과 투자 학습 앱 구상](wiki/ideas/investment-dashboard.md) - 개인용 자산 조회·주식 주문·투자 학습 앱의 목표와 단계별 범위, 사업화 검토 사항
 
 ## 조사
+
+* [디저트 큐레이션 커머스의 시장·경쟁 사례](wiki/research/dessert-commerce-market.md) - 언스페셜티·Goldbelly·국내 대안의 수요 근거와 한계, 빵순이 사례 정정
+* [디저트 큐레이션 협업 크리에이터 후보](wiki/research/dessert-creator-candidates.md) - 빵딘을 기준으로 조사한 후보의 적합성·성장 지표와 미확인 사항
 
 * [RE:Startup한성 멘토 공개 경력과 조 선택 검토](wiki/research/restartup-hanseong-mentors.md) - 멘토 8명의 공개 이력·출처, F조·B조 추천 근거와 미확인 사항
 
@@ -22,7 +27,7 @@ okf_version: "0.1"
 
 ## 실험
 
-등록된 문서가 없습니다.
+* [디저트 첫 예약판매와 재구매 검증 계획](wiki/experiments/dessert-first-sale.md) - 매장·팬층이 없는 상태에서 공급 확보, 유입, 결제와 손익을 확인하는 미실행 실험안
 
 ## 결정
 
