@@ -69,53 +69,64 @@ h1{font-size:clamp(24px,3.5vw,34px);font-weight:500;letter-spacing:-.04em;line-h
 .legend ul{margin:0;padding-left:18px}
 .legend li+li{margin-top:4px}
 @media (max-width:420px){.step{width:100%}.phone{padding:10px}}
+
+.jump{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:24px}
+.jump a{padding:9px 16px;border:1px solid var(--border);border-radius:999px;color:var(--primary);text-decoration:none;background:var(--card)}
+.step{scroll-margin-top:24px;max-width:100%;min-width:0}
+body{word-break:keep-all;overflow-wrap:anywhere}
+summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--primary)}
+details[open] summary{margin-bottom:10px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:4px}
+.cmp{grid-template-columns:1fr}.cmp dl{display:grid;grid-template-columns:85px 1fr;gap:6px 10px}.cmp dt{margin:0;font-size:12px}.cmp dd{font-size:13px}
+@media(max-width:600px){main{padding:24px 16px 40px}.flow{margin-top:24px;gap:32px}.step{width:100%;max-width:390px}.screen{min-height:0}.step .goal{min-height:0}.cmp dl{grid-template-columns:76px 1fr}}
 </style>
 </head>
 <body>
 <main>
 <p class="eyebrow">IDEA WIKI · 투자 학습·복기 앱 · 1단계 화면 시안</p>
 <h1>설명을 읽고, 판단을 남기고, 다시 본다</h1>
-<p class="lead">사업계획서 2-1 "핵심 기능과 단계"의 1단계 화면 흐름 3장을 모바일 웹 기준으로 그린 시안입니다. 화면 속 종목·수치·문장은 모두 <strong>예시 데이터</strong>이며 실제 시세나 권고가 아닙니다. 확정된 디자인이 아니라 검증 실험에서 보여 줄 최소 형태입니다. 본문은 <a href="../../decisions/investment-app-business-plan.md">사업계획서 초안</a>을 참고합니다.</p>
-<div class="notice">자산 연동·주문·개인별 권고는 1단계 범위가 아니므로 화면에 없습니다. 보유 종목은 사용자가 직접 입력한 값입니다.</div>
+<p class="lead">투자한 이유를 남기고, 정한 날에 다시 검토합니다. 세 화면을 순서대로 살펴보세요.</p>
+<div class="notice"><strong>검토용 시안</strong> · 종목과 수치는 예시입니다. 버튼은 화면 이동만 하며, 저장·알림·주문은 실행되지 않습니다.</div>
+<nav class="jump" aria-label="화면 이동"><a href="#screen-explain">1. 설명 보기</a><a href="#screen-record">2. 판단 기록</a><a href="#screen-review">3. 복기하기</a></nav>
 
 <section class="flow" id="screens">
 
 <!-- 1. 설명 보기 -->
 <article class="step" id="screen-explain">
   <h2>① 설명 보기</h2>
-  <p class="goal">개념을 물으면 출처·기준 시점이 붙은 설명과 반례, 코드가 계산한 지표값을 함께 보여 준다.</p>
+  <p class="goal">핵심을 먼저 읽고, 출처와 계산 근거를 확인합니다.</p>
   <div class="phone"><div class="screen">
     <div class="bar"><span class="back">‹ 홈</span><span>개념 설명</span><span class="back">⋯</span></div>
     <div class="body">
       <div class="q">골든크로스가 나오면 사야 하나요?</div>
       <div class="card">
-        <h3>설명</h3>
-        <p>골든크로스는 단기 이동평균선이 장기 이동평균선을 아래에서 위로 지나는 지점입니다. 과거 가격의 평균이 올라왔다는 뜻이지 앞으로 오른다는 뜻은 아닙니다.</p>
+        <h3>교차만으로 상승을 확신할 수 없어요</h3>
+        <p>골든크로스는 단기 이동평균선이 장기선을 위로 넘어서는 지점입니다. 과거 가격의 흐름을 보여주며, 이후 상승을 보장하지는 않습니다.</p>
       </div>
+      <details class="card"><summary>출처 확인하기</summary>
+        <p class="src"><b>출처 표시 예시</b><br>저자 · 자료명 · 발행일 · 원문 링크<br>이 시안에는 실제 참고 문헌을 연결하지 않았습니다.</p>
+      </details>
       <div class="card">
-        <h3>근거</h3>
-        <p class="src"><b>직접 작성한 설명</b> · 참고: 기술적 분석 입문서 3장 (저자·발행연도 표시) · 원문 링크 · 확인일 2026-12-05</p>
-      </div>
-      <div class="card">
-        <h3>적용되지 않는 조건 · 반례</h3>
+        <h3>함께 살펴볼 점</h3>
         <ul>
-          <li>거래량이 함께 늘지 않은 교차는 자주 되돌아갑니다.</li>
-          <li>횡보 구간에서는 교차가 반복되어 신호가 늦습니다.</li>
-          <li>2022년 같은 하락장에서는 교차 뒤에도 하락한 사례가 많습니다.</li>
+          <li>거래량이 평소와 어떻게 다른가요?</li>
+          <li>비슷한 가격대에서 교차가 반복됐나요?</li>
+          <li>판단에 참고한 다른 근거가 있나요?</li>
         </ul>
       </div>
       <div class="card calc">
-        <h3>내 종목에 계산 (코드 계산 · 예시)</h3>
+        <h3>직접 입력한 종목 · 예시 지표</h3>
         <table>
           <tr><td>종목</td><td>삼성전자 (직접 입력)</td></tr>
-          <tr><td>20일 이동평균</td><td>71,240원</td></tr>
-          <tr><td>60일 이동평균</td><td>70,980원</td></tr>
-          <tr><td>교차 발생일</td><td>2026-12-03</td></tr>
+          <tr><td>20일 이동평균</td><td>69,940원</td></tr>
+          <tr><td>60일 이동평균</td><td>69,700원</td></tr>
+          <tr><td>교차 발생일</td><td>2026-11-06</td></tr>
         </table>
-        <p class="meta">기준: 2026-12-05 종가 · 계산식 보기 · 데이터 출처 보기</p>
+        <p class="meta">기준: 2026-11-10 · 예시 데이터</p>
+        <details><summary>계산 방식 보기</summary><p>이동평균 = 해당 기간 종가의 합 ÷ 거래일 수. 표시값은 시안용 예시이며 실제 시세와 연결되지 않았습니다.</p></details>
       </div>
       <div class="warn">일반 개념 설명입니다. 특정 종목의 매수·매도 권고가 아닙니다.</div>
-      <a class="btn" href="#screen-record">이 설명을 붙여 판단 기록하기</a>
+      <a class="btn" href="#screen-record">이 설명으로 판단 기록하기</a>
     </div>
   </div></div>
 </article>
@@ -123,56 +134,56 @@ h1{font-size:clamp(24px,3.5vw,34px);font-weight:500;letter-spacing:-.04em;line-h
 <!-- 2. 판단 기록 -->
 <article class="step" id="screen-record">
   <h2>② 판단 기록</h2>
-  <p class="goal">종목·방향·근거·예상 반례를 적는다. 서비스는 참고한 설명을 옆에 붙이고 근거의 빈틈을 묻는다.</p>
+  <p class="goal">판단 이유와 생각을 바꿀 조건을 남깁니다.</p>
   <div class="phone"><div class="screen">
-    <div class="bar"><span class="back">‹ 설명</span><span>판단 기록</span><span class="back">저장</span></div>
+    <div class="bar"><span class="back">‹ 설명</span><span>판단 기록</span><span class="back">예시</span></div>
     <div class="body">
       <div class="field"><label>종목 (직접 입력)</label><div class="input">삼성전자</div></div>
       <div class="field"><label>판단</label>
         <div class="seg"><span class="on">매수</span><span>매도</span><span>관망</span></div>
       </div>
-      <div class="field"><label>근거</label>
-        <div class="input ta">20일선이 60일선을 넘었고, 최근 3일 거래량이 평균보다 많았다. 4분기 실적 발표 전이라 기대감이 있다.</div>
+      <div class="field"><label>왜 그렇게 생각하나요?</label>
+        <div class="input ta">20일선이 60일선을 넘었다. 최근 3일 거래량도 늘었다. 실적이 좋아질 것으로 생각했다.</div>
       </div>
-      <div class="attach"><span class="tag">참고 설명</span><span>골든크로스 설명 · 확인일 2026-12-05</span></div>
-      <div class="ask"><b>근거의 빈틈 질문</b>"거래량이 많았다"의 기준은 며칠 평균인가요? 반례에서 본 횡보 구간은 아닌지 확인했나요?</div>
-      <div class="field"><label>예상 반례 · 이 판단이 틀릴 조건</label>
-        <div class="input ta">실적이 예상보다 나쁘거나, 교차 뒤 2주 안에 60일선 아래로 되돌아가면 근거가 무너진다.</div>
+      <div class="attach"><span class="tag">참고 설명</span><span>골든크로스 설명 · 확인일 2026-11-10</span></div>
+      <div class="ask"><b>기록을 더 구체적으로</b>거래량을 며칠 평균과 비교했나요?</div>
+      <div class="field"><label>어떤 경우에 생각을 바꾸겠어요?</label>
+        <div class="input ta">기록한 날부터 2주 안에 60일선 아래로 내려가면 상승 판단을 다시 검토한다.</div>
       </div>
-      <div class="field"><label>복기 시점</label>
+      <div class="field"><label>언제 다시 볼까요?</label>
         <div class="seg"><span>2주</span><span class="on">4주</span><span>직접 지정</span></div>
       </div>
-      <p class="hint">기록은 내 계정에만 저장됩니다. 주문은 증권사 앱에서 직접 합니다.</p>
-      <a class="btn" href="#screen-review">기록 저장 · 4주 뒤 알림 받기</a>
+      <p class="hint">작성 예시입니다. 이 시안에서는 내용을 저장하지 않습니다.</p>
+      <a class="btn" href="#screen-review">저장 후 복기 화면 보기 →</a>
     </div>
   </div></div>
 </article>
 
 <!-- 3. 복기 알림 -->
 <article class="step" id="screen-review">
-  <h2>③ 복기 알림</h2>
-  <p class="goal">정한 기간 뒤 당시 판단·근거·참고 자료와 현재 지표값을 나란히 놓고 복기 메모를 남긴다.</p>
+  <h2>③ 복기하기</h2>
+  <p class="goal">당시 생각을 돌아보고, 다음에 바꿀 점을 적습니다.</p>
   <div class="phone"><div class="screen">
     <div class="bar"><span class="back">‹ 알림</span><span>복기</span><span class="back">⋯</span></div>
     <div class="body">
-      <div class="banner"><b>복기 알림 · 4주 경과</b>11월 10일에 남긴 삼성전자 매수 판단을 다시 볼 시간입니다.</div>
+      <div class="banner"><b>복기 알림 · 4주 경과</b>11월 10일, 삼성전자를 사려던 이유를 다시 보세요.</div>
       <div class="cmp">
         <div class="card">
           <h3>그때 · 11/10</h3>
           <dl>
             <dt>판단</dt><dd>매수</dd>
             <dt>근거</dt><dd>골든크로스 + 거래량 증가 + 실적 기대</dd>
-            <dt>예상 반례</dt><dd>2주 안에 60일선 아래로 복귀</dd>
-            <dt>참고 자료</dt><dd>골든크로스 설명 (확인일 11/08)</dd>
+            <dt>생각을 바꿀 조건</dt><dd>기록 후 2주 안에 60일선 아래로 하락</dd>
+            <dt>참고 자료</dt><dd>골든크로스 설명 (확인일 11/10)</dd>
             <dt>당시 종가</dt><dd class="calc">70,100원</dd>
           </dl>
         </div>
         <div class="card">
           <h3>지금 · 12/08</h3>
           <dl>
-            <dt>종가 (코드 계산)</dt><dd class="calc">68,900원 <span class="delta down">−1.7%</span></dd>
+            <dt>종가 · 등락률</dt><dd class="calc">68,900원 <span class="delta down">−1.7%</span></dd>
             <dt>60일선 대비</dt><dd class="calc">아래 · 11/24 이탈</dd>
-            <dt>예상 반례</dt><dd><span class="delta down">발생함</span> (2주 안 이탈)</dd>
+            <dt>생각을 바꿀 조건</dt><dd><span class="delta down">발생함</span> (2주 안 이탈)</dd>
             <dt>실적 발표</dt><dd>11/28 · 컨센서스 하회</dd>
             <dt>기준</dt><dd>12/08 종가</dd>
           </dl>
@@ -181,14 +192,14 @@ h1{font-size:clamp(24px,3.5vw,34px);font-weight:500;letter-spacing:-.04em;line-h
       <div class="card">
         <h3>복기 메모</h3>
         <ul>
-          <li><strong>맞은 근거</strong> 거래량 증가는 사실이었다.</li>
-          <li><strong>틀린 근거</strong> 실적 기대를 근거로 썼지만 확인 가능한 자료가 없었다.</li>
-          <li><strong>다음에 바꿀 것</strong> 반례 조건이 발생하면 알림을 받도록 설정한다.</li>
+          <li><strong>확인한 사실</strong> 거래량은 늘었다.</li>
+          <li><strong>부족했던 근거</strong> 실적 기대를 뒷받침할 자료가 없었다.</li>
+          <li><strong>다음에 바꿀 점</strong> 실적 전망의 출처를 함께 남긴다.</li>
         </ul>
       </div>
-      <div class="warn">수익률이 아니라 판단 근거가 맞았는지를 평가합니다. 결과가 좋아도 근거가 틀렸으면 기록합니다.</div>
+      <div class="warn">수익률과 함께 판단 근거도 돌아보세요. 결과가 좋아도 근거는 부족했을 수 있습니다.</div>
       <a class="btn ghost" href="#screen-explain">관련 설명 다시 읽기</a>
-      <a class="btn" href="#screens">복기 저장</a>
+      <a class="btn" href="#screens">세 화면 처음부터 보기</a>
     </div>
   </div></div>
 </article>
@@ -196,12 +207,13 @@ h1{font-size:clamp(24px,3.5vw,34px);font-weight:500;letter-spacing:-.04em;line-h
 </section>
 
 <section class="legend">
+  <p><a href="../../decisions/investment-app-business-plan.md">사업계획서 읽기 →</a></p>
   <h2>시안이 검증하려는 것</h2>
   <ul>
-    <li>①은 출처·기준 시점·반례가 붙은 설명이 범용 AI 답변보다 판단에 도움이 되는지 본다.</li>
-    <li>②는 근거와 반례를 적는 부담이 기록을 포기하게 할 만큼 큰지, 빈틈 질문이 근거를 보강하게 하는지 본다.</li>
-    <li>③은 독촉 없이 복기를 2회 이상 하는지, 수익률 대신 근거를 평가하는 틀을 받아들이는지 본다.</li>
-    <li>세 화면 모두 자산 연동·주문·개인별 권고 없이 동작한다. 지표 계산은 코드가 하고 설명은 AI 또는 직접 작성한 자료가 맡는다.</li>
+    <li>설명: 출처와 주의할 점이 판단에 도움이 되는가?</li>
+    <li>기록: 입력 부담은 적절하며, 질문이 근거를 구체화하는가?</li>
+    <li>복기: 독촉 없이 두 번 이상 돌아보는가?</li>
+    <li>범위: 자산 연동·주문·개인별 권고는 1단계에서 제외한다.</li>
   </ul>
 </section>
 </main>

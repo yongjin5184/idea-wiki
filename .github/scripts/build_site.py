@@ -33,6 +33,7 @@ TEMPLATE = """<!DOCTYPE html>
   nav {{ display:flex; gap:14px; font-size:14px; color:var(--muted); margin-bottom:18px; }}
   nav a {{ color:var(--blue); text-decoration:none; font-weight:700; }}
   article {{ background:var(--card); border-radius:20px; padding:36px 40px; box-shadow:0 4px 24px rgba(32,38,49,.07); }}
+  article {{ word-break:keep-all; overflow-wrap:anywhere; }}
   h1 {{ font-size:32px; line-height:1.3; margin:0 0 14px; }}
   h2 {{ font-size:24px; margin:40px 0 12px; padding-bottom:6px; border-bottom:2px solid var(--line); }}
   h3 {{ font-size:19px; margin:28px 0 8px; }}
@@ -113,7 +114,11 @@ def convert_markdown(src: Path, dst: Path, base: str, repo_url: str) -> None:
     # 링크 재작성은 본문에만 적용한다. 템플릿의 내비게이션은 이미 base를 포함한다.
     body_html = rewrite_links(md.convert(body_md), base)
     title = meta.get("title") or _first_heading(body_md) or src.stem
-    page = TEMPLATE.format(title=title, base=base, repo_url=repo_url, meta=render_meta(meta), body=body_html)
+    meta_html = render_meta(meta)
+    if src.name == "investment-app-business-plan.md":
+        body_html += '<details style="margin-top:32px"><summary>문서 관리 정보</summary>' + meta_html + '</details>'
+        meta_html = ""
+    page = TEMPLATE.format(title=title, base=base, repo_url=repo_url, meta=meta_html, body=body_html)
     dst.parent.mkdir(parents=True, exist_ok=True)
     dst.write_text(page, encoding="utf-8")
 
@@ -141,7 +146,10 @@ def build(root: Path, out: Path, base: str, repo_url: str) -> int:
             convert_markdown(src, out / rel.with_suffix(".html"), base, repo_url)
         else:
             (out / rel).parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(src, out / rel)
+            if src.suffix == ".html":
+                (out / rel).write_text(rewrite_links(src.read_text(encoding="utf-8"), base), encoding="utf-8")
+            else:
+                shutil.copy2(src, out / rel)
         count += 1
     return count
 
