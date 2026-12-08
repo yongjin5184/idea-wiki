@@ -41,7 +41,7 @@ okf_version: "0.1"
 
 ## 결정
 
-등록된 문서가 없습니다.
+* [투자 학습·복기 앱 사업계획서 초안](wiki/decisions/investment-app-business-plan.md) - 사업계획서 작성 대상으로 투자 앱을 선택한 기록과 PSST 구조의 초안, 채워야 할 항목과 재검토 조건
 
 ## 시각 자료
 

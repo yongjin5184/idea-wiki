@@ -3,7 +3,7 @@ type: Idea
 status: exploring
 title: 자산 통합과 투자 학습 앱 구상
 description: 개인용 자산 조회·주식 주문·투자 학습 앱의 목표와 단계별 범위, 사업화 검토 사항
-timestamp: '2026-12-08T20:25:41+09:00'
+timestamp: '2026-12-08T21:10:00+09:00'
 tags: [product-idea, investment, finance, ai, mydata]
 ---
 
@@ -19,6 +19,7 @@ tags: [product-idea, investment, finance, ai, mydata]
 - 시장 비교: [국내외 경쟁 서비스](../research/investment-app-competitors.md).
 - 후속 전략: [포지셔닝·SWOT·4주 검증안](../research/investment-app-positioning.md).
 - 사업화 상담: [멘토 공개 경력과 조 선택](../research/restartup-hanseong-mentors.md).
+- 사업계획서: [PSST 구조 초안과 채워야 할 항목](../decisions/investment-app-business-plan.md). 12월 8일 사업계획서 대상으로 선택했으며 사업화 착수 결정은 아니다.
 - 별도 아이디어: [글로벌 셀럽 여행 앱](celebrity-travel.md).
 
 ## 사용자 배경과 해결하려는 문제

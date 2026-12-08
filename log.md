@@ -2,6 +2,8 @@
 
 ## 2026-12-08
 
+* **Creation**: [투자 학습·복기 앱 사업계획서 초안](wiki/decisions/investment-app-business-plan.md)을 추가했다. 아이디어 4건을 창업자 적합성·검증 비용·규제·시장·경쟁으로 비교한 뒤 사용자가 투자 앱을 사업계획서 대상으로 선택했다. 문제인식·실현가능성·성장전략·팀 구성의 PSST 구조로 기존 조사·실험 문서를 재구성했고, 예탁결제원 주식 소유자 통계와 해외주식 보관액을 뉴스 보도 기준으로 인용했다. 1단계에서 마이데이터·주문·자문을 제외한 범위, 가격·전환율·재무 수치는 가정이며 사업화 착수·지원사업 제출은 미결정으로 구분했다. [투자 앱 구상](wiki/ideas/investment-dashboard.md)에 링크를 추가했다.
+
 * **Capture**: [카카오톡 대화 분석 서비스](wiki/ideas/kakao-chat-analyzer.md), [경쟁·가격 조사](wiki/research/kakao-chat-market.md), [첫 결제·반복 사용 검증 계획](wiki/experiments/kakao-chat-paid-report.md)을 추가했다. 12월 7~8일 공유 대화와 브레인스토밍의 기능 우선순위, 맥 테스트 방안, 기존 서비스의 웹 제공과 가격 확인, API 제약, 운영자 주간 보고서 가설을 기록했다. 개발 기간·가격·실험 기준은 제안이며 고객군 선택·앱 테스트·인터뷰·결제는 미실행으로 구분했다.
 
 * **Capture**: [투자 앱](wiki/ideas/investment-dashboard.md)과 [글로벌 셀럽 여행 앱](wiki/ideas/celebrity-travel.md)의 브레인스토밍을 별도 문서로 정리했다. 투자 앱의 탐색 배경·확정 방향·미결정·후속 [포지셔닝/SWOT](wiki/research/investment-app-positioning.md)을 연결하고 기존 HTML을 보존했다. 여행 앱은 국내 데이트에 한정하지 않는다는 정정과 협업 네트워크 제약을 반영했다. 출처가 보존되지 않은 경쟁사 수치·기업 경력은 확정하지 않았으며 새 시장·법률 조사나 사용자 최종 결정으로 기록하지 않았다.
