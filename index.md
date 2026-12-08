@@ -8,6 +8,8 @@ okf_version: "0.1"
 
 ## 아이디어
 
+* [카카오톡 대화 분석 서비스 구상](wiki/ideas/kakao-chat-analyzer.md) - 카톡 분석기의 개발 배경, 웹 MVP 우선순위, 운영자 보고서 사업화 가설과 미결정
+
 * [스타·아이돌·셀럽을 따라 여행하는 앱 구상](wiki/ideas/celebrity-travel.md) - 글로벌 여행 코스, 협업 없는 초기 진입 가설, 콘텐츠·권리 검토와 검증 계획
 
 * [크리에이터와 함께하는 디저트 큐레이션 커머스](wiki/ideas/dessert-curation-commerce.md) - 언스페셜티에서 출발한 디저트 발견·예약판매 구상과 창업자의 제약, 검증할 가설
@@ -15,6 +17,8 @@ okf_version: "0.1"
 * [자산 통합과 투자 학습 앱 구상](wiki/ideas/investment-dashboard.md) - 개인용 자산 조회·주식 주문·투자 학습 앱의 목표와 단계별 범위, 사업화 검토 사항
 
 ## 조사
+
+* [카카오톡 분석 서비스의 경쟁·가격·사업화 검토](wiki/research/kakao-chat-market.md) - 공개 경쟁 기능과 리뷰, 유료 가격, 카카오 API 제약 및 기존 가정의 정정
 
 * [투자 앱 포지셔닝과 SWOT 브레인스토밍](wiki/research/investment-app-positioning.md) - 국내 5개사 비교, 학습·복기 진입 가설, SWOT와 4주 검증 제안
 
@@ -30,6 +34,8 @@ okf_version: "0.1"
 등록된 문서가 없습니다.
 
 ## 실험
+
+* [카카오톡 운영 보고서의 첫 결제·반복 사용 검증 계획](wiki/experiments/kakao-chat-paid-report.md) - 운영자 인터뷰, 두 번의 보고 주기, 실험 가격과 진행·수정 기준을 담은 미실행 계획
 
 * [디저트 첫 예약판매와 재구매 검증 계획](wiki/experiments/dessert-first-sale.md) - 매장·팬층이 없는 상태에서 공급 확보, 유입, 결제와 손익을 확인하는 미실행 실험안
 
