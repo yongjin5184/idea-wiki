@@ -2,6 +2,8 @@
 
 ## 2026-12-08
 
+* **Capture**: [투자 앱](wiki/ideas/investment-dashboard.md)과 [글로벌 셀럽 여행 앱](wiki/ideas/celebrity-travel.md)의 브레인스토밍을 별도 문서로 정리했다. 투자 앱의 탐색 배경·확정 방향·미결정·후속 [포지셔닝/SWOT](wiki/research/investment-app-positioning.md)을 연결하고 기존 HTML을 보존했다. 여행 앱은 국내 데이트에 한정하지 않는다는 정정과 협업 네트워크 제약을 반영했다. 출처가 보존되지 않은 경쟁사 수치·기업 경력은 확정하지 않았으며 새 시장·법률 조사나 사용자 최종 결정으로 기록하지 않았다.
+
 * **Capture**: [디저트 큐레이션 커머스 구상](wiki/ideas/dessert-curation-commerce.md), [시장·경쟁 조사](wiki/research/dessert-commerce-market.md), [크리에이터 후보](wiki/research/dessert-creator-candidates.md), [첫 판매 실험 계획](wiki/experiments/dessert-first-sale.md)을 추가했다. 12월 7~8일 브레인스토밍의 사용자 의도, 매칭 플랫폼으로 피봇하지 않는다는 정정, 빵순이 성과 미확인과 Goldbelly 지표의 한계, 창업자의 현재 자원·제약을 기록했다. 가격·예산·성과 목표는 예시이며 제휴·실험·매출은 아직 없음을 명시했다.
 
 ## 2026-12-03

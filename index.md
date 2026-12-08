@@ -8,11 +8,15 @@ okf_version: "0.1"
 
 ## 아이디어
 
+* [스타·아이돌·셀럽을 따라 여행하는 앱 구상](wiki/ideas/celebrity-travel.md) - 글로벌 여행 코스, 협업 없는 초기 진입 가설, 콘텐츠·권리 검토와 검증 계획
+
 * [크리에이터와 함께하는 디저트 큐레이션 커머스](wiki/ideas/dessert-curation-commerce.md) - 언스페셜티에서 출발한 디저트 발견·예약판매 구상과 창업자의 제약, 검증할 가설
 
 * [자산 통합과 투자 학습 앱 구상](wiki/ideas/investment-dashboard.md) - 개인용 자산 조회·주식 주문·투자 학습 앱의 목표와 단계별 범위, 사업화 검토 사항
 
 ## 조사
+
+* [투자 앱 포지셔닝과 SWOT 브레인스토밍](wiki/research/investment-app-positioning.md) - 국내 5개사 비교, 학습·복기 진입 가설, SWOT와 4주 검증 제안
 
 * [디저트 큐레이션 커머스의 시장·경쟁 사례](wiki/research/dessert-commerce-market.md) - 언스페셜티·Goldbelly·국내 대안의 수요 근거와 한계, 빵순이 사례 정정
 * [디저트 큐레이션 협업 크리에이터 후보](wiki/research/dessert-creator-candidates.md) - 빵딘을 기준으로 조사한 후보의 적합성·성장 지표와 미확인 사항

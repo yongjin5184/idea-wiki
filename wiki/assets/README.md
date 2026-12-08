@@ -2,17 +2,18 @@
 type: Meta
 title: 시각 자료와 첨부
 description: 아이디어별 HTML·이미지 자료의 목록
-timestamp: '2026-12-03T00:03:28+09:00'
+timestamp: '2026-12-08T20:25:41+09:00'
 ---
 
 # 시각 자료와 첨부
 
-현재 등록된 자료는 없습니다. 첨부를 추가할 때 아래 목록과 연결된 본문을 함께 갱신합니다.
+대화에서 만든 시각 자료를 보존합니다. 아래 HTML은 2026년 12월 3일 자료이며 최신 조사로 갱신한 결과가 아닙니다.
 
 ## HTML 자료
 
 | 주제 | 자료 | 관련 본문 |
 |---|---|---|
+| 투자 앱 포지셔닝 | [HTML 보관본](investment-positioning/index.html) | [포지셔닝·SWOT](../research/investment-app-positioning.md) |
 
 ## 이미지
 
