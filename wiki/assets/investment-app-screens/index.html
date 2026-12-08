@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>투자 학습·복기 앱 — 1단계 화면 시안 3장</title>
+<style>
+:root{color-scheme:light dark;--background:light-dark(#f7f7f3,#121815);--foreground:light-dark(#202c29,#e8eee9);--card:light-dark(#fff,#1d2722);--muted:light-dark(#eef1eb,#26322a);--muted-foreground:light-dark(#52625b,#adbbb1);--border:light-dark(#d7dfd7,#425046);--primary:light-dark(#214f3d,#b7dcc6);--primary-foreground:light-dark(#fff,#173325);--accent:light-dark(#e5eddf,#2d4234);--amber:light-dark(#835c1b,#e1bd7c);--amber-bg:light-dark(#fbf3e3,#3a3220);--phone:light-dark(#fbfbf9,#161d19)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--background);color:var(--foreground);font:400 15px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+main{max-width:1240px;margin:auto;padding:36px 24px 64px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(24px,3.5vw,34px);font-weight:500;letter-spacing:-.04em;line-height:1.3}
+.eyebrow{color:var(--muted-foreground);font-size:12px;letter-spacing:.13em;margin-bottom:10px}
+.lead{color:var(--muted-foreground);max-width:820px;margin-top:12px}
+.lead a{color:var(--primary)}
+.notice{margin-top:16px;padding:12px 14px;border:1px solid var(--border);border-radius:10px;background:var(--card);font-size:13px;color:var(--muted-foreground)}
+.flow{display:flex;gap:28px;flex-wrap:wrap;justify-content:center;margin-top:36px;align-items:flex-start}
+.step{width:360px;flex:0 0 auto}
+.step h2{font-size:16px;font-weight:600;margin-bottom:4px}
+.step .goal{font-size:13px;color:var(--muted-foreground);margin-bottom:14px;min-height:42px}
+.phone{background:var(--phone);border:1px solid var(--border);border-radius:28px;padding:14px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.screen{background:var(--card);border-radius:18px;overflow:hidden;border:1px solid var(--border);min-height:700px;display:flex;flex-direction:column}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--border);font-size:14px;font-weight:600}
+.bar .back{color:var(--muted-foreground);font-weight:400}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:12px;flex:1}
+.chip{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;background:var(--muted);color:var(--muted-foreground)}
+.chip.on{background:var(--primary);color:var(--primary-foreground)}
+.q{align-self:flex-end;background:var(--accent);padding:10px 12px;border-radius:14px 14px 4px 14px;max-width:88%;font-size:14px}
+.card{border:1px solid var(--border);border-radius:12px;padding:12px;background:var(--phone)}
+.card h3{font-size:13px;font-weight:600;margin-bottom:6px;color:var(--muted-foreground);letter-spacing:.02em}
+.card p,.card li{font-size:13.5px}
+.card ul{margin:0;padding-left:18px}
+.card li+li{margin-top:4px}
+.src{font-size:12px;color:var(--muted-foreground);border-left:3px solid var(--primary);padding-left:10px;line-height:1.5}
+.src b{color:var(--foreground);font-weight:600}
+.calc{font-variant-numeric:tabular-nums}
+.calc table{width:100%;border-collapse:collapse;font-size:13px}
+.calc td{padding:3px 0;border-bottom:1px dashed var(--border)}
+.calc td:last-child{text-align:right}
+.calc .meta{font-size:11.5px;color:var(--muted-foreground);margin-top:6px}
+.warn{background:var(--amber-bg);color:var(--amber);border-radius:10px;padding:9px 12px;font-size:12.5px}
+.btn{display:block;text-align:center;padding:12px;border-radius:12px;background:var(--primary);color:var(--primary-foreground);font-weight:600;font-size:14px;text-decoration:none;margin-top:auto}
+.btn.ghost{background:transparent;color:var(--primary);border:1px solid var(--primary);margin-top:0}
+.field{display:flex;flex-direction:column;gap:5px}
+.field label{font-size:12px;color:var(--muted-foreground)}
+.input{border:1px solid var(--border);border-radius:10px;padding:9px 11px;background:var(--card);font-size:14px;min-height:40px}
+.input.ta{min-height:88px;white-space:pre-wrap}
+.seg{display:flex;border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.seg span{flex:1;text-align:center;padding:8px 0;font-size:13px;color:var(--muted-foreground)}
+.seg span.on{background:var(--primary);color:var(--primary-foreground);font-weight:600}
+.attach{display:flex;gap:8px;align-items:center;border:1px dashed var(--border);border-radius:10px;padding:8px 10px;font-size:12.5px}
+.attach .tag{background:var(--accent);color:var(--primary);border-radius:6px;padding:2px 6px;font-size:11px;font-weight:600}
+.ask{background:var(--accent);border-radius:10px;padding:10px 12px;font-size:13px}
+.ask b{display:block;font-size:11.5px;color:var(--muted-foreground);font-weight:600;margin-bottom:3px}
+.banner{background:var(--primary);color:var(--primary-foreground);border-radius:12px;padding:12px 14px;font-size:13.5px}
+.banner b{display:block;font-size:12px;opacity:.85;font-weight:600;margin-bottom:2px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cmp .card{padding:10px}
+.cmp h3{margin-bottom:8px}
+.cmp dl{margin:0;font-size:12.5px}
+.cmp dt{color:var(--muted-foreground);font-size:11px;margin-top:6px}
+.cmp dd{margin:0}
+.delta{font-weight:600}
+.delta.down{color:var(--amber)}
+.hint{font-size:12px;color:var(--muted-foreground)}
+.legend{margin-top:40px;border-top:1px solid var(--border);padding-top:20px;font-size:13.5px;color:var(--muted-foreground);max-width:900px}
+.legend h2{font-size:15px;font-weight:600;color:var(--foreground);margin-bottom:8px}
+.legend ul{margin:0;padding-left:18px}
+.legend li+li{margin-top:4px}
+@media (max-width:420px){.step{width:100%}.phone{padding:10px}}
+</style>
+</head>
+<body>
+<main>
+<p class="eyebrow">IDEA WIKI · 투자 학습·복기 앱 · 1단계 화면 시안</p>
+<h1>설명을 읽고, 판단을 남기고, 다시 본다</h1>
+<p class="lead">사업계획서 2-1 "핵심 기능과 단계"의 1단계 화면 흐름 3장을 모바일 웹 기준으로 그린 시안입니다. 화면 속 종목·수치·문장은 모두 <strong>예시 데이터</strong>이며 실제 시세나 권고가 아닙니다. 확정된 디자인이 아니라 검증 실험에서 보여 줄 최소 형태입니다. 본문은 <a href="../../decisions/investment-app-business-plan.md">사업계획서 초안</a>을 참고합니다.</p>
+<div class="notice">자산 연동·주문·개인별 권고는 1단계 범위가 아니므로 화면에 없습니다. 보유 종목은 사용자가 직접 입력한 값입니다.</div>
+
+<section class="flow" id="screens">
+
+<!-- 1. 설명 보기 -->
+<article class="step" id="screen-explain">
+  <h2>① 설명 보기</h2>
+  <p class="goal">개념을 물으면 출처·기준 시점이 붙은 설명과 반례, 코드가 계산한 지표값을 함께 보여 준다.</p>
+  <div class="phone"><div class="screen">
+    <div class="bar"><span class="back">‹ 홈</span><span>개념 설명</span><span class="back">⋯</span></div>
+    <div class="body">
+      <div class="q">골든크로스가 나오면 사야 하나요?</div>
+      <div class="card">
+        <h3>설명</h3>
+        <p>골든크로스는 단기 이동평균선이 장기 이동평균선을 아래에서 위로 지나는 지점입니다. 과거 가격의 평균이 올라왔다는 뜻이지 앞으로 오른다는 뜻은 아닙니다.</p>
+      </div>
+      <div class="card">
+        <h3>근거</h3>
+        <p class="src"><b>직접 작성한 설명</b> · 참고: 기술적 분석 입문서 3장 (저자·발행연도 표시) · 원문 링크 · 확인일 2026-12-05</p>
+      </div>
+      <div class="card">
+        <h3>적용되지 않는 조건 · 반례</h3>
+        <ul>
+          <li>거래량이 함께 늘지 않은 교차는 자주 되돌아갑니다.</li>
+          <li>횡보 구간에서는 교차가 반복되어 신호가 늦습니다.</li>
+          <li>2022년 같은 하락장에서는 교차 뒤에도 하락한 사례가 많습니다.</li>
+        </ul>
+      </div>
+      <div class="card calc">
+        <h3>내 종목에 계산 (코드 계산 · 예시)</h3>
+        <table>
+          <tr><td>종목</td><td>삼성전자 (직접 입력)</td></tr>
+          <tr><td>20일 이동평균</td><td>71,240원</td></tr>
+          <tr><td>60일 이동평균</td><td>70,980원</td></tr>
+          <tr><td>교차 발생일</td><td>2026-12-03</td></tr>
+        </table>
+        <p class="meta">기준: 2026-12-05 종가 · 계산식 보기 · 데이터 출처 보기</p>
+      </div>
+      <div class="warn">일반 개념 설명입니다. 특정 종목의 매수·매도 권고가 아닙니다.</div>
+      <a class="btn" href="#screen-record">이 설명을 붙여 판단 기록하기</a>
+    </div>
+  </div></div>
+</article>
+
+<!-- 2. 판단 기록 -->
+<article class="step" id="screen-record">
+  <h2>② 판단 기록</h2>
+  <p class="goal">종목·방향·근거·예상 반례를 적는다. 서비스는 참고한 설명을 옆에 붙이고 근거의 빈틈을 묻는다.</p>
+  <div class="phone"><div class="screen">
+    <div class="bar"><span class="back">‹ 설명</span><span>판단 기록</span><span class="back">저장</span></div>
+    <div class="body">
+      <div class="field"><label>종목 (직접 입력)</label><div class="input">삼성전자</div></div>
+      <div class="field"><label>판단</label>
+        <div class="seg"><span class="on">매수</span><span>매도</span><span>관망</span></div>
+      </div>
+      <div class="field"><label>근거</label>
+        <div class="input ta">20일선이 60일선을 넘었고, 최근 3일 거래량이 평균보다 많았다. 4분기 실적 발표 전이라 기대감이 있다.</div>
+      </div>
+      <div class="attach"><span class="tag">참고 설명</span><span>골든크로스 설명 · 확인일 2026-12-05</span></div>
+      <div class="ask"><b>근거의 빈틈 질문</b>"거래량이 많았다"의 기준은 며칠 평균인가요? 반례에서 본 횡보 구간은 아닌지 확인했나요?</div>
+      <div class="field"><label>예상 반례 · 이 판단이 틀릴 조건</label>
+        <div class="input ta">실적이 예상보다 나쁘거나, 교차 뒤 2주 안에 60일선 아래로 되돌아가면 근거가 무너진다.</div>
+      </div>
+      <div class="field"><label>복기 시점</label>
+        <div class="seg"><span>2주</span><span class="on">4주</span><span>직접 지정</span></div>
+      </div>
+      <p class="hint">기록은 내 계정에만 저장됩니다. 주문은 증권사 앱에서 직접 합니다.</p>
+      <a class="btn" href="#screen-review">기록 저장 · 4주 뒤 알림 받기</a>
+    </div>
+  </div></div>
+</article>
+
+<!-- 3. 복기 알림 -->
+<article class="step" id="screen-review">
+  <h2>③ 복기 알림</h2>
+  <p class="goal">정한 기간 뒤 당시 판단·근거·참고 자료와 현재 지표값을 나란히 놓고 복기 메모를 남긴다.</p>
+  <div class="phone"><div class="screen">
+    <div class="bar"><span class="back">‹ 알림</span><span>복기</span><span class="back">⋯</span></div>
+    <div class="body">
+      <div class="banner"><b>복기 알림 · 4주 경과</b>11월 10일에 남긴 삼성전자 매수 판단을 다시 볼 시간입니다.</div>
+      <div class="cmp">
+        <div class="card">
+          <h3>그때 · 11/10</h3>
+          <dl>
+            <dt>판단</dt><dd>매수</dd>
+            <dt>근거</dt><dd>골든크로스 + 거래량 증가 + 실적 기대</dd>
+            <dt>예상 반례</dt><dd>2주 안에 60일선 아래로 복귀</dd>
+            <dt>참고 자료</dt><dd>골든크로스 설명 (확인일 11/08)</dd>
+            <dt>당시 종가</dt><dd class="calc">70,100원</dd>
+          </dl>
+        </div>
+        <div class="card">
+          <h3>지금 · 12/08</h3>
+          <dl>
+            <dt>종가 (코드 계산)</dt><dd class="calc">68,900원 <span class="delta down">−1.7%</span></dd>
+            <dt>60일선 대비</dt><dd class="calc">아래 · 11/24 이탈</dd>
+            <dt>예상 반례</dt><dd><span class="delta down">발생함</span> (2주 안 이탈)</dd>
+            <dt>실적 발표</dt><dd>11/28 · 컨센서스 하회</dd>
+            <dt>기준</dt><dd>12/08 종가</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="card">
+        <h3>복기 메모</h3>
+        <ul>
+          <li><strong>맞은 근거</strong> 거래량 증가는 사실이었다.</li>
+          <li><strong>틀린 근거</strong> 실적 기대를 근거로 썼지만 확인 가능한 자료가 없었다.</li>
+          <li><strong>다음에 바꿀 것</strong> 반례 조건이 발생하면 알림을 받도록 설정한다.</li>
+        </ul>
+      </div>
+      <div class="warn">수익률이 아니라 판단 근거가 맞았는지를 평가합니다. 결과가 좋아도 근거가 틀렸으면 기록합니다.</div>
+      <a class="btn ghost" href="#screen-explain">관련 설명 다시 읽기</a>
+      <a class="btn" href="#screens">복기 저장</a>
+    </div>
+  </div></div>
+</article>
+
+</section>
+
+<section class="legend">
+  <h2>시안이 검증하려는 것</h2>
+  <ul>
+    <li>①은 출처·기준 시점·반례가 붙은 설명이 범용 AI 답변보다 판단에 도움이 되는지 본다.</li>
+    <li>②는 근거와 반례를 적는 부담이 기록을 포기하게 할 만큼 큰지, 빈틈 질문이 근거를 보강하게 하는지 본다.</li>
+    <li>③은 독촉 없이 복기를 2회 이상 하는지, 수익률 대신 근거를 평가하는 틀을 받아들이는지 본다.</li>
+    <li>세 화면 모두 자산 연동·주문·개인별 권고 없이 동작한다. 지표 계산은 코드가 하고 설명은 AI 또는 직접 작성한 자료가 맡는다.</li>
+  </ul>
+</section>
+</main>
+</body>
+</html>

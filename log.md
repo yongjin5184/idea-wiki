@@ -2,6 +2,8 @@
 
 ## 2026-12-08
 
+* **Creation**: [투자 앱 1단계 화면 시안](wiki/assets/investment-app-screens/index.html)을 추가했다. 설명 보기·판단 기록·복기 알림 3장을 모바일 웹 기준 HTML 로 그렸고, 종목·수치는 예시 데이터이며 자산 연동·주문·권고는 화면에 넣지 않았다. [시각 자료 목록](wiki/assets/README.md)과 [사업계획서 초안](wiki/decisions/investment-app-business-plan.md)의 2-1·체크리스트에 연결했다. PNG 스냅샷은 Playwright 미설치로 등록하지 않았다.
+
 * **Update**: [투자 학습·복기 앱 사업계획서 초안](wiki/decisions/investment-app-business-plan.md)의 대표자 역량을 interview-wiki 의 이력서 정리에서 요약해 채웠다. 11년차 백엔드, 결제 승인·취소·대사 운영, 포인트 잔액 정본·조회 분리, 쿠폰 도메인 분리, 파트장 경험까지만 적고 회사명·규모 수치·개별 기간은 넣지 않았다. 사업계획서는 이력서가 아니라는 사용자 요청을 반영했다.
 
 * **Creation**: [투자 학습·복기 앱 사업계획서 초안](wiki/decisions/investment-app-business-plan.md)을 추가했다. 아이디어 4건을 창업자 적합성·검증 비용·규제·시장·경쟁으로 비교한 뒤 사용자가 투자 앱을 사업계획서 대상으로 선택했다. 문제인식·실현가능성·성장전략·팀 구성의 PSST 구조로 기존 조사·실험 문서를 재구성했고, 예탁결제원 주식 소유자 통계와 해외주식 보관액을 뉴스 보도 기준으로 인용했다. 1단계에서 마이데이터·주문·자문을 제외한 범위, 가격·전환율·재무 수치는 가정이며 사업화 착수·지원사업 제출은 미결정으로 구분했다. [투자 앱 구상](wiki/ideas/investment-dashboard.md)에 링크를 추가했다.
