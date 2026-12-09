@@ -2,6 +2,8 @@
 
 ## 2026-12-09
 
+* **Update**: 사용자 요청으로 [사업계획서](wiki/decisions/investment-app-business-plan.md)의 작성자를 가리키는 대표자·창업자·사용자 표현을 저는·제 중심의 1인칭 문체로 수정했다.
+
 * **Update**: 사용자 요청으로 [사업계획서](wiki/decisions/investment-app-business-plan.md)의 ‘3-4. 자금 소요와 조달 (예시)’ 항목과 예산표·조달 설명을 삭제했다.
 
 * **Update**: 사용자 요청으로 idea-wiki 공개 운영과 GitHub Pages 자동 배포를 설정했다. `main` 푸시 시 정적 위키를 빌드·배포하며, [사업계획서 웹 주소](https://yongjin5184.github.io/idea-wiki/wiki/decisions/investment-app-business-plan.html)를 README에 추가했다. 공개 운영 규약을 갱신하고 기존 커밋 이력은 유지했다.
