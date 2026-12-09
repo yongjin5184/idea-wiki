@@ -2,6 +2,8 @@
 
 ## 2026-12-09
 
+* **Update**: 사용자 요청으로 [사업계획서](wiki/decisions/investment-app-business-plan.md) 4-1의 소개를 소프트웨어 엔지니어로서 초기 제품의 설계·개발·운영과 피드백 반영을 직접 수행할 수 있다는 내용으로 수정했다.
+
 * **Update**: 사용자 요청으로 [사업계획서](wiki/decisions/investment-app-business-plan.md)의 연차별 계획을 사업 시작 후 1·2·3분기 기준으로 변경했다. 개발·시장 진입 일정을 맞추고 매출을 월 구독료 × 분기 평균 구독자 × 3개월로 재계산했다. 가입자 수·전환율은 기존 가정을 유지하되 분기 내 달성 가능성은 검증 전임을 명시했다.
 
 * **Update**: 사용자 요청으로 [사업계획서](wiki/decisions/investment-app-business-plan.md)의 작성자를 가리키는 대표자·창업자·사용자 표현을 저는·제 중심의 1인칭 문체로 수정했다.
