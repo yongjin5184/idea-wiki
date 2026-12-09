@@ -3,7 +3,7 @@ type: Idea
 status: exploring
 title: 자산 통합과 투자 학습 앱 구상
 description: 개인용 자산 조회·주식 주문·투자 학습 앱의 목표와 단계별 범위, 사업화 검토 사항
-timestamp: '2026-12-08T21:10:00+09:00'
+timestamp: '2026-12-09T14:10:00+09:00'
 tags: [product-idea, investment, finance, ai, mydata]
 ---
 
@@ -135,6 +135,7 @@ RE:Startup한성 지원을 검토하며 [멘토 8명의 공개 경력과 조 선
 
 2026년 12월 3일 사용자 요청으로 생성한 비공개 idea-wiki에서 이 아이디어를 관리한다. 초기 구상과 규제 관련 출처 확인일은 2026년 12월 2일이며, 이번 저장소 생성이 법률 자료의 재검증을 의미하지는 않는다.
 
-[interview-wiki의 최초 기록](https://github.com/yongjin5184/interview-wiki/blob/main/wiki/ideas/investment-dashboard.md)은 보존한다. 이후 아이디어 갱신은 이 문서를 기준으로 한다.
+이전 개인 위키의 최초 기록은 그대로 보존한다. 이후 아이디어 갱신은 이 문서를 기준으로 한다.
+<!-- 최초 기록 위치(비공개 메모): 별도 개인 위키 wiki/ideas/investment-dashboard.md. 공개 문서에는 저장소 이름을 적지 않는다. -->
 
 2026년 12월 8일 브레인스토밍을 통합하면서 후속 전략과 별도 여행 아이디어를 연결했다. 기존 법률·시장 자료의 확인일은 유지하며 이번 편집이 최신성 재검증을 뜻하지 않는다.
