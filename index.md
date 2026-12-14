@@ -8,7 +8,7 @@ okf_version: "0.1"
 
 ## 아이디어
 
-* [채용 공고 변화로 읽는 기업과 기술 수요](wiki/ideas/hiring-intelligence.md) - 관심 기업의 새 채용 공고와 변화를 IT 기업 전 직무 구직자에게 먼저 알려주는 서비스 구상과 방향 수정 기록
+* [채용 공고 변화로 읽는 기업과 기술 수요](wiki/ideas/hiring-intelligence.md) - 관심 기업의 새 채용 공고와 변화를 개발자와 PM/PO에게 먼저 알려주는 서비스 구상과 방향 수정, 탐색 전환 기록
 
 * [카카오톡 대화 분석 서비스 구상](wiki/ideas/kakao-chat-analyzer.md) - 카톡 분석기의 개발 배경, 웹 MVP 우선순위, 운영자 보고서 사업화 가설과 미결정
 
@@ -21,6 +21,8 @@ okf_version: "0.1"
 ## 조사
 
 * [국내 IT 기업 채용 데이터 수집과 변경 감지](wiki/research/hiring-data-sources.md) - 6개 기업의 제공 방식과 이용 제약, Greenhouse 게시판 4곳의 실측값과 조건부 요청 설계
+
+* [대학 입시 분야의 버티컬 AI와 선제 알림 서비스](wiki/research/admissions-vertical-ai-services.md) - 입시에서 데이터·AI 상담·선제 알림을 갖춘 서비스의 유무와 공개 이용 지표, 선제 알림이 비어 보이는 이유에 대한 추론
 
 * [관심 기업 채용 알림 유사 서비스와 이용 규모 추정](wiki/research/hiring-company-alert-services.md) - 관심 기업을 고르면 공식 채용 페이지의 새 공고를 알려주는 국내외 서비스의 기능과 공개 지표, 운영·이용 수준에 대한 추론
 
@@ -39,7 +41,7 @@ okf_version: "0.1"
 
 ## 개념
 
-등록된 문서가 없습니다.
+* [버티컬 AI와 선제형 에이전트](wiki/concepts/vertical-proactive-agent.md) - 특정 분야 데이터 위에 대화형 AI를 붙인 서비스의 이름과 세 단계 구분, 선제형의 경계를 직행과 쓰론 사례로 정리
 
 ## 실험
 
@@ -50,6 +52,8 @@ okf_version: "0.1"
 * [디저트 첫 예약판매와 재구매 검증 계획](wiki/experiments/dessert-first-sale.md) - 매장·팬층이 없는 상태에서 공급 확보, 유입, 결제와 손익을 확인하는 미실행 실험안
 
 ## 결정
+
+* [버티컬 도메인의 선제형 에이전트로 아이디어 탐색 방향 전환](wiki/decisions/vertical-proactive-agent-search.md) - 채용 알림 조사에서 얻은 결론과 사용자가 제안한 도메인 선별 방식, 그에 대한 검토 의견과 선별 기준 초안
 
 * [채용 공고 변화 알림 MVP 진행 상황과 개발 인수인계](wiki/decisions/hiring-intelligence-handoff.md) - Supabase 프로젝트 생성과 용량 점검 결과, 아직 시작하지 않은 구현 범위, 다음 개발자의 첫 작업과 완료 기준
 

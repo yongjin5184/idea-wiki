@@ -2,6 +2,8 @@
 
 ## 2026-12-14
 
+* **Capture**: 사용자가 아이디어 탐색을 [버티컬 도메인의 선제형 에이전트](wiki/decisions/vertical-proactive-agent-search.md)로 넓히기로 한 결정과, 시장 규모·선점 여부로 도메인을 고르자는 사용자 제안, 그에 대한 검토 의견과 선별 기준 초안을 기록했다. 도메인 후보 여섯 개는 조사 전 제안으로 표시했다. [용어 정리](wiki/concepts/vertical-proactive-agent.md)에 버티컬 AI·에이전트·선제형의 구분과 직행을 선제형으로 볼 수 있다는 사용자 지적에 따른 정정을 적었다. [입시 분야 조사](wiki/research/admissions-vertical-ai-services.md)를 새로 만들었다. [채용 유사 서비스 조사](wiki/research/hiring-company-alert-services.md)에는 직행의 트래픽 근거와 로그인 후 확인한 알림 설정·에이전트 동작·한계를 추가하고, 관심 기업 알림을 확인하지 못했다는 앞선 기록을 정정했다. [채용 구상](wiki/ideas/hiring-intelligence.md)의 대상을 사용자 결정대로 개발자와 PM/PO로 고치고, [명세서](wiki/decisions/hiring-intelligence-spec.md)와 [인수인계](wiki/decisions/hiring-intelligence-handoff.md)의 안내문을 갱신했다. 채용 알림 MVP의 구현 여부는 미결정으로 남겼다.
+
 * **Capture**: 사용자가 정한 방향 수정을 [채용 서비스 구상](wiki/ideas/hiring-intelligence.md)에 기록했다. 대상을 IT 기업 전 직무로 넓히고, 알림의 중심을 관심 기업의 새 공고로 옮기며, MVP는 지원 회사 목록에서 고르는 화면으로 시작한다. 추가 요청, 조건 구독, 이메일 알림, 직무 분류는 제안으로 구분했다. [유사 서비스와 이용 규모 추정](wiki/research/hiring-company-alert-services.md)을 새로 만들어 같은 형태의 앱 네 곳과 사라지거나 바뀐 세 사례, 직행·포털·링크드인의 대안, 소규모 웹 서비스 네 곳의 재확인 결과를 적었다. 앱스토어 평가 수와 다운로드 구간은 이용자 수가 아니며 AI 도구 사용 여부는 확인할 수 없다는 한계를 명시했다. [경쟁사 조사](wiki/research/hiring-competitors.md)의 잡 트렌드 접속 상태를 고치고, [명세서](wiki/decisions/hiring-intelligence-spec.md)와 [인수인계](wiki/decisions/hiring-intelligence-handoff.md)에 수정 전 방향으로 쓰였다는 안내를 넣었다. 명세 본문은 고치지 않았다.
 
 * **Creation**: [채용 공고 변화 알림 MVP 인수인계](wiki/decisions/hiring-intelligence-handoff.md)에 전용 Supabase 프로젝트 생성과 접속 점검, 합성 데이터 용량 추정, 로컬 환경과 개발 재개 순서를 기록했다. [설계 명세서](wiki/decisions/hiring-intelligence-spec.md)와 [아이디어](wiki/ideas/hiring-intelligence.md)에서 연결했다. 사용자 요청에 따라 구현은 시작하지 않았다.

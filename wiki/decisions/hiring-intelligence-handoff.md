@@ -2,7 +2,7 @@
 type: Decision
 title: 채용 공고 변화 알림 MVP 진행 상황과 개발 인수인계
 description: Supabase 프로젝트 생성과 용량 점검 결과, 아직 시작하지 않은 구현 범위, 다음 개발자의 첫 작업과 완료 기준
-timestamp: '2026-12-14T18:20:00+09:00'
+timestamp: '2026-12-14T19:00:00+09:00'
 tags: [hiring, handoff, supabase, mvp]
 ---
 
@@ -10,7 +10,7 @@ tags: [hiring, handoff, supabase, mvp]
 
 **2026년 12월 14일 기준으로 조사와 설계, 전용 Supabase 프로젝트 생성까지 완료했다. MVP 구현은 사용자의 요청으로 시작 전이다.** 다음 담당자는 이 문서로 진행 상태를 확인하고 [개발 설계 명세서](hiring-intelligence-spec.md)에서 구현 계약을 읽는다. 사용자가 개발 시작을 요청하면 별도 앱 저장소의 로컬 환경에서 M1부터 진행한다.
 
-> **구현 전 확인 — 2026-12-14 방향 수정.** 이 문서는 수정 전 방향으로 쓰였다. 이후 사용자가 대상을 IT 기업 전 직무로 넓히고, 알림의 중심을 공고 수정에서 관심 기업의 새 공고로 옮겼다. MVP는 지원 회사 목록에서 고르는 화면으로 시작한다. [서비스 구상의 방향 수정](../ideas/hiring-intelligence.md)과 [유사 서비스 조사](../research/hiring-company-alert-services.md)를 먼저 읽는다. 대상, 첫 데모, 알림 채널, 데이터 모델을 사용자와 다시 맞춘 뒤 M1을 시작한다.
+> **구현 전 확인 — 2026-12-14 방향 수정.** 이 문서는 수정 전 방향으로 쓰였다. 이후 사용자가 대상을 개발자와 PM/PO로 정하고, 알림의 중심을 공고 수정에서 관심 기업의 새 공고로 옮겼다. 같은 날 조사에서 직행이 이 핵심 기능을 이미 제공함을 확인했고, 사용자는 [버티컬 도메인의 선제형 에이전트](vertical-proactive-agent-search.md)로 탐색을 넓히기로 했다. 채용 알림 MVP를 만들지는 정해지지 않았다. [서비스 구상의 방향 수정](../ideas/hiring-intelligence.md)과 [유사 서비스 조사](../research/hiring-company-alert-services.md)를 먼저 읽고, 구현 여부와 범위를 사용자에게 확인한 뒤 M1을 시작한다.
 
 ## 1. 다음 담당자가 알아야 할 제품 목표
 
