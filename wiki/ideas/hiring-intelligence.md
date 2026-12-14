@@ -2,7 +2,7 @@
 type: Idea
 title: 채용 공고 변화로 읽는 기업과 기술 수요
 description: 관심 기업의 채용 변화를 추적해 구직자와 기업에 필요한 시점에 근거와 함께 알려주는 서비스 구상
-timestamp: '2026-12-14T17:07:07+09:00'
+timestamp: '2026-12-14T17:14:59+09:00'
 status: exploring
 tags: [hiring, monitoring, ai, b2b]
 ---
@@ -46,3 +46,5 @@ tags: [hiring, monitoring, ai, b2b]
 ## 다음 행동
 
 [수집·활용 조사](../research/hiring-data-sources.md)에 따라 당근과 당근페이의 이용 범위를 먼저 확인한다. 권한 확인 중에는 합성 공고로 변경 감지를 검증한다. [4주 실험 계획](../experiments/hiring-alert-pilot.md)에 따라 실제 행동과 재사용을 기록한 뒤 고객군을 좁힌다.
+
+[개발 설계 명세서](../decisions/hiring-intelligence-spec.md)에서 구현 순서와 인수 테스트를 확인할 수 있다.

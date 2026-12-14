@@ -2,6 +2,8 @@
 
 ## 2026-12-14
 
+* **Creation**: [채용 공고 변화 알림 MVP 개발 설계 명세서](wiki/decisions/hiring-intelligence-spec.md)에 로컬 구현 순서, 운영 계정 확인 방법, 데이터 모델, 동기화와 알림 규칙, API 및 인수 기준을 정리했다. [아이디어](wiki/ideas/hiring-intelligence.md)와 조사·실험 문서에서 연결했다.
+
 * **Creation**: [채용 공고 변화 분석 구상](wiki/ideas/hiring-intelligence.md), [경쟁사 검토](wiki/research/hiring-competitors.md), [국내 채용 데이터와 조건부 요청 실측](wiki/research/hiring-data-sources.md), [4주 실험안](wiki/experiments/hiring-alert-pilot.md)을 연결했다. 기능과 이용 실적, 기술적 조회와 이용 권한, 측정 결과와 미실행 계획을 구분했다.
 
 ## 2026-12-09

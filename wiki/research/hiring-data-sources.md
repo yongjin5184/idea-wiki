@@ -2,7 +2,7 @@
 type: Research
 title: 국내 IT 기업 채용 데이터 수집과 변경 감지
 description: 6개 기업의 제공 방식과 이용 제약, Greenhouse 게시판 4곳의 실측값과 조건부 요청 설계
-timestamp: '2026-12-14T17:07:07+09:00'
+timestamp: '2026-12-14T17:14:59+09:00'
 tags: [greenhouse, supabase, vercel, etag]
 ---
 
@@ -55,3 +55,5 @@ tags: [greenhouse, supabase, vercel, etag]
 - 외부 제공 전 [저작권법 제93조](https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033063991)의 반복적·체계적 이용 관련 요건과 [직업안정법 제23조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1024682491)의 신고 대상 여부를 사업 형태별로 검토한다.
 
 [4주 실험 계획](../experiments/hiring-alert-pilot.md)에서 운영 비용과 알림 정확도를 함께 확인한다.
+
+[개발 설계 명세서](../decisions/hiring-intelligence-spec.md)에서 구현 순서와 인수 테스트를 확인할 수 있다.

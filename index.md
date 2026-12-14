@@ -49,6 +49,8 @@ okf_version: "0.1"
 
 ## 결정
 
+* [채용 공고 변화 알림 MVP 개발 설계 명세서](wiki/decisions/hiring-intelligence-spec.md) - 다른 개발자가 합성 공고로 시작할 수 있도록 Supabase 동기화와 권한, 변경 판정, 알림 API, 인수 테스트를 정의한 구현 초안
+
 * [투자 실패 확률을 낮춰주는 투자관리 솔루션 초안](wiki/decisions/investment-app-business-plan.md) - 사업계획서 작성 대상으로 투자 앱을 선택한 기록과 PSST 구조의 초안, 채워야 할 항목과 재검토 조건
 
 ## 시각 자료

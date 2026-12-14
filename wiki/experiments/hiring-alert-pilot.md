@@ -2,7 +2,7 @@
 type: Experiment
 title: 채용 변화 알림 4주 검증 계획
 description: 데이터 사용 범위와 동기화 비용을 확인한 뒤 사용자 행동과 유료 전환 가능성을 검증하는 미실행 실험안
-timestamp: '2026-12-14T17:07:07+09:00'
+timestamp: '2026-12-14T17:14:59+09:00'
 tags: [hiring, validation, pilot]
 ---
 
@@ -34,3 +34,5 @@ tags: [hiring, validation, pilot]
 알림별로 관측 시각, 원천과 공고 버전, 변경 유형, 발송 지연, 비용, 기존 알림 중복 여부, 사용자의 후속 행동을 기록한다. 사용자 식별 정보와 원문은 공개 위키에 올리지 않는다. 첫 고객군과 가격은 실험 결과에 따라 정한다.
 
 [수집 방식과 측정 기준](../research/hiring-data-sources.md) · [경쟁사 비교](../research/hiring-competitors.md)
+
+[개발 설계 명세서](../decisions/hiring-intelligence-spec.md)에서 구현 순서와 인수 테스트를 확인할 수 있다.

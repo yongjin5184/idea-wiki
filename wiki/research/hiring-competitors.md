@@ -2,7 +2,7 @@
 type: Research
 title: 채용 변화 알림과 시장 분석 경쟁사
 description: 국내 10개 서비스의 기능과 이용 근거를 구분하고 해외 채용 데이터 상품에서 검증할 가설을 정리
-timestamp: '2026-12-14T17:07:07+09:00'
+timestamp: '2026-12-14T17:14:59+09:00'
 tags: [hiring, competition, research]
 ---
 
@@ -36,3 +36,5 @@ tags: [hiring, competition, research]
 - [Competitors](https://competitors.io/competitor-hiring-tracking)와 [ChangeTower](https://changetower.com/solutions/job-posting-monitoring/)는 경쟁사 공고 추적과 페이지 변화 감지 자체도 상품화했음을 보여준다.
 
 국내 기업용 수요가 충분한지는 미확인이다. 대안이 적어 보이는 이유가 낮은 지불 의향일 수도 있다. [실험](../experiments/hiring-alert-pilot.md)에서는 기존 알림과 중복된 사례를 빼고 추가로 바뀐 행동을 묻는다. [데이터 이용 조건](hiring-data-sources.md)도 함께 검토한다.
+
+[개발 설계 명세서](../decisions/hiring-intelligence-spec.md)에서 구현 순서와 인수 테스트를 확인할 수 있다.
