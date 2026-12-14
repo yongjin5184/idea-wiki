@@ -8,7 +8,7 @@ okf_version: "0.1"
 
 ## 아이디어
 
-* [채용 공고 변화로 읽는 기업과 기술 수요](wiki/ideas/hiring-intelligence.md) - 관심 기업의 채용 변화를 추적해 구직자와 기업에 필요한 시점에 근거와 함께 알려주는 서비스 구상
+* [채용 공고 변화로 읽는 기업과 기술 수요](wiki/ideas/hiring-intelligence.md) - 관심 기업의 새 채용 공고와 변화를 IT 기업 전 직무 구직자에게 먼저 알려주는 서비스 구상과 방향 수정 기록
 
 * [카카오톡 대화 분석 서비스 구상](wiki/ideas/kakao-chat-analyzer.md) - 카톡 분석기의 개발 배경, 웹 MVP 우선순위, 운영자 보고서 사업화 가설과 미결정
 
@@ -21,6 +21,8 @@ okf_version: "0.1"
 ## 조사
 
 * [국내 IT 기업 채용 데이터 수집과 변경 감지](wiki/research/hiring-data-sources.md) - 6개 기업의 제공 방식과 이용 제약, Greenhouse 게시판 4곳의 실측값과 조건부 요청 설계
+
+* [관심 기업 채용 알림 유사 서비스와 이용 규모 추정](wiki/research/hiring-company-alert-services.md) - 관심 기업을 고르면 공식 채용 페이지의 새 공고를 알려주는 국내외 서비스의 기능과 공개 지표, 운영·이용 수준에 대한 추론
 
 * [채용 변화 알림과 시장 분석 경쟁사](wiki/research/hiring-competitors.md) - 국내 10개 서비스의 기능과 이용 근거를 구분하고 해외 채용 데이터 상품에서 검증할 가설을 정리
 

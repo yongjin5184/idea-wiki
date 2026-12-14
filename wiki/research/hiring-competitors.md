@@ -2,7 +2,7 @@
 type: Research
 title: 채용 변화 알림과 시장 분석 경쟁사
 description: 국내 10개 서비스의 기능과 이용 근거를 구분하고 해외 채용 데이터 상품에서 검증할 가설을 정리
-timestamp: '2026-12-14T17:14:59+09:00'
+timestamp: '2026-12-14T18:20:00+09:00'
 tags: [hiring, competition, research]
 ---
 
@@ -23,11 +23,13 @@ tags: [hiring, competition, research]
 | [미리모](https://apps.apple.com/kr/app/id6785185904) | 관심 회사와 검색 조건 저장, 신규·내용 변경·마감·재오픈 알림. 조사 당시 한국 앱스토어 평가 3건 | 알림 기능이 가장 유사하다. 평가 수로 사용자를 추정하지 않는다 |
 | [Velopers](https://velopers.kr/job-trends) | 기술별 공고·기업 수 집계. [2025년 기술 블로그 서비스 소개](https://news.hada.io/topic?id=19973) | 운영 흔적은 있으나 채용 기능 이용 규모 미확인 |
 | [비사이드 스킬트렌드](https://www.bside.best/skilltrends) | 직군별 기술 수요와 AI 전환 분석. 기간별 수집 범위 차이 명시 | 교육 콘텐츠와 인접한 대안 |
-| [잡 트렌드](https://www.jobs-trend.com/) | 재게시 추적과 기업 비교. [제작자 소개](https://m.ppomppu.co.kr/new/bbs_view.php?id=developer&no=27094)는 있으나 조사 중 직접 접속은 502, 검색 자료는 존재 | 운영 종료 판단 보류 |
+| [잡 트렌드](https://www.jobs-trend.com/) | 재게시 추적과 기업 비교. [제작자 소개](https://m.ppomppu.co.kr/new/bbs_view.php?id=developer&no=27094)는 있으나 첫 조사 때 직접 접속은 502였고 같은 날 재확인 때는 정상 응답했다 | 운영 중. 이용 규모 미확인 |
 | [HireTrace](https://hiretrace.kr/about) | 지난 공고와 기업 공시를 연결하는 아카이브. 동명 해외 제품 리뷰는 제외 | 이용 실적 미확인 |
 | [IT 채용 레이더](https://itchaeyong.com/insights) | 기술별 수요, 투자 기업 필터, [주간 알림](https://itchaeyong.com/alerts) | 구독자 규모 미확인 |
 | [NKLCBDT](https://nklcbdt.com/patch-notes) | 공고 변경 표시, 지원 시점 보관, 가상 지원 업데이트 | 개발 이력과 고객 실적을 구분 |
 | [입사전](https://ipsajeon.com/trend) | 홈페이지와 통계 페이지에서 HTTP 410 및 종료 공지 직접 확인 | 운영 경쟁사에서 제외. 종료 사유 미확인 |
+
+방향 수정 뒤 관심 기업의 새 공고 알림만 따로 조사했다. [유사 서비스와 이용 규모 추정](hiring-company-alert-services.md)에 미리모의 추가 지표, 같은 형태의 신규 앱 세 곳, 직행과 포털의 관심기업 알림, 위 소규모 서비스의 재확인 결과를 적었다.
 
 ## 해외 상품과 기회
 
