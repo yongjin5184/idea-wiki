@@ -8,6 +8,8 @@ okf_version: "0.1"
 
 ## 아이디어
 
+* [채용 공고 변화로 읽는 기업과 기술 수요](wiki/ideas/hiring-intelligence.md) - 관심 기업의 채용 변화를 추적해 구직자와 기업에 필요한 시점에 근거와 함께 알려주는 서비스 구상
+
 * [카카오톡 대화 분석 서비스 구상](wiki/ideas/kakao-chat-analyzer.md) - 카톡 분석기의 개발 배경, 웹 MVP 우선순위, 운영자 보고서 사업화 가설과 미결정
 
 * [스타·아이돌·셀럽을 따라 여행하는 앱 구상](wiki/ideas/celebrity-travel.md) - 글로벌 여행 코스, 협업 없는 초기 진입 가설, 콘텐츠·권리 검토와 검증 계획
@@ -17,6 +19,10 @@ okf_version: "0.1"
 * [자산 통합과 투자 학습 앱 구상](wiki/ideas/investment-dashboard.md) - 개인용 자산 조회·주식 주문·투자 학습 앱의 목표와 단계별 범위, 사업화 검토 사항
 
 ## 조사
+
+* [국내 IT 기업 채용 데이터 수집과 변경 감지](wiki/research/hiring-data-sources.md) - 6개 기업의 제공 방식과 이용 제약, Greenhouse 게시판 4곳의 실측값과 조건부 요청 설계
+
+* [채용 변화 알림과 시장 분석 경쟁사](wiki/research/hiring-competitors.md) - 국내 10개 서비스의 기능과 이용 근거를 구분하고 해외 채용 데이터 상품에서 검증할 가설을 정리
 
 * [카카오톡 분석 서비스의 경쟁·가격·사업화 검토](wiki/research/kakao-chat-market.md) - 공개 경쟁 기능과 리뷰, 유료 가격, 카카오 API 제약 및 기존 가정의 정정
 
@@ -34,6 +40,8 @@ okf_version: "0.1"
 등록된 문서가 없습니다.
 
 ## 실험
+
+* [채용 변화 알림 4주 검증 계획](wiki/experiments/hiring-alert-pilot.md) - 데이터 사용 범위와 동기화 비용을 확인한 뒤 사용자 행동과 유료 전환 가능성을 검증하는 미실행 실험안
 
 * [카카오톡 운영 보고서의 첫 결제·반복 사용 검증 계획](wiki/experiments/kakao-chat-paid-report.md) - 운영자 인터뷰, 두 번의 보고 주기, 실험 가격과 진행·수정 기준을 담은 미실행 계획
 
