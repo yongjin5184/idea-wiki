@@ -2,7 +2,7 @@
 type: Idea
 title: 채용 공고 변화로 읽는 기업과 기술 수요
 description: 관심 기업의 채용 변화를 추적해 구직자와 기업에 필요한 시점에 근거와 함께 알려주는 서비스 구상
-timestamp: '2026-12-14T17:14:59+09:00'
+timestamp: '2026-12-14T17:37:19+09:00'
 status: exploring
 tags: [hiring, monitoring, ai, b2b]
 ---
@@ -44,6 +44,8 @@ tags: [hiring, monitoring, ai, b2b]
 - 공고 수는 채용 인원과 다르다. 기술 언급만으로 실제 도입, 구매 의사나 투자 규모를 확정하지 않는다.
 
 ## 다음 행동
+
+[진행 상황과 개발 인수인계](../decisions/hiring-intelligence-handoff.md)에 전용 Supabase 프로젝트의 준비 상태와 로컬 구현을 시작할 때의 순서를 기록했다.
 
 [수집·활용 조사](../research/hiring-data-sources.md)에 따라 당근과 당근페이의 이용 범위를 먼저 확인한다. 권한 확인 중에는 합성 공고로 변경 감지를 검증한다. [4주 실험 계획](../experiments/hiring-alert-pilot.md)에 따라 실제 행동과 재사용을 기록한 뒤 고객군을 좁힌다.
 
