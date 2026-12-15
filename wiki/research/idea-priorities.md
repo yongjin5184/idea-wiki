@@ -2,7 +2,7 @@
 type: Research
 title: 1인 개발자가 먼저 검증할 아이디어 비교
 description: 여섯 제품 구상과 입시·부동산 조사를 비교하고 투자 근거 복기, 카톡 운영 보고서, 상권 후보지 비교의 진행·중단 조건을 제안한다
-timestamp: '2026-12-15T16:27:44+09:00'
+timestamp: '2026-12-15T21:33:50+09:00'
 tags: [prioritization, validation, solo-founder, proactive]
 ---
 
@@ -58,6 +58,8 @@ tags: [prioritization, validation, solo-founder, proactive]
 [카카오 공식 답변](https://devtalk.kakao.com/t/api/146860)에 따르면 이용자 간 대화 내역 조회 API가 제공되지 않는다. 따라서 선제 수집을 최우선으로 하면 순위가 낮아진다. 반대로 매주 보고서를 만드는 운영자 5명에게 이미 접근할 수 있다면 첫 결제 실험은 이쪽을 앞세울 수 있다. 먼저 이름을 가린 기존 보고서 양식을 확인한다. 원문은 운영자 기기에 두고 전주 대비 변화와 공유 가능한 요약 한 장만 만든다. [기존 실험안](../experiments/kakao-chat-paid-report.md)에 따라 5명 중 3명이 다음 주 다시 만들고 2명이 실제 결제하는지 본다.
 
 ### 상권 후보지 비교
+
+이 순위는 초기에 논의한 후보지 비교를 평가한 것이다. 이후 사용자가 [고객층과 영업시간으로 후보를 찾는 대화형 상권 AI](../ideas/startup-site-watch.md)로 범위를 넓혔다. [경쟁사 재검토](commercial-district-ai-services.md)와 [신당동 생활인구 검산](../experiments/commercial-district-watch.md)을 추가했다. 새 구상의 지불 의사는 아직 검증하지 않아 순위는 유지했다.
 
 [신당역 상권 인허가 실측](commercial-district-data-sources.md)에서 2026년 12월 11일까지 카페 개업 3건·폐업 3건은 다섯 날짜에 발생했다. 음식점 전체는 개업 22건·폐업 14건이었다. 한 상권의 표본이며 분기 집계와도 차이가 있다. 이 표본에서는 조회를 매일 해도 카페 변화가 있는 날은 드물다.
 

@@ -2,6 +2,8 @@
 
 ## 2026-12-15
 
+* **Update**: [대화형 상권 AI](wiki/ideas/startup-site-watch.md)에 내·외국인 전체를 대상으로 고객 조건을 저장해 새 후보를 찾는 구상을 반영했다. [경쟁 서비스](wiki/research/commercial-district-ai-services.md)에서 서울시 순위를 직접 조회하고 U+ 비가입자 이용, 마이프차 AI의 추천 대상, 오픈업 PRO 요금과 소상공인365 구독 범위를 확인했다. [공개 데이터](wiki/research/commercial-district-data-sources.md)에 250m 격자 자료의 제약을 보완하고 [신당동 관찰과 실험안](wiki/experiments/commercial-district-watch.md)을 [우선순위 비교](wiki/research/idea-priorities.md)에 연결했다. 제품 구현과 판매는 미정이다.
+
 * **Creation**: [1인 개발자의 아이디어 비교](wiki/research/idea-priorities.md)에 여섯 제품 구상과 입시·부동산 조사를 검토하고, 투자 근거 복기와 카톡 운영 보고서의 검증 순서 및 중단 조건을 제안했다. [채용 서비스 조사](wiki/research/hiring-company-alert-services.md)에 지원아·SEARCHJOB과 앱 이용 지표를 보완하고 웹 방문 횟수와 월간 이용자의 비교 한계를 정정했다. 제품 선택과 구현은 미정이다.
 
 * **Capture**: 사용자가 살펴본 [예비 창업자용 상권 후보지 감시 구상](wiki/ideas/startup-site-watch.md)을 새로 만들었다. 대상과 형태, 수집이 핵심이라는 관점, 최신 자료가 가장 중요하다는 기준은 사용자가 밝힌 것으로, 후보지 감시라는 키워드와 세 가지 이점, 임대 조건을 사용자 입력으로 채우는 방식은 Claude의 제안으로 구분했다. 만들지 여부는 미결정으로 남겼다. [공개 데이터 조사](wiki/research/commercial-district-data-sources.md)에 데이터 종류별 확보 가능성과 최소 지역 단위, 카드 매출·임대료·권리금의 경로, 신당역 상권의 2024~2026년 개업·폐업 실측값을 적었다. 분기 집계와 인허가 기준의 건수가 두 배쯤 다르고 이유를 확인하지 못했다는 점, 인허가 자료를 공식 API가 아닌 포털 내려받기로 받았다는 점을 한계로 남겼다. [기존 서비스 조사](wiki/research/commercial-district-ai-services.md)에 소상공인 AI 도우미에 12개 질문을 넣어 본 결과와 민간 서비스의 공개 지표를 적었다. [부동산 분야 조사](wiki/research/real-estate-vertical-ai-services.md)를 새로 만들었다. [개념 정리](wiki/concepts/vertical-proactive-agent.md)에 수집과 전달의 구분을 추가하고, [탐색 방향](wiki/decisions/vertical-proactive-agent-search.md)에 후속 논의와 Claude의 도메인 비교 의견을 적었다. 선별 기준 표는 고치지 않았다.

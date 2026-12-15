@@ -18,7 +18,7 @@ okf_version: "0.1"
 
 * [자산 통합과 투자 학습 앱 구상](wiki/ideas/investment-dashboard.md) - 개인용 자산 조회·주식 주문·투자 학습 앱의 목표와 단계별 범위, 사업화 검토 사항
 
-* [예비 창업자의 후보지를 지켜보는 상권 AI 구상](wiki/ideas/startup-site-watch.md) - 카페·음식점을 처음 차리려는 사람이 후보지 주변의 최근 변화를 대화로 확인하는 서비스 구상과 정부 AI 도우미와의 차이, 제안된 키워드와 미결정
+* [내 고객이 모이는 곳을 찾고 변화를 추적하는 대화형 상권 AI](wiki/ideas/startup-site-watch.md) - 독립 창업자가 목표 고객층과 영업시간을 대화로 정하고, 조건에 맞는 상권과 후보지의 변화를 확인하는 구상과 검증 과제
 
 ## 조사
 
@@ -26,7 +26,7 @@ okf_version: "0.1"
 
 * [상권 분석용 공개 데이터와 최신성, 신당역 상권 실측](wiki/research/commercial-district-data-sources.md) - 카페·음식점 창업 상권 분석에 쓸 공개 API의 범위와 최소 지역 단위, 카드 매출·임대료·권리금의 확보 경로, 신당역 상권의 2024~2026년 개업·폐업 실측값
 
-* [소상공인 AI 도우미와 민간 상권 분석 서비스](wiki/research/commercial-district-ai-services.md) - 정부 소상공인 AI 도우미에 12개 질문을 넣어 확인한 답변 범위와 한계, 민간 상권 분석·사장님용 AI 서비스의 공개 지표, 공개 데이터로 만든 서비스와의 차이
+* [상권 AI 경쟁 서비스의 고객층 검색과 변화 구독](wiki/research/commercial-district-ai-services.md) - 서울시 조건 검색 실험, U+ 이용 자격, 마이프차 AI와 오픈업 PRO의 대상·가격, 소상공인365의 대화와 구독 범위를 대조한다
 
 * [부동산 분야의 대화형 AI 서비스](wiki/research/real-estate-vertical-ai-services.md) - 국내 매물 탐색·시세 질의·권리 분석에 붙은 대화형 AI와 미국 포털의 ChatGPT 앱 사례, 대화 창구가 범용 AI로 옮겨 간다는 관찰
 
@@ -54,6 +54,8 @@ okf_version: "0.1"
 * [버티컬 AI와 선제형 에이전트](wiki/concepts/vertical-proactive-agent.md) - 특정 분야 데이터 위에 대화형 AI를 붙인 서비스의 이름과 세 단계 구분, 선제형의 경계를 직행과 쓰론 사례로 정리
 
 ## 실험
+
+* [신당동 생활인구 비교와 고객 조건 구독 실험](wiki/experiments/commercial-district-watch.md) - 인접한 250m 격자의 전체·내국인·외국인 구성과 시간대 차이를 검산하고, 무료 서비스 대비 후보지 발견과 재구매를 시험하는 방법을 제안한다
 
 * [채용 변화 알림 4주 검증 계획](wiki/experiments/hiring-alert-pilot.md) - 데이터 사용 범위와 동기화 비용을 확인한 뒤 사용자 행동과 유료 전환 가능성을 검증하는 미실행 실험안
 
