@@ -2,6 +2,8 @@
 
 ## 2026-12-15
 
+* **Creation**: [서울 생활인구 실험 6가지](wiki/experiments/commercial-district-backtest.md)에서 목표층 증가와 전체 인구 감소, 주중·주말 구성, 순위 진입, 다섯 조건의 신규 후보와 후속 2주·4주 지속성을 검증했다. [상권 AI 구상](wiki/ideas/startup-site-watch.md)과 [신당동 실험](wiki/experiments/commercial-district-watch.md), [공개 데이터 조사](wiki/research/commercial-district-data-sources.md)에 결과를 연결했다. 실제 고객 행동과 지불 의사는 미검증이다.
+
 * **Update**: [대화형 상권 AI](wiki/ideas/startup-site-watch.md)에 내·외국인 전체를 대상으로 고객 조건을 저장해 새 후보를 찾는 구상을 반영했다. [경쟁 서비스](wiki/research/commercial-district-ai-services.md)에서 서울시 순위를 직접 조회하고 U+ 비가입자 이용, 마이프차 AI의 추천 대상, 오픈업 PRO 요금과 소상공인365 구독 범위를 확인했다. [공개 데이터](wiki/research/commercial-district-data-sources.md)에 250m 격자 자료의 제약을 보완하고 [신당동 관찰과 실험안](wiki/experiments/commercial-district-watch.md)을 [우선순위 비교](wiki/research/idea-priorities.md)에 연결했다. 제품 구현과 판매는 미정이다.
 
 * **Creation**: [1인 개발자의 아이디어 비교](wiki/research/idea-priorities.md)에 여섯 제품 구상과 입시·부동산 조사를 검토하고, 투자 근거 복기와 카톡 운영 보고서의 검증 순서 및 중단 조건을 제안했다. [채용 서비스 조사](wiki/research/hiring-company-alert-services.md)에 지원아·SEARCHJOB과 앱 이용 지표를 보완하고 웹 방문 횟수와 월간 이용자의 비교 한계를 정정했다. 제품 선택과 구현은 미정이다.

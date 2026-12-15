@@ -2,7 +2,7 @@
 type: Idea
 title: 내 고객이 모이는 곳을 찾고 변화를 추적하는 대화형 상권 AI
 description: 독립 창업자가 목표 고객층과 영업시간을 대화로 정하고, 조건에 맞는 상권과 후보지의 변화를 확인하는 구상과 검증 과제
-timestamp: '2026-12-15T21:34:32+09:00'
+timestamp: '2026-12-15T21:58:23+09:00'
 status: exploring
 tags: [idea, commercial-district, startup, agent, vertical]
 ---
@@ -59,7 +59,7 @@ tags: [idea, commercial-district, startup, agent, vertical]
 - **반복 관찰** — 변화를 확인하고 다음 주에도 조건을 유지하는가? 기존 매장 운영자의 영업시간 조정 수요는 별도 집단에서 검증한다.
 - **미결정** — 서울 밖의 범위, 계정·가격·전달 주기, 임대 조건 입력 방식, 추정 지표 제공 범위, 구현 착수 여부를 정하지 않았다.
 
-[신당동 관찰과 다음 실험](../experiments/commercial-district-watch.md)에서 먼저 실제 변화 빈도를 확인한 뒤, 무료 도구와 같은 과제를 비교하고 유료 재요청을 측정하는 방법을 제안한다. [아이디어 우선순위 비교](../research/idea-priorities.md)는 이전 구상을 평가한 기록이다.
+[서울 생활인구 실험 6가지](../experiments/commercial-district-backtest.md)에서 고객 조건에 따라 상위 후보가 달라지고, 검색 지역과 비교 기간에 따라 신규 후보 수가 달라지는 것을 확인했다. 우선 후보지 비교에 집중하고, 변화가 있을 때 재검토를 돕는 방식을 제안한다. [신당동 관찰과 사용자 실험](../experiments/commercial-district-watch.md)에 정리한 무료 도구 비교, 실제 답사와 유료 재요청은 아직 검증하지 않았다. [아이디어 우선순위 비교](../research/idea-priorities.md)는 이전 구상을 평가한 기록이다.
 
 ## 출처와 관련 문서
 

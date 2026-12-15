@@ -55,6 +55,7 @@ okf_version: "0.1"
 
 ## 실험
 
+* [서울 생활인구로 검증한 상권 검색과 변화 알림 실험 6가지](wiki/experiments/commercial-district-backtest.md) - 고객 조건별 순위와 주중·주말 구성, 신규 후보 수와 2주·4주 지속성을 서울 생활인구로 검증한다
 * [신당동 생활인구 비교와 고객 조건 구독 실험](wiki/experiments/commercial-district-watch.md) - 인접한 250m 격자의 전체·내국인·외국인 구성과 시간대 차이를 검산하고, 무료 서비스 대비 후보지 발견과 재구매를 시험하는 방법을 제안한다
 
 * [채용 변화 알림 4주 검증 계획](wiki/experiments/hiring-alert-pilot.md) - 데이터 사용 범위와 동기화 비용을 확인한 뒤 사용자 행동과 유료 전환 가능성을 검증하는 미실행 실험안

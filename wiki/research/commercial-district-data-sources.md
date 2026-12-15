@@ -2,7 +2,7 @@
 type: Research
 title: 상권 분석용 공개 데이터와 최신성, 신당역 상권 실측
 description: 카페·음식점 창업 상권 분석에 쓸 공개 API의 범위와 최소 지역 단위, 카드 매출·임대료·권리금의 확보 경로, 신당역 상권의 2024~2026년 개업·폐업 실측값
-timestamp: '2026-12-15T21:34:32+09:00'
+timestamp: '2026-12-15T21:58:23+09:00'
 tags: [commercial-district, data, research, open-api]
 ---
 
@@ -10,7 +10,7 @@ tags: [commercial-district, data, research, open-api]
 
 **서울에 한정하면 공개 데이터만으로 상권 분석의 재료를 대부분 얻는다. 전국으로 넓히면 매출과 유동인구가 빈다. 개업·폐업은 일 단위 인허가 자료가 가장 최신이고, 분기 집계는 반년 가까이 늦다.** 2026-12-15에 조사했다. [후보지 감시 구상](../ideas/startup-site-watch.md)의 근거 문서다.
 
-대부분은 데이터셋 설명 페이지와 명세로 확인했다. 상권 경계·점포 수·음식점 인허가와 서울 생활인구 파일을 내려받아 확인했다. [신당동 격자 분석](../experiments/commercial-district-watch.md)은 공개 ZIP으로 검산했다. 이전에 연결이 막혔던 서울시 공식 API의 응답과 호출 제한은 검증하지 않았다.
+대부분은 데이터셋 설명 페이지와 명세로 확인했다. 상권 경계·점포 수·음식점 인허가와 서울 생활인구 파일을 내려받아 확인했다. [신당동 격자 분석](../experiments/commercial-district-watch.md)과 [서울 생활인구 실험 6가지](../experiments/commercial-district-backtest.md)는 공개 ZIP으로 검산했다. 이전에 연결이 막혔던 서울시 공식 API의 응답과 호출 제한은 검증하지 않았다.
 
 ## 데이터 종류별 확보 가능성
 
