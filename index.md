@@ -18,7 +18,15 @@ okf_version: "0.1"
 
 * [자산 통합과 투자 학습 앱 구상](wiki/ideas/investment-dashboard.md) - 개인용 자산 조회·주식 주문·투자 학습 앱의 목표와 단계별 범위, 사업화 검토 사항
 
+* [예비 창업자의 후보지를 지켜보는 상권 AI 구상](wiki/ideas/startup-site-watch.md) - 카페·음식점을 처음 차리려는 사람이 후보지 주변의 최근 변화를 대화로 확인하는 서비스 구상과 정부 AI 도우미와의 차이, 제안된 키워드와 미결정
+
 ## 조사
+
+* [상권 분석용 공개 데이터와 최신성, 신당역 상권 실측](wiki/research/commercial-district-data-sources.md) - 카페·음식점 창업 상권 분석에 쓸 공개 API의 범위와 최소 지역 단위, 카드 매출·임대료·권리금의 확보 경로, 신당역 상권의 2024~2026년 개업·폐업 실측값
+
+* [소상공인 AI 도우미와 민간 상권 분석 서비스](wiki/research/commercial-district-ai-services.md) - 정부 소상공인 AI 도우미에 12개 질문을 넣어 확인한 답변 범위와 한계, 민간 상권 분석·사장님용 AI 서비스의 공개 지표, 공개 데이터로 만든 서비스와의 차이
+
+* [부동산 분야의 대화형 AI 서비스](wiki/research/real-estate-vertical-ai-services.md) - 국내 매물 탐색·시세 질의·권리 분석에 붙은 대화형 AI와 미국 포털의 ChatGPT 앱 사례, 대화 창구가 범용 AI로 옮겨 간다는 관찰
 
 * [국내 IT 기업 채용 데이터 수집과 변경 감지](wiki/research/hiring-data-sources.md) - 6개 기업의 제공 방식과 이용 제약, Greenhouse 게시판 4곳의 실측값과 조건부 요청 설계
 

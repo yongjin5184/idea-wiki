@@ -1,5 +1,9 @@
 # 연대기
 
+## 2026-12-15
+
+* **Capture**: 사용자가 살펴본 [예비 창업자용 상권 후보지 감시 구상](wiki/ideas/startup-site-watch.md)을 새로 만들었다. 대상과 형태, 수집이 핵심이라는 관점, 최신 자료가 가장 중요하다는 기준은 사용자가 밝힌 것으로, 후보지 감시라는 키워드와 세 가지 이점, 임대 조건을 사용자 입력으로 채우는 방식은 Claude의 제안으로 구분했다. 만들지 여부는 미결정으로 남겼다. [공개 데이터 조사](wiki/research/commercial-district-data-sources.md)에 데이터 종류별 확보 가능성과 최소 지역 단위, 카드 매출·임대료·권리금의 경로, 신당역 상권의 2024~2026년 개업·폐업 실측값을 적었다. 분기 집계와 인허가 기준의 건수가 두 배쯤 다르고 이유를 확인하지 못했다는 점, 인허가 자료를 공식 API가 아닌 포털 내려받기로 받았다는 점을 한계로 남겼다. [기존 서비스 조사](wiki/research/commercial-district-ai-services.md)에 소상공인 AI 도우미에 12개 질문을 넣어 본 결과와 민간 서비스의 공개 지표를 적었다. [부동산 분야 조사](wiki/research/real-estate-vertical-ai-services.md)를 새로 만들었다. [개념 정리](wiki/concepts/vertical-proactive-agent.md)에 수집과 전달의 구분을 추가하고, [탐색 방향](wiki/decisions/vertical-proactive-agent-search.md)에 후속 논의와 Claude의 도메인 비교 의견을 적었다. 선별 기준 표는 고치지 않았다.
+
 ## 2026-12-14
 
 * **Capture**: 사용자가 아이디어 탐색을 [버티컬 도메인의 선제형 에이전트](wiki/decisions/vertical-proactive-agent-search.md)로 넓히기로 한 결정과, 시장 규모·선점 여부로 도메인을 고르자는 사용자 제안, 그에 대한 검토 의견과 선별 기준 초안을 기록했다. 도메인 후보 여섯 개는 조사 전 제안으로 표시했다. [용어 정리](wiki/concepts/vertical-proactive-agent.md)에 버티컬 AI·에이전트·선제형의 구분과 직행을 선제형으로 볼 수 있다는 사용자 지적에 따른 정정을 적었다. [입시 분야 조사](wiki/research/admissions-vertical-ai-services.md)를 새로 만들었다. [채용 유사 서비스 조사](wiki/research/hiring-company-alert-services.md)에는 직행의 트래픽 근거와 로그인 후 확인한 알림 설정·에이전트 동작·한계를 추가하고, 관심 기업 알림을 확인하지 못했다는 앞선 기록을 정정했다. [채용 구상](wiki/ideas/hiring-intelligence.md)의 대상을 사용자 결정대로 개발자와 PM/PO로 고치고, [명세서](wiki/decisions/hiring-intelligence-spec.md)와 [인수인계](wiki/decisions/hiring-intelligence-handoff.md)의 안내문을 갱신했다. 채용 알림 MVP의 구현 여부는 미결정으로 남겼다.
