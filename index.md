@@ -22,6 +22,8 @@ okf_version: "0.1"
 
 ## 조사
 
+* [1인 개발자가 먼저 검증할 아이디어 비교](wiki/research/idea-priorities.md) - 여섯 제품 구상과 입시·부동산 조사를 비교하고 투자 근거 복기, 카톡 운영 보고서, 상권 후보지 비교의 진행·중단 조건을 제안한다
+
 * [상권 분석용 공개 데이터와 최신성, 신당역 상권 실측](wiki/research/commercial-district-data-sources.md) - 카페·음식점 창업 상권 분석에 쓸 공개 API의 범위와 최소 지역 단위, 카드 매출·임대료·권리금의 확보 경로, 신당역 상권의 2024~2026년 개업·폐업 실측값
 
 * [소상공인 AI 도우미와 민간 상권 분석 서비스](wiki/research/commercial-district-ai-services.md) - 정부 소상공인 AI 도우미에 12개 질문을 넣어 확인한 답변 범위와 한계, 민간 상권 분석·사장님용 AI 서비스의 공개 지표, 공개 데이터로 만든 서비스와의 차이
