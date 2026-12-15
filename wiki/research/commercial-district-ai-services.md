@@ -2,7 +2,7 @@
 type: Research
 title: 상권 AI 경쟁 서비스의 고객층 검색과 변화 구독
 description: 서울시 조건 검색 실험, U+ 이용 자격, 마이프차 AI와 오픈업 PRO의 대상·가격, 소상공인365의 대화와 구독 범위를 대조한다
-timestamp: '2026-12-15T21:34:32+09:00'
+timestamp: '2026-12-15T23:42:08+09:00'
 tags: [commercial-district, competition, research, ai]
 ---
 
@@ -118,6 +118,10 @@ tags: [commercial-district, competition, research, ai]
 개인이 비용을 지불할 이유로 검증할 것은 **무료 도구로 찾은 후보가 어떻게 달라지고, 다음 검토에서 어떤 수작업이 줄어드는가**다. 프랜차이즈 본사와 공공기관이 지불한 금액을 개인의 구독료 근거로 쓰지 않는다.
 
 공개 화면·문서 확인 기준으로는 대화에서 지정한 고객층, 영업시간과 증가 기준을 함께 저장하고 전체 지역을 재검색해 신규 후보를 통지하는 기능이 남은 가설이다. 소상공인 AI 도우미는 시범운영 중이므로 정식 출시 때 동일 과제로 다시 비교한다. 나이스비즈맵·창톡·KB의 대화형 분석 범위와 기업용 개별 계약 기능은 확인하지 못했다.
+
+## 방문 수요 예측으로 넓힐 때
+
+[KT TrIP·PredictHQ와 여러 채널의 신호](commercial-district-demand.md)도 비교했다. 등록한 영업장에 대한 예측을 사전에 남기고, 행사 일정과 날씨만으로 한 예측보다 실제 오차가 줄어드는지 [별도 실험](../experiments/commercial-district-viral.md)으로 검증한다.
 
 ## 관련 문서
 

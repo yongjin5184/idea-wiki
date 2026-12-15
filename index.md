@@ -22,6 +22,7 @@ okf_version: "0.1"
 
 ## 조사
 
+* [상권 AI의 구매 고객과 여러 채널의 방문 수요 신호](wiki/research/commercial-district-demand.md) - 고객이 돈을 내는 결정과 반복 사용 이유, 서울 외식업 개업 규모, SNS와 행사 정보의 수집 제약 및 경쟁 제품을 비교한다
 * [1인 개발자가 먼저 검증할 아이디어 비교](wiki/research/idea-priorities.md) - 여섯 제품 구상과 입시·부동산 조사를 비교하고 투자 근거 복기, 카톡 운영 보고서, 상권 후보지 비교의 진행·중단 조건을 제안한다
 
 * [상권 분석용 공개 데이터와 최신성, 신당역 상권 실측](wiki/research/commercial-district-data-sources.md) - 카페·음식점 창업 상권 분석에 쓸 공개 API의 범위와 최소 지역 단위, 카드 매출·임대료·권리금의 확보 경로, 신당역 상권의 2024~2026년 개업·폐업 실측값
@@ -55,6 +56,7 @@ okf_version: "0.1"
 
 ## 실험
 
+* [성수·서촌 콘텐츠 공개 전후의 생활인구와 주말 수요 예측 실험](wiki/experiments/commercial-district-viral.md) - 두 공개 사례의 직전·직후 주말을 비교하고 여러 채널의 관심 신호가 행사 일정만으로 한 예측에 얼마나 보탬이 되는지 시험하는 방법
 * [서울 생활인구로 검증한 상권 검색과 변화 알림 실험 6가지](wiki/experiments/commercial-district-backtest.md) - 고객 조건별 순위와 주중·주말 구성, 신규 후보 수와 2주·4주 지속성을 서울 생활인구로 검증한다
 * [신당동 생활인구 비교와 고객 조건 구독 실험](wiki/experiments/commercial-district-watch.md) - 인접한 250m 격자의 전체·내국인·외국인 구성과 시간대 차이를 검산하고, 무료 서비스 대비 후보지 발견과 재구매를 시험하는 방법을 제안한다
 
@@ -66,6 +68,7 @@ okf_version: "0.1"
 
 ## 결정
 
+* [대화형 상권 AI 사업계획서](wiki/decisions/commercial-district-business-plan.md) - 서울 독립 창업자의 첫 답사 후보 비교부터 다점포의 수요 예측까지 고객·시장·판매·손익과 12주 검증 기준을 제안한다
 * [버티컬 도메인의 선제형 에이전트로 아이디어 탐색 방향 전환](wiki/decisions/vertical-proactive-agent-search.md) - 채용 알림 조사에서 얻은 결론과 사용자가 제안한 도메인 선별 방식, 그에 대한 검토 의견과 선별 기준 초안
 
 * [채용 공고 변화 알림 MVP 진행 상황과 개발 인수인계](wiki/decisions/hiring-intelligence-handoff.md) - Supabase 프로젝트 생성과 용량 점검 결과, 아직 시작하지 않은 구현 범위, 다음 개발자의 첫 작업과 완료 기준

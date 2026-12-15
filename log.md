@@ -2,6 +2,8 @@
 
 ## 2026-12-15
 
+* **Creation**: [대화형 상권 AI 사업계획서](wiki/decisions/commercial-district-business-plan.md)에 첫 유료 상품, 1인 운영 손익과 12주 검증 기준을 제안했다. [고객·시장 조사](wiki/research/commercial-district-demand.md)에 서울 개업 자료와 여러 채널의 이용 제약을 정리하고 [성수·서촌 사례](wiki/experiments/commercial-district-viral.md)에서 사후 관찰과 사전 예측 시험을 분리했다. [제품 구상](wiki/ideas/startup-site-watch.md)에 발견·관찰·예측을 연결했다. 가격과 구현은 미확정이다.
+
 * **Update**: [대화형 상권 AI](wiki/ideas/startup-site-watch.md)에 [생활인구 실험 6가지](wiki/experiments/commercial-district-backtest.md)를 근거로 고객층 검색과 답사 후보 비교를 먼저 시험하는 방안을 정리했다. 지역 범위와 연휴에 따른 알림 빈도의 한계, 실제 답사·결제·매출에 대한 검증 과제를 명시했다. 구현 순서는 제안 단계다.
 
 * **Creation**: [서울 생활인구 실험 6가지](wiki/experiments/commercial-district-backtest.md)에서 목표층 증가와 전체 인구 감소, 주중·주말 구성, 순위 진입, 다섯 조건의 신규 후보와 후속 2주·4주 지속성을 검증했다. [상권 AI 구상](wiki/ideas/startup-site-watch.md)과 [신당동 실험](wiki/experiments/commercial-district-watch.md), [공개 데이터 조사](wiki/research/commercial-district-data-sources.md)에 결과를 연결했다. 실제 고객 행동과 지불 의사는 미검증이다.
