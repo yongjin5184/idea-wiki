@@ -2,13 +2,15 @@
 type: Decision
 title: 자리봄 대화 중심 레이아웃 구현안
 description: 쓰론 채팅에서 확인한 화면 전환을 바탕으로 대화 속 지도와 비교표, 확대 보기, 추적 패널의 동작과 검증 기준을 정한다
-timestamp: '2026-12-16T20:24:36+09:00'
+timestamp: '2026-12-16T21:28:08+09:00'
 tags: [commercial-district, chat, layout, prototype]
 ---
 
 # 자리봄 대화 중심 레이아웃 구현안
 
 **2026-12-16 시안 결정** — 사용자는 [쓰론 기본 채팅](https://throneinvest.ai/home/chat)의 사용 방식을 원했다. 첫 화면을 하나의 대화로 구성한다. 지도와 비교 결과는 해당 질문의 답변 안에 붙인다. 큰 지도가 필요할 때 확대하고, 추적 목록은 대화를 떠나지 않고 연다. [기존 시안](../experiments/commercial-district-prototype.md)은 비교용으로 남긴다.
+
+시안을 이어서 개발할 때는 [개발 인수인계](commercial-district-chat-handoff.md)에서 실행 방법과 테스트를 먼저 확인한다. 비교한 동과 전체 탐색 범위를 분리하는 과제가 남아 있다.
 
 ## 직접 확인한 동작과 적용 방법
 

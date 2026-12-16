@@ -2,7 +2,7 @@
 type: Decision
 title: 대화형 상권 AI 사업계획서
 description: 서울 독립 창업자의 첫 답사 후보 비교부터 다점포의 수요 예측까지 고객·시장·판매·손익과 12주 검증 기준을 제안한다
-timestamp: '2026-12-16T20:01:42+09:00'
+timestamp: '2026-12-16T21:28:08+09:00'
 tags: [commercial-district, business-plan, psst, validation]
 ---
 
@@ -22,7 +22,7 @@ tags: [commercial-district, business-plan, psst, validation]
 | 핵심 가치 | 직접 비교하는 시간을 줄이고, 전체 인구 순위에서 빠진 후보와 일시적 행사로 붐빈 곳을 구분한다 |
 | 반복 매출 | 상가 중개업자의 다음 상담과 다점포 운영자의 지점별 정기 검토에서 재구매·갱신을 검증한다 |
 | 우선 투자 | 서울의 고객층 검색, 지도 비교, 저장 조건 재계산. SNS 예측은 별도 실험으로 운영한다 |
-| 현재 단계 | [로컬 시안](../experiments/commercial-district-prototype.md)에서 서울 조건 검색, 지도, 세 동의 임차비 비교, 저장 조건의 과거 변화를 점검했다. 대화형 AI와 자동 수집·알림, 고객 실험, 예측 검증은 남아 있다 |
+| 현재 단계 | [지도형 시안](../experiments/commercial-district-prototype.md)과 [대화형 시안](commercial-district-chat-handoff.md)에서 서울 조건 검색, 지도, 임차비 비교, 추적을 점검했다. 모델 연동, 자동 수집·알림, 고객 실험, 예측 검증은 남아 있다 |
 
 ## 1. 문제 인식 (Problem)
 
