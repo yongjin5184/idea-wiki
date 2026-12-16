@@ -2,6 +2,8 @@
 
 ## 2026-12-16
 
+* **Update**: [자리봄 대화형 시안 점검](wiki/decisions/commercial-district-chat-layout.md)에 네 화면 폭에서 검증한 동작과 후속 질문, 추적 저장, 보고서 출력 결과를 남겼다.
+
 * **Creation**: [자리봄 대화 중심 레이아웃 구현안](wiki/decisions/commercial-district-chat-layout.md)에 쓰론에서 확인한 동작과 자리봄의 지도 확대, 대화 기록, 추적 패널, 모바일 검증 기준을 정리했다.
 
 * **Update**: [자리봄 상권 검색 프로토타입과 대화형 AI 사용 흐름](wiki/experiments/commercial-district-prototype.md)에 카페·한식 검색 결과와 지도·임차비 비교·저장 조건 재계산을 기록했다. [제품 구상](wiki/ideas/startup-site-watch.md)과 [사업계획서](wiki/decisions/commercial-district-business-plan.md)에 기능 점검 결과와 대화형 AI 설계, 남은 고객 검증을 구분했다.
