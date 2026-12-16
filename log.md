@@ -2,6 +2,8 @@
 
 ## 2026-12-16
 
+* **Update**: [서울 생활인구·매출·경쟁과 임대료 검증 8가지](wiki/experiments/commercial-district-sales.md)를 추가하고 제품 구상과 사업계획서에 목표층 탐색, 기존 매출 대조, 직접 입력하는 임차 조건을 중심으로 화면을 검증할 근거를 남겼다.
+
 * **Update**: [상권 AI 제품 구상](wiki/ideas/startup-site-watch.md)에 Discovery·Monitoring·Prediction을 고객별 혜택과 연결하고 차별화 가설, 관찰 결과, 미결정을 구분했다. [사업계획서](wiki/decisions/commercial-district-business-plan.md)에 첫 판매부터 예측 검증까지 단계별 투자 기준을 추가했다.
 
 * **Update**: [상권 AI 사업계획서](wiki/decisions/commercial-district-business-plan.md)에 [숙박 창업자·중개업자 수요](wiki/research/commercial-district-lodging.md)와 [서울 427개 동 주간·심야 비교](wiki/experiments/commercial-district-night.md)를 연결했다. [도시민박업 계약 전 확인](wiki/research/commercial-district-permits.md)은 주소 조회와 서류·현장 확인을 구분해 후속 기능으로 기록했다.
