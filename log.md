@@ -2,6 +2,8 @@
 
 ## 2026-12-16
 
+* **Update**: [자리봄 상권 검색 프로토타입과 대화형 AI 사용 흐름](wiki/experiments/commercial-district-prototype.md)에 카페·한식 검색 결과와 지도·임차비 비교·저장 조건 재계산을 기록했다. [제품 구상](wiki/ideas/startup-site-watch.md)과 [사업계획서](wiki/decisions/commercial-district-business-plan.md)에 기능 점검 결과와 대화형 AI 설계, 남은 고객 검증을 구분했다.
+
 * **Update**: [서울 생활인구·매출·경쟁과 임대료 검증 8가지](wiki/experiments/commercial-district-sales.md)를 추가하고 제품 구상과 사업계획서에 목표층 탐색, 기존 매출 대조, 직접 입력하는 임차 조건을 중심으로 화면을 검증할 근거를 남겼다.
 
 * **Update**: [상권 AI 제품 구상](wiki/ideas/startup-site-watch.md)에 Discovery·Monitoring·Prediction을 고객별 혜택과 연결하고 차별화 가설, 관찰 결과, 미결정을 구분했다. [사업계획서](wiki/decisions/commercial-district-business-plan.md)에 첫 판매부터 예측 검증까지 단계별 투자 기준을 추가했다.

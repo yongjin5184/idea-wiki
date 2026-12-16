@@ -2,7 +2,7 @@
 type: Experiment
 title: 서울 생활인구·매출·경쟁과 임대료 검증 8가지
 description: 2024~2025년 행정동별 매출과 2023년 상가임대차 조사를 구분해 분석하고, 추천 순위의 한계와 다음 화면 검증 과제를 정리한다
-timestamp: '2026-12-16T16:09:50+09:00'
+timestamp: '2026-12-16T20:01:42+09:00'
 tags: [commercial-district, seoul, sales, rent, experiment]
 ---
 
@@ -77,6 +77,8 @@ tags: [commercial-district, seoul, sales, rent, experiment]
 [국토부 상업·업무용 매매](https://www.data.go.kr/data/15126463/openapi.do)는 매매가격이다. [서울시 임대시세](https://golmok.seoul.go.kr/intendedOwner/intendedOwnerAnalysis.do)는 지역 추정치다. [한국부동산원](https://www.reb.or.kr/reb/cm/cntnts/cntntsView.do?cntntsId=1052&mi=9803)은 분기별 지역·상권 통계를 제공한다. [연립·다세대 전월세](https://www.data.go.kr/data/15126473/openapi.do)는 주거용 계약 비교용이다. 주소만으로 일반 민간 상가 특정 호실의 실제 계약 월세를 조회하는 범용 공공 API는 이번 조사에서 확인하지 못했다.
 
 ## 5. 다음 검증 제안
+
+2026-12-16 후속 작업으로 [자리봄 시안](commercial-district-prototype.md)에서 서울 상권 검색 두 건, 후보 비교 계산, 관심 지역과 조건 저장을 점검했다. 아래 사용자 시험과 지불 의사 검증은 아직 진행하지 않았다.
 
 예비 창업자와 중개업자에게 같은 후보 2~3곳을 비교하도록 한다. 기존 방식과 비교 화면의 순서를 번갈아 배정한다. 후보를 고른 이유, 조사 시간, 임대료 출처 오인, 실제 답사 변경 및 다음 상담 재사용 여부를 기록한다. 가격을 모르면 월세를 역산하거나 범위를 입력하게 한다. 기준 월매출과 사용자가 정한 허용 부담률을 함께 표시한다. 자동 수익률, 폐업 경보, 실시간 SNS 예측은 별도 검증이 필요하다.
 
