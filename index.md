@@ -22,6 +22,8 @@ okf_version: "0.1"
 
 ## 조사
 
+* [서울 숙박 창업자와 상업용 부동산 중개업자의 입지 분석 수요](wiki/research/commercial-district-lodging.md) - 서울 도시민박 등록 추이와 중개사무소 규모를 구분하고, 숙박 후보지 비교와 상담 보고서의 유료 수요를 검증하는 방법을 정리한다
+* [외국인관광 도시민박업 계약 전 등록 요건 확인](wiki/research/commercial-district-permits.md) - 주소로 확인할 건축물 정보와 집주인·입주민·관할 구청에 물을 사항을 구분하고, 매물 비교와 규정 변경 알림의 후속 개발 범위를 제안한다
 * [상권 AI의 구매 고객과 여러 채널의 방문 수요 신호](wiki/research/commercial-district-demand.md) - 고객이 돈을 내는 결정과 반복 사용 이유, 서울 외식업 개업 규모, SNS와 행사 정보의 수집 제약 및 경쟁 제품을 비교한다
 * [1인 개발자가 먼저 검증할 아이디어 비교](wiki/research/idea-priorities.md) - 여섯 제품 구상과 입시·부동산 조사를 비교하고 투자 근거 복기, 카톡 운영 보고서, 상권 후보지 비교의 진행·중단 조건을 제안한다
 
@@ -56,6 +58,7 @@ okf_version: "0.1"
 
 ## 실험
 
+* [서울 427개 행정동의 주간·심야 단기체류 외국인 비교](wiki/experiments/commercial-district-night.md) - 2026년 9~11월 시간대별 생활인구로 숙박 입지 후보의 순위 변화를 확인하고 객실 수요 검증에 필요한 자료를 구분한다
 * [성수·서촌 콘텐츠 공개 전후의 생활인구와 주말 수요 예측 실험](wiki/experiments/commercial-district-viral.md) - 두 공개 사례의 직전·직후 주말을 비교하고 여러 채널의 관심 신호가 행사 일정만으로 한 예측에 얼마나 보탬이 되는지 시험하는 방법
 * [서울 생활인구로 검증한 상권 검색과 변화 알림 실험 6가지](wiki/experiments/commercial-district-backtest.md) - 고객 조건별 순위와 주중·주말 구성, 신규 후보 수와 2주·4주 지속성을 서울 생활인구로 검증한다
 * [신당동 생활인구 비교와 고객 조건 구독 실험](wiki/experiments/commercial-district-watch.md) - 인접한 250m 격자의 전체·내국인·외국인 구성과 시간대 차이를 검산하고, 무료 서비스 대비 후보지 발견과 재구매를 시험하는 방법을 제안한다

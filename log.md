@@ -1,5 +1,9 @@
 # 연대기
 
+## 2026-12-16
+
+* **Update**: [상권 AI 사업계획서](wiki/decisions/commercial-district-business-plan.md)에 [숙박 창업자·중개업자 수요](wiki/research/commercial-district-lodging.md)와 [서울 427개 동 주간·심야 비교](wiki/experiments/commercial-district-night.md)를 연결했다. [도시민박업 계약 전 확인](wiki/research/commercial-district-permits.md)은 주소 조회와 서류·현장 확인을 구분해 후속 기능으로 기록했다.
+
 ## 2026-12-15
 
 * **Creation**: [대화형 상권 AI 사업계획서](wiki/decisions/commercial-district-business-plan.md)에 첫 유료 상품, 1인 운영 손익과 12주 검증 기준을 제안했다. [고객·시장 조사](wiki/research/commercial-district-demand.md)에 서울 개업 자료와 여러 채널의 이용 제약을 정리하고 [성수·서촌 사례](wiki/experiments/commercial-district-viral.md)에서 사후 관찰과 사전 예측 시험을 분리했다. [제품 구상](wiki/ideas/startup-site-watch.md)에 발견·관찰·예측을 연결했다. 가격과 구현은 미확정이다.

@@ -2,7 +2,7 @@
 type: Research
 title: 상권 AI의 구매 고객과 여러 채널의 방문 수요 신호
 description: 고객이 돈을 내는 결정과 반복 사용 이유, 서울 외식업 개업 규모, SNS와 행사 정보의 수집 제약 및 경쟁 제품을 비교한다
-timestamp: '2026-12-15T23:42:08+09:00'
+timestamp: '2026-12-16T11:59:23+09:00'
 tags: [commercial-district, demand, customers, competition]
 ---
 
@@ -46,6 +46,10 @@ tags: [commercial-district, demand, customers, competition]
 집계 기준은 서비스 업종 코드 CS100001~CS100010, 커피·음료 CS100010, 제과점 CS100005, 개업_점포_수다. 외식 16,794행에서 분기·행정동·업종 조합 중복은 없었다. 이 파일의 행정동 코드는 425개다. [생활인구 실험](../experiments/commercial-district-backtest.md)의 427개와 행 기준으로 결합하지 않았다.
 
 **한계** — 프랜차이즈와 동일 사업자의 추가 출점이 섞일 수 있고 입지를 찾다가 개업하지 않은 사람은 빠진다. 예비 창업자 수, 독립 점포 비율, 유료 고객 수는 알 수 없다. 인허가와 상권분석서비스의 개업 정의도 [기존 조사](commercial-district-data-sources.md)에서 차이를 확인했다. 이 통계는 영업 규모를 가늠할 분모로만 쓴다.
+
+### 외식업 밖에서 추가로 확인한 고객군
+
+2026-12-16 [숙박·중개 시장 조사](commercial-district-lodging.md)를 추가했다. 서울의 2025년 외국인관광 도시민박업 신규 등록은 1,835건이다. 중개업자는 상담 건수와 재사용 빈도로 구매 기회를 추정한다. 두 지표를 외식업 개업 건수에 더하지 않는다. [심야 체류 분석](../experiments/commercial-district-night.md)과 [계약 전 등록 요건 점검](commercial-district-permits.md)이 실제 후보 선택을 바꾸는지 확인한다.
 
 ## 여러 채널에서 무엇을 관찰할 것인가
 
