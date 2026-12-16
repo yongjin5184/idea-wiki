@@ -2,8 +2,8 @@
 type: Idea
 title: 내 고객이 모이는 곳을 찾고 변화를 추적하는 대화형 상권 AI
 description: 창업자·중개업자·점주가 고객 조건으로 입지를 발견하고 변화를 관찰하며 다음 수요를 예측하는 서비스의 가치와 남은 검증 과제
-timestamp: '2026-12-16T21:28:30+09:00'
-status: exploring
+timestamp: '2026-12-16T23:55:25+09:00'
+status: building
 tags: [idea, commercial-district, startup, agent, vertical]
 ---
 
@@ -13,7 +13,7 @@ tags: [idea, commercial-district, startup, agent, vertical]
 
 **2026-12-16 진행 상황** — [자리봄 프로토타입과 대화형 사용 흐름](../experiments/commercial-district-prototype.md)에 검색 결과와 화면별 동작을 기록했다. 현재 시안은 문장에서 정해진 조건을 찾아 서울 행정동을 정렬한다. 지도에서 후보를 고르고 임차비를 비교하며 과거 분기의 변화를 확인할 수 있다. 대화형 AI, 자동 수집·알림, 수요 예측은 후속 과제다.
 
-[대화 중심 레이아웃](../decisions/commercial-district-chat-layout.md)을 로컬에 구현했다. 답변 안에서 지도와 표를 확인하고 추적 패널에서 저장 조건을 관리한다. [개발 인수인계](../decisions/commercial-district-chat-handoff.md)에 소스 복원법과 실제로 확인한 문제를 정리했다. 현재 대화에서 상위 두 곳을 비교해 달라고 한 뒤 직전 조건을 추적하면 그 두 곳만 추적한다.
+[대화 중심 레이아웃](../decisions/commercial-district-chat-layout.md)을 구현하고 [Codex 질문 실험](../experiments/commercial-district-codex.md)에서 30개 문장의 해석을 검증했다. 상위 두 곳을 비교한 뒤에도 전체 조건으로 새 후보를 찾거나 비교한 곳만 지켜볼 수 있다. [개발 인수인계](../decisions/commercial-district-chat-handoff.md)에 실행 절차와 남은 과제를 정리했다.
 
 ## Discovery · Monitoring · Prediction
 

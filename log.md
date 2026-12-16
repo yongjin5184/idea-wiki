@@ -2,6 +2,8 @@
 
 ## 2026-12-16
 
+* **Update**: [자리봄 Codex 질문 실험](wiki/experiments/commercial-district-codex.md)에 30문항의 검증 결과와 재생 한계를 기록했다. [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md)를 비공개 저장소 기준으로 바꾸고, 검색 범위와 비교 후보의 분리 및 작업 과정 표시를 제품 문서에 반영했다.
+
 * **Creation**: [자리봄 개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md)에 로컬 복원·빌드 방법, 코드와 데이터 구조, Chrome 테스트 결과를 기록했다. 두 후보 비교 후 추적 범위가 좁아지는 현상과 연령·지역 해석 문제의 재현 절차, 후속 검증 기준을 추가했다.
 
 * **Update**: [자리봄 대화형 시안 점검](wiki/decisions/commercial-district-chat-layout.md)에 네 화면 폭에서 검증한 동작과 후속 질문, 추적 저장, 보고서 출력 결과를 남겼다.

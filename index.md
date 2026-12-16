@@ -58,6 +58,7 @@ okf_version: "0.1"
 
 ## 실험
 
+* [자리봄 Codex 질문 해석과 추적 범위 검증](wiki/experiments/commercial-district-codex.md) - 한국어 질문 30개의 조건 추출 결과, 저장 응답으로 지도와 추적을 검증한 방법, 실시간 연동 전 남은 과제
 * [자리봄 상권 검색 프로토타입과 대화형 AI 사용 흐름](wiki/experiments/commercial-district-prototype.md) - 서울 상권 검색 두 건의 실제 순위와 지도·임차비 비교·조건 저장 결과를 기록하고, 후속 질문으로 지도를 바꾸는 AI 설계와 사용자 시험을 제안한다
 * [서울 생활인구·매출·경쟁과 임대료 검증 8가지](wiki/experiments/commercial-district-sales.md) - 2024~2025년 행정동별 매출과 2023년 상가임대차 조사를 구분해 분석하고, 추천 순위의 한계와 다음 화면 검증 과제를 정리한다
 * [서울 427개 행정동의 주간·심야 단기체류 외국인 비교](wiki/experiments/commercial-district-night.md) - 2026년 9~11월 시간대별 생활인구로 숙박 입지 후보의 순위 변화를 확인하고 객실 수요 검증에 필요한 자료를 구분한다
