@@ -2,7 +2,7 @@
 type: Idea
 title: 내 고객이 모이는 곳을 찾고 변화를 추적하는 대화형 상권 AI
 description: 창업자·중개업자·점주가 고객 조건으로 입지를 발견하고 변화를 관찰하며 다음 수요를 예측하는 서비스의 가치와 남은 검증 과제
-timestamp: '2026-12-16T20:01:42+09:00'
+timestamp: '2026-12-16T20:13:24+09:00'
 status: exploring
 tags: [idea, commercial-district, startup, agent, vertical]
 ---
@@ -12,6 +12,8 @@ tags: [idea, commercial-district, startup, agent, vertical]
 **내 고객이 모이는 곳을 찾고, 달라진 점을 확인하고, 다음 수요를 준비한다.** 창업자와 중개업자, 매장 운영자가 사업 목적을 대화로 설명하면 AI가 고객 조건을 정리하고 지도에서 후보지를 비교하도록 돕는 서비스 구상이다. 사용자가 자리를 비운 동안에도 새 자료가 나오면 저장한 조건으로 다시 살펴본다.
 
 **2026-12-16 진행 상황** — [자리봄 프로토타입과 대화형 사용 흐름](../experiments/commercial-district-prototype.md)에 검색 결과와 화면별 동작을 기록했다. 현재 시안은 문장에서 정해진 조건을 찾아 서울 행정동을 정렬한다. 지도에서 후보를 고르고 임차비를 비교하며 과거 분기의 변화를 확인할 수 있다. 대화형 AI, 자동 수집·알림, 수요 예측은 후속 과제다.
+
+다음 시안은 [대화 중심 레이아웃](../decisions/commercial-district-chat-layout.md)을 따른다. 질문에 해당하는 지도와 표를 답변 안에서 조작하고 추적 패널을 열어 조건을 저장한다.
 
 ## Discovery · Monitoring · Prediction
 
