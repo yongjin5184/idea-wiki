@@ -1,5 +1,9 @@
 # 연대기
 
+## 2026-12-18
+
+* **Update** — [자리봄 개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md#11)에 분기 추정매출·점포와 고객 조건 9가지의 분기 평균 생활인구를 매주 수집해 회원의 대화와 두 지도에 연결한 결과를 기록했다. 서울시 정정본과 7월 말 파일 형식 변화, 내장 자료와의 대조, 운영 검증 수치를 남겼다. [제품 구상](wiki/ideas/startup-site-watch.md)과 [개발 로드맵](wiki/research/commercial-district-site-fit.md#6)의 자료 기준 시점을 고쳤다.
+
 ## 2026-12-17
 
 * **Update** — [자리봄 서울 상권 데이터 운영 기록](wiki/decisions/commercial-district-chat-handoff.md#10)에 GitHub Actions 예약, Supabase 적재 57,558행 대조와 일반음식점 재실행 결과를 기록했다. [제품 구상](wiki/ideas/startup-site-watch.md)과 [개발 로드맵](wiki/research/commercial-district-site-fit.md#6)에 서교동 고객층 비교와 회원별 변화 감지의 남은 범위를 반영했다.

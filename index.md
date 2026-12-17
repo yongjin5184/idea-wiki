@@ -75,7 +75,7 @@ okf_version: "0.1"
 
 ## 결정
 
-* [자리봄 대화형 상권 분석 시안 개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) - Gemini 후속 질문과 회원 기록, Vercel 배포, 서울 생활인구·음식점 인허가 정기 수집과 Supabase 적재 검증·복구 절차
+* [자리봄 대화형 상권 분석 시안 개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) - Gemini 후속 질문과 회원 기록, Vercel 배포, 서울 생활인구·인허가·분기 매출의 정기 수집과 회원 대화·지도 연결, 적재 검증·복구 절차
 * [자리봄 대화 중심 레이아웃 구현안](wiki/decisions/commercial-district-chat-layout.md) - 쓰론 채팅에서 확인한 화면 전환을 바탕으로 대화 속 지도와 비교표, 확대 보기, 추적 패널의 동작과 검증 기준을 정한다
 * [대화형 상권 AI 사업계획서](wiki/decisions/commercial-district-business-plan.md) - 서울 독립 창업자의 첫 답사 후보 비교부터 다점포의 수요 예측까지 고객·시장·판매·손익과 12주 검증 기준을 제안한다
 * [버티컬 도메인의 선제형 에이전트로 아이디어 탐색 방향 전환](wiki/decisions/vertical-proactive-agent-search.md) - 채용 알림 조사에서 얻은 결론과 사용자가 제안한 도메인 선별 방식, 그에 대한 검토 의견과 선별 기준 초안

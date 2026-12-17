@@ -2,7 +2,7 @@
 type: Research
 title: 사람이 많은 동네에서 내 가게가 버틸 자리까지
 description: 상권 분석 영상과 게시글 5개를 서울 4개 업종의 순위와 대조하고, 매물별 필요 주문·처리 능력·현장 기록을 검증할 제품 순서를 제안한다
-timestamp: '2026-12-17T21:13:52+09:00'
+timestamp: '2026-12-18T04:00:00+09:00'
 tags: [commercial-district, site-selection, fieldwork, unit-economics, validation]
 ---
 
@@ -104,7 +104,7 @@ tags: [commercial-district, site-selection, fieldwork, unit-economics, validatio
 
 ## 6. 자동 수집 결과와 첫 변화 판정 실험
 
-[배포한 앱의 데이터 설명](https://github.com/yongjin5184/jaribom/blob/a775518122603ab93483e75238411ecfbabc5780/data/README.md)과 [인수인계](../decisions/commercial-district-chat-handoff.md)에 따르면 현재 행정동 검색은 2025년 4분기까지의 집계 파일을 사용한다. 회원이 조건을 저장하고 과거 자료를 다시 볼 수 있다. [정기 수집 설정과 초기 적재 검증](../decisions/commercial-district-chat-handoff.md#10)은 마쳤다. 아직 회원별 조건을 자동으로 다시 계산하지 않는다.
+[배포한 앱의 데이터 설명](https://github.com/yongjin5184/jaribom/blob/a775518122603ab93483e75238411ecfbabc5780/data/README.md)과 [인수인계](../decisions/commercial-district-chat-handoff.md)에 따르면 현재 행정동 검색은 2025년 4분기까지의 집계 파일을 사용한다. 회원이 조건을 저장하고 과거 자료를 다시 볼 수 있다. [정기 수집 설정과 초기 적재 검증](../decisions/commercial-district-chat-handoff.md#10)은 마쳤다. 12월 18일부터 운영 회원의 검색과 지도는 [최근 8개 분기 집계](../decisions/commercial-district-chat-handoff.md#11)를 쓴다. 아직 회원별 조건을 자동으로 다시 계산하지 않는다.
 
 ### 서교동에서 전체 인구와 목표 고객층의 방향이 달랐다
 
@@ -125,7 +125,7 @@ tags: [commercial-district, site-selection, fieldwork, unit-economics, validatio
 |---|---|---|
 | [행정동 내국인 생활인구](https://data.seoul.go.kr/dataList/OA-23016/S/1/datasetView.do) | 16주를 확보했다. 온전한 한 주가 추가되면 주별 조건을 다시 계산하도록 제안한다 | 시간대별 고객층 규모 변화. 매물 앞 통행·구매는 미확인 |
 | [휴게음식점](https://data.seoul.go.kr/dataList/OA-16095/S/1/datasetView.do)·[일반음식점](https://data.seoul.go.kr/dataList/OA-16094/S/1/datasetView.do) 인허가 | 112일간의 인허가·폐업과 최초 영업 상태를 적재했다. 이후 상태별 건수 변화를 기록한다 | 자치구·업태별 증감. 특정 점포의 폐업 사유는 알 수 없다 |
-| 행정동 [추정매출](https://data.seoul.go.kr/dataList/OA-22175/S/1/datasetView.do)·[점포](https://data.seoul.go.kr/dataList/OA-22172/S/1/datasetView.do) | 자동 수집은 미구현이다. 두 자료가 같은 분기로 확인되면 함께 갱신하는 방안을 제안한다 | 기존 점포의 소비·경쟁 맥락. 이번 주 생활인구 증가를 매출 증가로 해석하지 않는다 |
+| 행정동 [추정매출](https://data.seoul.go.kr/dataList/OA-22175/S/1/datasetView.do)·[점포](https://data.seoul.go.kr/dataList/OA-22172/S/1/datasetView.do) | 매주 월요일 두 자료의 공통 8개 분기를 함께 검증해 적재하고 회원의 대화와 지도에 연결했다. 최신은 2026년 2분기다 | 기존 점포의 소비·경쟁 맥락. 이번 주 생활인구 증가를 매출 증가로 해석하지 않는다 |
 
 [공개 자료별 지연과 단위](commercial-district-data-sources.md)가 다르므로 카드마다 관측 기간과 마지막 확인 시각을 표시한다. 매물 월세·주방 처리량·실제 입장과 주문은 사용자 입력이나 현장 확인으로 보완한다.
 
