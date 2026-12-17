@@ -22,6 +22,7 @@ okf_version: "0.1"
 
 ## 조사
 
+* [사람이 많은 동네에서 내 가게가 버틸 자리까지](wiki/research/commercial-district-site-fit.md) - 상권 분석 영상과 게시글 5개를 서울 4개 업종의 순위와 대조하고, 매물별 필요 주문·처리 능력·현장 기록을 검증할 제품 순서를 제안한다
 * [서울 숙박 창업자와 상업용 부동산 중개업자의 입지 분석 수요](wiki/research/commercial-district-lodging.md) - 서울 도시민박 등록 추이와 중개사무소 규모를 구분하고, 숙박 후보지 비교와 상담 보고서의 유료 수요를 검증하는 방법을 정리한다
 * [외국인관광 도시민박업 계약 전 등록 요건 확인](wiki/research/commercial-district-permits.md) - 주소로 확인할 건축물 정보와 집주인·입주민·관할 구청에 물을 사항을 구분하고, 매물 비교와 규정 변경 알림의 후속 개발 범위를 제안한다
 * [상권 AI의 구매 고객과 여러 채널의 방문 수요 신호](wiki/research/commercial-district-demand.md) - 고객이 돈을 내는 결정과 반복 사용 이유, 서울 외식업 개업 규모, SNS와 행사 정보의 수집 제약 및 경쟁 제품을 비교한다

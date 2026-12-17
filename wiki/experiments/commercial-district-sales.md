@@ -2,7 +2,7 @@
 type: Experiment
 title: 서울 생활인구·매출·경쟁과 임대료 검증 8가지
 description: 2024~2025년 행정동별 매출과 2023년 상가임대차 조사를 구분해 분석하고, 추천 순위의 한계와 다음 화면 검증 과제를 정리한다
-timestamp: '2026-12-16T20:01:42+09:00'
+timestamp: '2026-12-17T13:01:37+09:00'
 tags: [commercial-district, seoul, sales, rent, experiment]
 ---
 
@@ -14,6 +14,8 @@ tags: [commercial-district, seoul, sales, rent, experiment]
 **우선 검증할 제품은 답사할 두세 곳을 비교하는 도구다.** 생활인구로 후보를 넓히고 기존 점포의 매출, 경쟁, 실제 임차 조건을 나란히 표시한다. 단순 성장 점수로 창업 성공을 예측할 근거는 부족하다.
 
 [제품 구상](../ideas/startup-site-watch.md)에서 제안한 목표층 검색의 사업적 가치를 [앞선 생활인구 실험](commercial-district-backtest.md)에 이어 점검했다. [사업계획서](../decisions/commercial-district-business-plan.md)의 다음 과제는 실제 사용자가 매물 비교에서 이 정보를 어떻게 해석하는지 확인하는 것이다.
+
+[후속 분석](../research/commercial-district-site-fit.md)에서는 같은 분기의 생활인구와 점포당 추정매출 상위 20곳이 얼마나 겹치는지 네 업종에서 비교했다. 아래 3절은 전 분기 자료로 다음 분기의 매출 상위 25%를 살펴본 실험이다.
 
 ## 1. 분석 범위
 

@@ -2,7 +2,7 @@
 type: Decision
 title: 대화형 상권 AI 사업계획서
 description: 서울 독립 창업자의 첫 답사 후보 비교부터 다점포의 수요 예측까지 고객·시장·판매·손익과 12주 검증 기준을 제안한다
-timestamp: '2026-12-16T21:28:08+09:00'
+timestamp: '2026-12-17T13:01:37+09:00'
 tags: [commercial-district, business-plan, psst, validation]
 ---
 
@@ -100,6 +100,8 @@ tags: [commercial-district, business-plan, psst, validation]
 차별화 후보는 독립 사업자가 한 번 말한 조건으로 **새 지역 검색 → 후보지 비교 → 변화의 지속성 재확인 → 실제 결과 기록**을 이어가는 경험이다. [경쟁사 조사](../research/commercial-district-ai-services.md)를 바탕으로 무료 도구와 같은 과제를 수행시켜 소요 시간, 잘못 적용한 조건, 실제 후보 변경과 결제를 비교한다.
 
 ### 2.4 1인 개발 범위
+
+2026년 12월 17일 추가 제안 — [매물별 답사표 검증](../research/commercial-district-site-fit.md)을 첫 판매 실험에 포함한다. 같은 동의 매물 두 곳에 필요한 점심 주문 수와 좌석·주방이 감당할 수 있는 양을 나란히 놓는다. 일주일 뒤 어떤 근거로 재방문하거나 임차 조건을 다시 물었는지 확인한다. 결제 결과와 실제 답사 행동은 따로 기록한다.
 
 - **첫 판매** — 신청서와 수작업 검토, 서울 상권 비교 시안과 PDF 보고서를 활용한다. 한 동에 매물이 여러 개면 임차 조건을 별도 표로 비교한다. 시안은 OpenStreetMap 기반이며 네이버 지도 연동은 검토 중이다.
 - **유료 수요 확인 후** — Next.js·Vercel 화면과 Supabase PostgreSQL·PostGIS를 후보로 둔다. [네이버 지도 다각형](https://navermaps.github.io/maps.js.ncp/docs/naver.maps.Polygon.html)으로 집계 경계를 표현하는 방안을 검토한다. 지도에 보이는 점포를 별도로 저장할 수 있다고 전제하지 않는다.
