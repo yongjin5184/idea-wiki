@@ -2,6 +2,8 @@
 
 ## 2026-12-17
 
+* **Update** — [자리봄 추천 개발 로드맵](wiki/research/commercial-district-site-fit.md#5)에 기존 7개 기능의 우선순위와 [자료 수집·변경 감지를 먼저 시작하는 제안](wiki/research/commercial-district-site-fit.md#6)을 구분해 기록했다. [제품 구상](wiki/ideas/startup-site-watch.md)에서 첫 수집 실험과 발송 전 검증 기준을 연결했다.
+
 * **Creation** — [사람이 많은 동네에서 내 가게가 버틸 자리까지](wiki/research/commercial-district-site-fit.md)에서 상권 분석 영상과 게시글 5개를 검토하고 서울 4개 업종의 생활인구와 점포당 추정매출 순위를 대조했다. 제품 구상과 사업계획서에 매물별 주문량·처리 능력·반복 답사 검증을 제안했다.
 
 * **Update** — [자리봄 운영 사이트](https://jaribom-two.vercel.app/)를 [제품 구상](wiki/ideas/startup-site-watch.md)에 연결했다. [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md#8)에 GitHub와 Vercel 자동 배포, 미리보기 격리, 회원 초기화 오류 수정, 운영 검증 결과와 롤백 절차를 기록했다.
