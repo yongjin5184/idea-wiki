@@ -1,5 +1,9 @@
 # 연대기
 
+## 2026-12-17
+
+* **Update** — [자리봄 개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md)에 Gemini 후속 질문과 진행 표시, 독립 로그인, SQLite·Supabase 저장 검증 결과와 Vercel 배포 전 점검 사항을 기록했다. [제품 구상](wiki/ideas/startup-site-watch.md)에 회원이 다른 브라우저에서 이어갈 수 있는 작업과 자동 관찰의 남은 범위를 반영했다.
+
 ## 2026-12-16
 
 * **Update**: [자리봄 Codex 질문 실험](wiki/experiments/commercial-district-codex.md)에 30문항의 검증 결과와 재생 한계를 기록했다. [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md)를 비공개 저장소 기준으로 바꾸고, 검색 범위와 비교 후보의 분리 및 작업 과정 표시를 제품 문서에 반영했다.
