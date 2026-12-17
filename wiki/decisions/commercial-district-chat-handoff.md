@@ -1,16 +1,16 @@
 ---
 type: Decision
 title: 자리봄 대화형 상권 분석 시안 개발 인수인계
-description: Gemini로 후속 질문을 처리하는 흐름, 회원별 대화 저장, SQLite와 Supabase 환경 분리, 회귀 테스트와 Vercel 배포 전 점검 사항
-timestamp: '2026-12-17T11:58:05+09:00'
+description: Gemini 후속 질문과 회원별 대화 저장, 로컬·미리보기·운영 환경의 차이, GitHub와 Vercel 자동 배포 절차 및 검증 결과
+timestamp: '2026-12-17T12:47:27+09:00'
 tags: [commercial-district, chat, prototype, handoff, testing]
 ---
 
 # 자리봄 대화형 상권 분석 시안 개발 인수인계
 
-**2026년 12월 17일 현재, 자리봄 개발 환경에서 Gemini와 대화하고 로그인해 이전 검색을 이어갈 수 있다.** Supabase에 회원 기록을 저장하고 다시 읽는 동작까지 확인했다. Vercel 운영 변수 등록과 앱 배포는 남아 있다.
+**2026년 12월 17일 [자리봄 운영 사이트](https://jaribom-two.vercel.app/)를 Vercel에 배포했다.** 게스트는 가입 없이 서울 상권을 검색하고 후보를 비교할 수 있다. 로그인하면 Gemini에 후속 질문을 하고 Supabase에 저장한 대화를 다시 열 수 있다. [자동 배포와 복구 절차](#9)는 9절에 정리했다.
 
-이 기록은 비공개 앱 저장소의 개발 작업본을 기준으로 한다. 새로 복제할 때는 3절의 서버 파일이 있는지 확인하고 루트의 README와 data/README를 먼저 읽는다. 이전 작업공간의 임시 ZIP과 Python 빌더는 필요하지 않다.
+개발 기준은 비공개 앱 저장소의 `main`이다. 새 환경에서는 루트의 README와 data/README를 먼저 읽는다. 이전 작업공간의 임시 ZIP과 Python 빌더는 필요하지 않다.
 
 상권 순위와 지도는 브라우저가 서울 집계 자료로 계산한다. Gemini는 질문에서 검색 조건을 찾고, 키가 없는 환경에서는 규칙 기반 검색을 쓴다. [Codex 질문 실험](../experiments/commercial-district-codex.md)은 저장된 응답을 재생한다. 세 경로를 구분해 검증한다.
 
@@ -25,7 +25,7 @@ tags: [commercial-district, chat, prototype, handoff, testing]
 | Discovery · 발견 | 질문·후속 질문, 조건 직접 선택, 지도와 순위, 상세 추이, 최대 세 동 비교, 임차비 계산, 인쇄 | 임의의 문장 해석, 동일 동의 여러 매물, 서울 전역 골목 단위 분석 |
 | Monitoring · 관찰 | 관심 동과 검색 조건을 따로 저장하고 2025년 분기별 변화를 재계산 | 정기 수집, 갱신 감지, 백그라운드 실행, 실제 알림 |
 | Prediction · 예측 | [콘텐츠 공개 전후 연구](../experiments/commercial-district-viral.md)만 진행 | 날씨·행사·허용된 SNS 자료로 사전 예측하고 실제 결과와 오차 비교 |
-| 서비스 운영 | Node.js 서버, Gemini 응답 스트리밍, 전용 로그인, 개발·운영 DB 분리 | 이메일 확인과 계정 복구, Vercel 배포, 네이버 지도, 결제, 고객 검증 |
+| 서비스 운영 | Gemini 응답 스트리밍, 전용 로그인, 회원 기록 저장, GitHub와 Vercel 자동 배포 | 이메일 확인과 계정 복구, 사용자별 사용량 제한, 네이버 지도, 결제, 고객 검증 |
 
 첫 화면의 질문과 주제별 대화는 미리 넣은 예시다. 순위와 지도는 실제 집계 자료로 계산한다. ‘확인한 작업’은 적용 조건·자료 기간·표본 수·정렬 기준을 설명한다. 모델의 실행 로그나 실제 사용자의 질문 기록으로 해석하지 않는다. 브랜드명 ‘자리봄’은 가칭이다.
 
@@ -42,14 +42,14 @@ npm run dev
 
 개발 서버가 출력하는 루프백 주소를 사용한다. 기본 포트는 60600이다. 다른 작업과 충돌하면 PORT 환경변수를 지정한다. 소스가 바뀐 뒤에는 브라우저를 새로고침한다.
 
-| 경로 | 사용법 |
+| 로컬 개발 경로 | 사용법 |
 |---|---|
 | `/chat.html` | 일반 대화와 회원 로그인. 입력창 아래 Gemini 안내로 연결 여부를 확인한다 |
 | `/chat.html?progress=demo` | 첫 답변의 작업 요약을 한 번 재생한다 |
 | `/chat.html?codex=demo` | + 버튼에서 검증 질문을 고른다. 외부 모델 호출 없이 저장한 해석을 적용한다 |
 | `/` | 초기 지도 중심 화면과 비교한다 |
 
-`npm run build`는 두 HTML을 dist에 생성한다. 개발 중 실제 대화를 시험하려면 루트의 `.env.example`을 `.env`로 복사하고 서버용 `GEMINI_API_KEY`를 설정한 뒤 서버를 재시작한다. 키 없이도 규칙 검색과 저장 응답 재생을 시험할 수 있다. 환경 파일과 로컬 DB는 커밋하지 않는다.
+`npm run build`는 두 HTML과 `chat.js`를 `dist/`에 생성한다. 개발 중 실제 대화를 시험하려면 루트의 `.env.example`을 `.env`로 복사하고 서버용 `GEMINI_API_KEY`를 설정한 뒤 서버를 재시작한다. 키 없이도 규칙 검색과 저장 응답 재생을 시험할 수 있다. 환경 파일과 로컬 DB는 커밋하지 않는다.
 
 ## 3. 코드를 읽는 순서
 
@@ -63,7 +63,9 @@ npm run dev
 | `labels.js`, `map.js` | 배경 지명과 Canvas 지도. `mountMap`, `highlight`, `enlarge`, `unmount`가 질문별 지도와 확대 지도를 관리한다. 새로 그리기 전에 기존 관찰자를 해제한다 |
 | `session.js` | `openChat`, `locationChat`, `last`, `filters`, `append`, `save`가 대화 선택, 입력, 직접 조건 선택, 저장을 맡는다 |
 | `search.js`, `gemini.js` | `ask`가 질문의 처리 경로를 정한다. `askGemini`가 문맥과 질문을 보내고 `showLookup`이 모델이 고른 조건을 검증한다 |
-| `scripts/server.mjs`, `scripts/gemini.mjs` | 로그인 상태에 맞춰 대화 화면을 만들고 Gemini 요청과 스트리밍을 처리한다 |
+| `bootstrap.js` | 회원 상태를 먼저 불러온 뒤 `chat.js`를 실행한다. Codex 재생은 회원 기록을 요청하지 않는다 |
+| `scripts/server.mjs`, `api/`, `scripts/api.mjs` | 로컬 서버와 Vercel 함수가 같은 API 처리 코드를 사용한다. 운영 요청의 출처와 세션을 검사하고 미리보기에서 회원 API를 차단한다 |
+| `scripts/gemini.mjs` | Gemini에 질문과 대화 문맥을 보내고 텍스트와 검색 조건을 스트리밍한다 |
 | `account.js`, `scripts/accounts.mjs`, `scripts/account-store.mjs` | 브라우저의 가입·저장 화면, 서버의 세션 확인, 환경에 따른 DB 연결을 맡는다 |
 | `chat.js` | `bind`에서 시작한다. `answer`, `sortMap`, `detail`, `choose`, `applyPick`, `confirmWatch`, `openPanel`, `revisit`로 화면과 저장을 연결한다 |
 | `replay.js` | 질문과 저장 문장이 일치하면 검증한 조건을 적용한다. 일치하지 않으면 질문 목록을 안내한다 |
@@ -167,37 +169,46 @@ npm run dev
 
 **대화 저장과 모델에 전달하는 문맥은 범위가 다르다.** 회원이 같은 환경의 다른 브라우저에서 로그인하면 대화, 검색 조건, 관심 동, 비교 후보, 임차 입력값과 설정을 불러온다. 그중 다음 질문에 필요한 일부만 6절의 기준으로 전송한다. 게스트 기록은 가입 시 자동으로 합치지 않는다.
 
-| 구분 | 로컬 개발 | 운영 설정 |
-|---|---|---|
-| 실행 | `npm run dev` | Node.js 서버에서 `npm run start:production` |
-| 회원 기록 | SQLite 파일 | Supabase PostgreSQL의 전용 비공개 스키마 |
-| Gemini 키가 있을 때 | 게스트와 회원 | 회원만 사용하며 게스트는 기본 검색 가능 |
-| 설정 출처 | 로컬 환경 파일과 시스템 환경변수 | 배포 호스트의 서버 환경변수 |
+| 구분 | 로컬 개발 | Vercel Preview | Vercel Production |
+|---|---|---|---|
+| 실행 계기 | `npm run dev` | 작업 브랜치 푸시 | `main` 변경 |
+| 시작 화면 | `/chat.html`에서 대화, `/`에서 지도 | `/`에서 대화, `/map.html`에서 지도 | [대화](https://jaribom-two.vercel.app/) · [지도](https://jaribom-two.vercel.app/map.html) |
+| 회원 기록 | 로컬 SQLite | 게스트 전용, 회원 DB 연결 없음 | Supabase PostgreSQL의 전용 비공개 스키마 |
+| Gemini | 키 설정 시 게스트와 회원 모두 사용 | 비활성화 | 로그인한 회원만 사용 |
+| 설정 출처 | 로컬 환경 파일과 시스템 환경변수 | 운영 비밀값 없이 실행 | Vercel 프로젝트의 Production 환경변수 |
 
 개발 중에는 원격 DB 없이도 가입·저장을 반복할 수 있다. 운영에서는 여러 서버가 같은 회원 기록을 읽는다. 두 환경의 계정과 기록은 자동 복사되지 않는다. SQLite와 PostgreSQL의 차이로 생기는 오류를 찾기 위해 임시 PostgreSQL에서도 계정 테스트를 실행한다.
 
 자리봄은 Better Auth로 가입과 세션을 관리한다. 기존 서비스와 DB 인프라를 공유해도 로그인과 세션은 독립적이다. 전용 DB 역할로 접근 범위를 제한하고, 서버가 세션의 사용자 ID로 기록 소유자를 확인한다. 회원별 작업 상태는 저장할 때 버전을 대조해 다른 창에서 먼저 저장한 내용을 덮어쓰지 않는다. 저장 요청 한도는 4 MiB다. 공유 DB를 초기화하거나 초기 실험용 스키마를 재적용하지 않는다.
 
-## 8. 검증 결과와 다음 작업
+## 8. 운영 배포 검증 결과
 
-2026년 12월 17일 비공개 앱 작업본의 README, 서버·화면 코드, 테스트 실행 기록을 기준으로 정리했다.
+2026년 12월 17일 [앱 커밋 `a775518`](https://github.com/yongjin5184/jaribom/commit/a775518122603ab93483e75238411ecfbabc5780)을 기준으로 확인했다. 소스와 실행 로그는 비공개 저장소 접근 권한이 있어야 열린다.
 
-| 확인 방법 | 확인한 결과와 범위 |
+| 검증 대상 | 관찰한 결과 |
 |---|---|
-| `npm run eval` | 저장된 질문 해석 30건 통과. 실시간 Gemini의 정답률은 별도 평가가 필요하다 |
-| `npm test` | 환경·계정·Gemini와 기존 화면 테스트 6종을 합한 9종 통과. Gemini 자동 테스트는 모의 응답을 쓴다 |
-| 실제 Gemini 요청 | 서교동 질문과 후속 상권 검색이 이어지는 것을 확인했다 |
-| SQLite와 임시 PostgreSQL | 가입, 사용자 간 기록 분리, 재시작 후 복원, 로그아웃을 확인했다 |
-| 실제 Supabase 연결 | 로컬 서버에서 테스트 계정으로 저장·복원, 이전 버전 저장 거부, 로그아웃과 재로그인을 확인하고 테스트 기록을 정리했다 |
+| [작업 브랜치 검사](https://github.com/yongjin5184/jaribom/actions/runs/49965526537)와 [main 검사](https://github.com/yongjin5184/jaribom/actions/runs/49965860815) | 두 실행 모두 질문 평가 30건, 테스트 10종, 배포용 빌드를 통과했다. 질문 평가는 저장된 응답을 검사하고 Gemini 자동 테스트는 모의 응답을 사용한다 |
+| 미리보기 | 작업 브랜치 푸시로 별도 URL이 생성됐다. 초기 응답에서 회원 정보가 비어 있고 Gemini가 꺼진 것을 확인했다 |
+| 운영 화면 | Chrome에서 첫 화면의 상권 지도, 서교동 1위 결과, 게스트 기본 검색 안내와 로그인 창을 확인했다 |
+| 실제 Gemini 호출 | 회원 세션에서 서교동 주변 지하철역을 묻고 “그럼 거기 주말 오후 20~39세 여성 대상 카페 상권을 보여줘”라고 요청했다. 첫 답변이 나뉘어 도착했고 후속 검색 조건에 서교동이 포함됐다. 일반 질문의 정확도는 별도 평가가 필요하다 |
+| 운영 회원 API와 Supabase | 임시 계정으로 가입, 저장, 재로그인 후 복원을 확인했다. 오래된 버전으로 저장하면 409, 로그아웃 후 저장하거나 게스트가 AI를 호출하면 401을 반환했다. 검증 후 임시 계정을 삭제했다 |
+| 외부 노출 점검 | 운영 주소에서 환경 파일, Git 설정, 서버 코드 요청은 404를 반환했다. 배포한 HTML과 JavaScript에서 로컬 비밀값이 검출되지 않았다 |
 
-12월 16일에는 Codex 재생 화면을 폭 390px와 1440px에서, 진행 표시를 320px에서도 확인했다. 새 회원 화면은 배포 후 모바일에서도 다시 확인한다.
+SQLite와 폐기 가능한 PostgreSQL에서도 계정 간 분리와 서버 재시작 후 복원을 확인했다. 12월 16일에는 Codex 재생 화면을 폭 390px와 1440px에서, 진행 표시를 320px에서도 점검했다. 운영 모바일 브라우저에서 가입부터 다른 기기의 기록 복원까지 이어지는 과정은 추가 점검 대상이다.
 
-### Vercel 배포 전 점검
+## 9. 자동 배포와 복구 절차
 
-Vercel에서 환경변수 설정 화면에 접근할 수 있음을 확인했다. 프로젝트 연결과 실제 등록, 배포 후 검증은 아직 남아 있다.
+**GitHub Actions와 Vercel은 각각 푸시에 반응한다.** 현재 설정에서는 테스트가 끝나기 전에 운영 배포가 시작될 수 있다. 작업 브랜치에서 검사를 마친 커밋을 `main`에 반영한다.
 
-1. 비공개 앱 저장소에 작업본이 반영됐는지 확인한다. 대화 화면은 서버가 로그인 상태를 넣어 응답하므로 `/chat.html`과 `/api/*`를 Node.js에서 처리하고 스트리밍과 DB 인증서 포함 여부를 확인한다.
-2. 운영 도메인을 정하고 해당 프로젝트의 Production 범위에 `JARIBOM_ORIGIN`을 경로와 끝 슬래시 없는 HTTPS 주소로 지정한다. `JARIBOM_DATABASE_URL`, `JARIBOM_AUTH_SECRET`, `GEMINI_API_KEY`는 서버 비밀값으로 등록한다. 개발용 서명 키는 재사용하지 않는다.
-3. 실제 HTTPS 주소에서 게스트 기본 검색, 회원 가입과 로그인, 후속 질문, 다른 브라우저에서 기록 복원, 로그아웃 후 접근 차단을 확인한다. 공개 출시 전 이메일 소유 확인, 비밀번호 복구, 사용자별 사용량 제한을 검토한다.
+1. 개발 환경에서 `npm ci`, `npm run eval`, `npm test`를 실행한다. 작업 브랜치를 푸시하면 `.github/workflows/check.yml`이 동일한 검사와 `npm run build:vercel`을 실행한다.
+2. [GitHub Actions](https://github.com/yongjin5184/jaribom/actions)에서 검사 결과를 확인하고 [Vercel 프로젝트](https://vercel.com/yongjin5184s-projects/jaribom)에서 같은 커밋의 Preview를 연다. 게스트 검색, 지도, 후보 비교를 점검한다.
+3. `main` 반영 후 Production 배포가 Ready인지, 운영 도메인이 해당 커밋을 가리키는지 확인한다. 운영 주소에서 로그인, Gemini 후속 질문, 새로고침 후 기록 복원과 로그아웃을 점검한다.
+4. 배포 직후 장애가 생기면 Vercel의 Deployments에서 직전 정상 배포로 롤백한다. DB 스키마 변경은 별도로 관리한다. 앱 롤백만으로 DB가 복구되지는 않는다.
 
-자동 수집·알림, 수요 예측, [사업계획서](commercial-district-business-plan.md)의 결제·답사·재구매 가설은 별도로 검증한다.
+### 서버 설정과 초기 배포에서 해결한 문제
+
+- **환경변수** — 자리봄 프로젝트의 Production에 4개를 등록했다. `JARIBOM_ORIGIN`은 경로와 끝 슬래시가 없는 운영 HTTPS 주소다. `JARIBOM_DATABASE_URL`, `JARIBOM_AUTH_SECRET`, `GEMINI_API_KEY`는 서버 비밀값으로 관리한다. 도메인을 바꾸면 요청 출처 검사에 맞춰 `JARIBOM_ORIGIN`을 수정하고 다시 배포한다.
+- **회원 기록 분리** — 기존 채팅 HTML이 약 3.38MB여서 회원 기록까지 포함하면 응답이 커졌다. 화면은 정적 파일로 제공하고, 브라우저가 `POST /api/account/bootstrap`으로 회원 기록을 따로 읽는다. 이 응답은 캐시하지 않는다. 계정과 채팅 API는 서울 리전의 Node.js 함수에서 처리한다.
+- **초기화 요청의 404** — 첫 배포에서 동적 경로에 쿼리가 붙어 회원 초기화 요청이 경로 검사에 실패했다. `scripts/api.mjs`에서 쿼리를 분리한 뒤 운영 응답 200을 확인하고 `tests/deployment.cjs`에 쿼리가 붙은 경로를 추가했다.
+
+다음 운영 과제는 이메일 소유 확인, 비밀번호 복구, 사용자별 AI 사용량 제한이다. 자동 수집·알림, 수요 예측, [사업계획서](commercial-district-business-plan.md)의 결제·답사·재구매 가설은 별도로 검증한다.

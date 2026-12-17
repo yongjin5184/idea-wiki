@@ -2,7 +2,7 @@
 type: Idea
 title: 내 고객이 모이는 곳을 찾고 변화를 추적하는 대화형 상권 AI
 description: 창업자·중개업자·점주가 고객 조건으로 입지를 발견하고 변화를 관찰하며 다음 수요를 예측하는 서비스의 가치와 남은 검증 과제
-timestamp: '2026-12-17T11:58:05+09:00'
+timestamp: '2026-12-17T12:47:27+09:00'
 status: building
 tags: [idea, commercial-district, startup, agent, vertical]
 ---
@@ -11,9 +11,9 @@ tags: [idea, commercial-district, startup, agent, vertical]
 
 **내 고객이 모이는 곳을 찾고, 달라진 점을 확인하고, 다음 수요를 준비한다.** 창업자와 중개업자, 매장 운영자가 사업 목적을 대화로 설명하면 AI가 고객 조건을 정리하고 지도에서 후보지를 비교하도록 돕는 서비스 구상이다. 사용자가 자리를 비운 동안에도 새 자료가 나오면 저장한 조건으로 다시 살펴본다.
 
-**2026년 12월 17일 진행 상황** — 자리봄 개발 환경에서는 “서교동의 지하철역은 어떤 게 있어?”라고 물은 뒤 “그럼 거기 주말 오후 20~39세 여성 대상 카페 상권을 보여줘”라고 이어 물을 수 있다. Gemini가 ‘거기’를 앞서 언급한 동네로 해석하면 앱이 [서울 집계 자료로 순위와 지도](../experiments/commercial-district-prototype.md)를 계산한다.
+**2026년 12월 17일 진행 상황** — [자리봄 운영 사이트](https://jaribom-two.vercel.app/)에서 로그인하면 “서교동의 지하철역은 어떤 게 있어?”라고 물은 뒤 “그럼 거기 주말 오후 20~39세 여성 대상 카페 상권을 보여줘”라고 이어 물을 수 있다. Gemini가 ‘거기’를 앞서 언급한 동네로 해석하면 앱이 [서울 집계 자료로 순위와 지도](../experiments/commercial-district-prototype.md)를 계산한다.
 
-로그인하면 다른 브라우저에서도 대화와 비교 후보, 임차 조건을 다시 열 수 있다. 게스트 기록은 해당 브라우저에 남는다. 개발에는 SQLite를 사용하고 운영용 Supabase에서 회원 기록 저장과 복원을 확인했다. Vercel 배포, 자료 자동 수집·알림, 수요 예측은 남아 있다.
+게스트는 기본 검색과 지도, 후보 비교를 이용할 수 있고 기록은 해당 브라우저에 남는다. 회원은 대화와 비교 후보, 임차 조건을 Supabase에 저장해 다른 브라우저에서도 열 수 있다. [개발 인수인계](../decisions/commercial-district-chat-handoff.md#9)에 자동 배포 절차를 정리했다. 자료 자동 수집·알림과 수요 예측은 후속 과제다.
 
 [대화 중심 레이아웃](../decisions/commercial-district-chat-layout.md)을 구현하고 [Codex 질문 실험](../experiments/commercial-district-codex.md)에서 30개 문장의 해석을 검증했다. 상위 두 곳을 비교한 뒤에도 전체 조건으로 새 후보를 찾거나 비교한 곳만 지켜볼 수 있다. [개발 인수인계](../decisions/commercial-district-chat-handoff.md)에 실행 절차와 남은 과제를 정리했다.
 

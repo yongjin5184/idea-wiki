@@ -2,6 +2,8 @@
 
 ## 2026-12-17
 
+* **Update** — [자리봄 운영 사이트](https://jaribom-two.vercel.app/)를 [제품 구상](wiki/ideas/startup-site-watch.md)에 연결했다. [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md#8)에 GitHub와 Vercel 자동 배포, 미리보기 격리, 회원 초기화 오류 수정, 운영 검증 결과와 롤백 절차를 기록했다.
+
 * **Update** — [자리봄 개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md)에 Gemini 후속 질문과 진행 표시, 독립 로그인, SQLite·Supabase 저장 검증 결과와 Vercel 배포 전 점검 사항을 기록했다. [제품 구상](wiki/ideas/startup-site-watch.md)에 회원이 다른 브라우저에서 이어갈 수 있는 작업과 자동 관찰의 남은 범위를 반영했다.
 
 ## 2026-12-16
