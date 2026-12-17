@@ -2,7 +2,7 @@
 type: Research
 title: 상권 분석용 공개 데이터와 최신성, 신당역 상권 실측
 description: 카페·음식점 창업 상권 분석에 쓸 공개 API의 범위와 최소 지역 단위, 카드 매출·임대료·권리금의 확보 경로, 신당역 상권의 2024~2026년 개업·폐업 실측값
-timestamp: '2026-12-15T21:58:23+09:00'
+timestamp: '2026-12-17T21:13:52+09:00'
 tags: [commercial-district, data, research, open-api]
 ---
 
@@ -109,7 +109,9 @@ tags: [commercial-district, data, research, open-api]
 
 서울시는 같은 자료를 [휴게음식점](https://data.seoul.go.kr/dataList/OA-16095/S/1/datasetView.do)과 [일반음식점](https://data.seoul.go.kr/dataList/OA-16094/S/1/datasetView.do) 데이터셋으로 제공한다. 3일 전 자료를 준다고 안내한다. 인허가일자, 폐업일자, 영업 상태, 업태, 주소, 좌표가 들어 있다. 행정안전부 명세에서 확인하지 못했던 폐업일자 항목을 여기서 확인했다.
 
-실시간이 아니어도 창업 판단에는 충분하다. 되돌릴 수 없는 시점은 임대차 계약이고 결정에는 몇 주에서 몇 달이 걸린다.
+**자리봄에서 확인한 사례** — [2026년 12월 17일 수집](../decisions/commercial-district-chat-handoff.md#10) 당시 마포구에서 영업 중인 일반음식점의 한식 업소는 2,546곳, 휴게음식점의 커피숍은 856곳이었다. 11월 인허가·폐업은 각각 한식 8건·3건, 커피숍 9건·3건이었다. 두 자료의 업태 구분을 유지한다. 인허가일은 실제 개점일과 다를 수 있고 폐업 사유는 확인할 수 없다.
+
+[서교동 생활인구](commercial-district-site-fit.md#6)를 마포구 전체 업소 수로 나눠 점포당 고객 수를 추정하면 지역 범위가 맞지 않는다. 한 주소의 이전 영업 이력도 현재 보관한 자치구별 집계로는 확인할 수 없다.
 
 ## 최신성 비교
 

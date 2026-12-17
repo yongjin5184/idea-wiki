@@ -2,7 +2,7 @@
 type: Idea
 title: 내 고객이 모이는 곳을 찾고 변화를 추적하는 대화형 상권 AI
 description: 창업자·중개업자·점주가 고객 조건으로 입지를 발견하고 변화를 관찰하며 다음 수요를 예측하는 서비스의 가치와 남은 검증 과제
-timestamp: '2026-12-17T15:16:24+09:00'
+timestamp: '2026-12-17T21:13:39+09:00'
 status: building
 tags: [idea, commercial-district, startup, agent, vertical]
 ---
@@ -13,11 +13,13 @@ tags: [idea, commercial-district, startup, agent, vertical]
 
 **2026년 12월 17일 진행 상황** — [자리봄 운영 사이트](https://jaribom-two.vercel.app/)에서 로그인하면 “서교동의 지하철역은 어떤 게 있어?”라고 물은 뒤 “그럼 거기 주말 오후 20~39세 여성 대상 카페 상권을 보여줘”라고 이어 물을 수 있다. Gemini가 ‘거기’를 앞서 언급한 동네로 해석하면 앱이 [서울 집계 자료로 순위와 지도](../experiments/commercial-district-prototype.md)를 계산한다.
 
-게스트는 기본 검색과 지도, 후보 비교를 이용할 수 있고 기록은 해당 브라우저에 남는다. 회원은 대화와 비교 후보, 임차 조건을 Supabase에 저장해 다른 브라우저에서도 열 수 있다. [개발 인수인계](../decisions/commercial-district-chat-handoff.md#9)에 자동 배포 절차를 정리했다. 자료 자동 수집·알림과 수요 예측은 후속 과제다.
+게스트는 기본 검색과 지도, 후보 비교를 이용할 수 있고 기록은 해당 브라우저에 남는다. 회원은 대화와 비교 후보, 임차 조건을 Supabase에 저장해 다른 브라우저에서도 열 수 있다. [개발 인수인계](../decisions/commercial-district-chat-handoff.md#9)에 자동 배포 절차를 정리했다.
+
+**상권 데이터 수집** — [서울 생활인구와 일반·휴게음식점 인허가](../decisions/commercial-district-chat-handoff.md#10)를 매일 오전 7시 23분에 수집하도록 설정했다. 수동 실행으로 3종의 집계 57,558행을 Supabase와 대조했다. 현재 검색과 지도는 2025년 4분기까지의 자료를 사용한다. 새 집계를 이용한 회원별 변화 감지, 알림과 예측은 아직 제공하지 않는다.
 
 [대화 중심 레이아웃](../decisions/commercial-district-chat-layout.md)을 구현하고 [Codex 질문 실험](../experiments/commercial-district-codex.md)에서 30개 문장의 해석을 검증했다. 상위 두 곳을 비교한 뒤에도 전체 조건으로 새 후보를 찾거나 비교한 곳만 지켜볼 수 있다. [개발 인수인계](../decisions/commercial-district-chat-handoff.md)에 실행 절차와 남은 과제를 정리했다.
 
-**다음 개발 순서 제안** — [추천 로드맵 7개 항목](../research/commercial-district-site-fit.md#5) 중 변화 감지를 앞당긴다. [자동 수집 첫 실험](../research/commercial-district-site-fit.md#6)에서 서울 생활인구를 먼저 갱신하고, 사용자가 저장한 동과 조건을 각각 다시 계산한다. 같은 동의 매물 비교와 필요 주문량 계산을 병행하고 실제 발송은 변화의 지속성과 유용성을 확인한 뒤 시작한다.
+**다음 개발 순서 제안** — [추천 로드맵 7개 항목](../research/commercial-district-site-fit.md#5) 중 변화 감지를 앞당긴다. [서교동 비교 사례](../research/commercial-district-site-fit.md#6)를 바탕으로 관심 동의 변화와 저장한 조건에 새로 들어온 동을 따로 계산한다. 같은 동의 매물 비교와 필요 주문량 계산을 병행하고 실제 발송은 변화의 지속성과 유용성을 확인한 뒤 시작한다.
 
 ## Discovery · Monitoring · Prediction
 
@@ -98,7 +100,7 @@ tags: [idea, commercial-district, startup, agent, vertical]
 
 ## 데이터와 초기 범위 제안
 
-서울에서 먼저 [250m 격자와 인허가](../research/commercial-district-data-sources.md)를 조합한다. 통신 기반 생활인구는 해당 시각 그곳에 있는 사람의 추정치다. 매장 앞 보행량과 매장 방문객 수는 별도 관측이 필요하다. 신당동 인접 격자 사례에서는 외국인 비중이 높은 곳과 외국인 수가 많은 곳이 달랐다.
+현재 생활인구는 행정동별로, 인허가는 자치구별로 수집한다. [250m 격자와 인허가](../research/commercial-district-data-sources.md)의 결합은 후속 검토 대상이다. 통신 기반 생활인구는 해당 시각 그곳에 있는 사람의 추정치다. 매장 앞 보행량과 매장 방문객 수는 별도 관측이 필요하다. 신당동 인접 격자 사례에서는 외국인 비중이 높은 곳과 외국인 수가 많은 곳이 달랐다.
 
 초기에는 확인 가능한 인구 조건과 영업시간을 중심으로 두고, 개폐업·동일 주소 이력과 상권별 매출을 보조 자료로 쓴다. 사용자가 직접 본 임대료·권리금을 추가하는 방식도 후보로 남긴다. 인허가일과 영업 시작일, 폐업 신고일과 영업 종료일, 같은 주소와 같은 점포는 각각 다를 수 있다.
 

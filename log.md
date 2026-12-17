@@ -2,6 +2,8 @@
 
 ## 2026-12-17
 
+* **Update** — [자리봄 서울 상권 데이터 운영 기록](wiki/decisions/commercial-district-chat-handoff.md#10)에 GitHub Actions 예약, Supabase 적재 57,558행 대조와 일반음식점 재실행 결과를 기록했다. [제품 구상](wiki/ideas/startup-site-watch.md)과 [개발 로드맵](wiki/research/commercial-district-site-fit.md#6)에 서교동 고객층 비교와 회원별 변화 감지의 남은 범위를 반영했다.
+
 * **Update** — [자리봄 추천 개발 로드맵](wiki/research/commercial-district-site-fit.md#5)에 기존 7개 기능의 우선순위와 [자료 수집·변경 감지를 먼저 시작하는 제안](wiki/research/commercial-district-site-fit.md#6)을 구분해 기록했다. [제품 구상](wiki/ideas/startup-site-watch.md)에서 첫 수집 실험과 발송 전 검증 기준을 연결했다.
 
 * **Creation** — [사람이 많은 동네에서 내 가게가 버틸 자리까지](wiki/research/commercial-district-site-fit.md)에서 상권 분석 영상과 게시글 5개를 검토하고 서울 4개 업종의 생활인구와 점포당 추정매출 순위를 대조했다. 제품 구상과 사업계획서에 매물별 주문량·처리 능력·반복 답사 검증을 제안했다.
