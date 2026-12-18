@@ -2,6 +2,8 @@
 
 ## 2026-12-18
 
+* **Update** — [자리봄 개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md#12)에 일별 생활인구로 모든 동의 4주 상승 여부를 주마다 판정해 기록하는 규칙과 첫 판정 결과(9개 주 652건), 과거 자료 실험과의 대조, 해석할 때의 주의점을 추가했다. 첫 예약 수집은 약 3시간 늦게 시작해 성공한 것으로 [11절](wiki/decisions/commercial-district-chat-handoff.md#11)을 정정했다. [개발 로드맵](wiki/research/commercial-district-site-fit.md#5)에 기능별 구현 상태를, [제품 구상](wiki/ideas/startup-site-watch.md)에 판정 기록의 범위를 반영했다.
+
 * **Update** — [자리봄 개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md#11)에 첫 예약 수집이 시작되지 않은 경과와 설정 점검 결과, 수동 실행으로 보충한 5개 자료의 적재 결과, 다음 확인 시점을 기록했다. [수정한 문제](wiki/decisions/commercial-district-chat-handoff.md#6)에 대화 지도의 핀 중복 원인과 수정·운영 확인을 추가했다.
 
 * **Update** — [자리봄 개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md#11)에 분기 추정매출·점포와 고객 조건 9가지의 분기 평균 생활인구를 매주 수집해 회원의 대화와 두 지도에 연결한 결과를 기록했다. 서울시 정정본과 7월 말 파일 형식 변화, 내장 자료와의 대조, 운영 검증 수치를 남겼다. [제품 구상](wiki/ideas/startup-site-watch.md)과 [개발 로드맵](wiki/research/commercial-district-site-fit.md#6)의 자료 기준 시점을 고쳤다.
