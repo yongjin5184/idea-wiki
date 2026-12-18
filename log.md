@@ -2,6 +2,8 @@
 
 ## 2026-12-19
 
+* **Update** — 12월 19일 자리봄 작업을 관련 문서에 정리했다. [개발 인수인계 17절](wiki/decisions/commercial-district-chat-handoff.md#17)에 법정동 대응표를 파일로 싣는 근거와 운영 DB로 옮길 만한 조건을 미결정 제안으로 적고, 코드 읽는 순서와 내장 데이터 절에 새 파일을 연결했다. [제품 구상](wiki/ideas/startup-site-watch.md)의 대화에서 답하는 범위와 [개발 로드맵](wiki/research/commercial-district-site-fit.md#5)의 구현 상태에 법정동 이름 처리, 지도 경계 표시, 답의 숫자 대조를 반영했다.
+
 * **Update** — [자리봄 개발 인수인계 17절](wiki/decisions/commercial-district-chat-handoff.md#17)에 지도에서 마우스를 올린 행정동의 경계를 순위에 없는 동까지 그리게 한 변경과 운영 확인 결과를 기록했다.
 
 * **Update** — [자리봄 개발 인수인계 17절](wiki/decisions/commercial-district-chat-handoff.md#17)에 법정동 이름으로 물은 질문을 행정동으로 바꾸는 처리를 기록했다. ‘무학동’ 질문이 거부된 원인, 법정동 단위 집계가 없어 이름 변환을 고른 근거와 행정안전부 대응 파일의 분포, 여러 행정동에 걸칠 때 버튼과 지도로 고르게 하는 규칙, 운영 확인 결과와 한계를 남기고 16절의 해당 한계 항목을 고쳤다.
