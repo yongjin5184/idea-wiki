@@ -2,6 +2,8 @@
 
 ## 2026-12-18
 
+* **Update** — [자리봄 개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md#13)에 주별 판정 기록을 회원의 추적 패널에 연결한 결과, 가입·로그인 화면 정리와 비밀번호 최소 8자, 조회 카드의 꺾은선그래프와 세로축 규칙을 기록했다. [14절](wiki/decisions/commercial-district-chat-handoff.md#14)에는 업종 비율 질문에 지도가 반복되던 원인과 외식 업종 구성 조회, 쓰론에 질문 6개를 보내 관찰한 처리 방식, 모델 회사에 묶이지 않는 웹 검색 답변의 설계를 남겼다. 웹 검색은 구현했으나 네이버 검색 키 발급 전이라 실제 호출 검증과 배포는 하지 않았다. [개발 로드맵](wiki/research/commercial-district-site-fit.md#5)과 [제품 구상](wiki/ideas/startup-site-watch.md)의 구현 상태를 고쳤다.
+
 * **Update** — [자리봄 개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md#12)에 일별 생활인구로 모든 동의 4주 상승 여부를 주마다 판정해 기록하는 규칙과 첫 판정 결과(9개 주 652건), 과거 자료 실험과의 대조, 해석할 때의 주의점을 추가했다. 첫 예약 수집은 약 3시간 늦게 시작해 성공한 것으로 [11절](wiki/decisions/commercial-district-chat-handoff.md#11)을 정정했다. [개발 로드맵](wiki/research/commercial-district-site-fit.md#5)에 기능별 구현 상태를, [제품 구상](wiki/ideas/startup-site-watch.md)에 판정 기록의 범위를 반영했다.
 
 * **Update** — [자리봄 개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md#11)에 첫 예약 수집이 시작되지 않은 경과와 설정 점검 결과, 수동 실행으로 보충한 5개 자료의 적재 결과, 다음 확인 시점을 기록했다. [수정한 문제](wiki/decisions/commercial-district-chat-handoff.md#6)에 대화 지도의 핀 중복 원인과 수정·운영 확인을 추가했다.

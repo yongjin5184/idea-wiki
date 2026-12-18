@@ -2,7 +2,7 @@
 type: Idea
 title: 내 고객이 모이는 곳을 찾고 변화를 추적하는 대화형 상권 AI
 description: 창업자·중개업자·점주가 고객 조건으로 입지를 발견하고 변화를 관찰하며 다음 수요를 예측하는 서비스의 가치와 남은 검증 과제
-timestamp: '2026-12-18T11:05:00+09:00'
+timestamp: '2026-12-18T15:20:00+09:00'
 status: building
 tags: [idea, commercial-district, startup, agent, vertical]
 ---
@@ -15,7 +15,9 @@ tags: [idea, commercial-district, startup, agent, vertical]
 
 게스트는 기본 검색과 지도, 후보 비교를 이용할 수 있고 기록은 해당 브라우저에 남는다. 회원은 대화와 비교 후보, 임차 조건을 Supabase에 저장해 다른 브라우저에서도 열 수 있다. [개발 인수인계](../decisions/commercial-district-chat-handoff.md#9)에 자동 배포 절차를 정리했다.
 
-**상권 데이터 수집** — [서울 생활인구와 일반·휴게음식점 인허가](../decisions/commercial-district-chat-handoff.md#10)를 매일 오전 7시 23분에 수집하도록 설정했다. 수동 실행으로 3종의 집계 57,558행을 Supabase와 대조했다. 12월 18일부터 운영 회원의 검색과 지도는 [매주 수집하는 최근 8개 분기](../decisions/commercial-district-chat-handoff.md#11)를 쓴다. 생활인구는 2026년 3분기, 추정매출·점포는 2026년 2분기까지다. 게스트는 2025년 4분기까지의 내장 자료를 본다. 같은 날부터 일별 생활인구로 모든 동의 [4주 상승 여부를 주마다 판정](../decisions/commercial-district-chat-handoff.md#12)해 기록한다. 이 기록을 회원의 조건과 연결한 변화 내역, 알림과 예측은 아직 제공하지 않는다.
+**상권 데이터 수집** — [서울 생활인구와 일반·휴게음식점 인허가](../decisions/commercial-district-chat-handoff.md#10)를 매일 오전 7시 23분에 수집하도록 설정했다. 수동 실행으로 3종의 집계 57,558행을 Supabase와 대조했다. 12월 18일부터 운영 회원의 검색과 지도는 [매주 수집하는 최근 8개 분기](../decisions/commercial-district-chat-handoff.md#11)를 쓴다. 생활인구는 2026년 3분기, 추정매출·점포는 2026년 2분기까지다. 게스트는 2025년 4분기까지의 내장 자료를 본다. 같은 날부터 일별 생활인구로 모든 동의 [4주 상승 여부를 주마다 판정](../decisions/commercial-district-chat-handoff.md#12)해 기록한다. 회원은 [추적 패널](../decisions/commercial-district-chat-handoff.md#13)에서 저장한 조건과 관심 동의 주별 변화를 근거 수치와 함께 본다. 알림과 예측은 아직 제공하지 않는다.
+
+**대화에서 답하는 범위** — 12월 18일부터 생활인구와 분기 매출·점포 조회에는 그래프가 붙고, 한 동의 외식 업종 구성 비율을 물을 수 있다. 임대료처럼 자리봄 자료에 없는 상권 질문은 [웹 검색으로 답하고 출처를 다는 기능](../decisions/commercial-district-chat-handoff.md#14)을 구현했으나 검색 키 발급 전이라 배포하지 않았다.
 
 [대화 중심 레이아웃](../decisions/commercial-district-chat-layout.md)을 구현하고 [Codex 질문 실험](../experiments/commercial-district-codex.md)에서 30개 문장의 해석을 검증했다. 상위 두 곳을 비교한 뒤에도 전체 조건으로 새 후보를 찾거나 비교한 곳만 지켜볼 수 있다. [개발 인수인계](../decisions/commercial-district-chat-handoff.md)에 실행 절차와 남은 과제를 정리했다.
 
