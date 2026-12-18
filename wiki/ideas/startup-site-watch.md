@@ -2,7 +2,7 @@
 type: Idea
 title: 내 고객이 모이는 곳을 찾고 변화를 추적하는 대화형 상권 AI
 description: 창업자·중개업자·점주가 고객 조건으로 입지를 발견하고 변화를 관찰하며 다음 수요를 예측하는 서비스의 가치와 남은 검증 과제
-timestamp: '2026-12-18T16:12:25+09:00'
+timestamp: '2026-12-18T18:20:00+09:00'
 status: building
 tags: [idea, commercial-district, startup, agent, vertical]
 ---
@@ -17,7 +17,7 @@ tags: [idea, commercial-district, startup, agent, vertical]
 
 **상권 데이터 수집** — [서울 생활인구와 일반·휴게음식점 인허가](../decisions/commercial-district-chat-handoff.md#10)를 매일 오전 7시 23분에 수집하도록 설정했다. 수동 실행으로 3종의 집계 57,558행을 Supabase와 대조했다. 12월 18일부터 운영 회원의 검색과 지도는 [매주 수집하는 최근 8개 분기](../decisions/commercial-district-chat-handoff.md#11)를 쓴다. 생활인구는 2026년 3분기, 추정매출·점포는 2026년 2분기까지다. 게스트는 2025년 4분기까지의 내장 자료를 본다. 같은 날부터 일별 생활인구로 모든 동의 [4주 상승 여부를 주마다 판정](../decisions/commercial-district-chat-handoff.md#12)해 기록한다. 회원은 [추적 패널](../decisions/commercial-district-chat-handoff.md#13)에서 저장한 조건과 관심 동의 주별 변화를 근거 수치와 함께 본다. 알림과 예측은 아직 제공하지 않는다.
 
-**대화에서 답하는 범위** — 12월 18일부터 생활인구와 분기 매출·점포 조회에는 그래프가 붙고, 한 동의 외식 업종 구성 비율을 물을 수 있다. 임대료처럼 집계에 없는 질문은 회원이 [네이버 뉴스·웹문서 원문을 확인](../decisions/commercial-district-chat-handoff.md#15)할 수 있다. 서울시 집계와 사용자 조건을 해석하는 AI 답변은 로컬에서 검증했다. 실제 네이버 검색 결과는 AI에 전달하지 않는다.
+**대화에서 답하는 범위** — 12월 18일부터 생활인구와 분기 매출·점포 조회에는 그래프가 붙고, 한 동의 외식 업종 구성 비율을 물을 수 있다. 임대료처럼 집계에 없는 질문은 회원이 [네이버 뉴스·웹문서 원문을 확인](../decisions/commercial-district-chat-handoff.md#15)할 수 있다. 같은 날부터 이런 질문에는 서울시 집계와 웹 자료를 근거로 한 [분석 답변](../decisions/commercial-district-chat-handoff.md#16)이 출처 링크와 함께 나온다. 웹 자료는 작성 시점이 확인되지 않은 것이 섞여 있어 시세를 확정하는 용도는 아니다. 네이버 검색 결과는 AI에 전달하지 않는다.
 
 [대화 중심 레이아웃](../decisions/commercial-district-chat-layout.md)을 구현하고 [Codex 질문 실험](../experiments/commercial-district-codex.md)에서 30개 문장의 해석을 검증했다. 상위 두 곳을 비교한 뒤에도 전체 조건으로 새 후보를 찾거나 비교한 곳만 지켜볼 수 있다. [개발 인수인계](../decisions/commercial-district-chat-handoff.md)에 실행 절차와 남은 과제를 정리했다.
 

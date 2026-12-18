@@ -2,6 +2,8 @@
 
 ## 2026-12-18
 
+* **Update** — [자리봄 개발 인수인계 16절](wiki/decisions/commercial-district-chat-handoff.md#16)에 웹 자료를 인용하는 분석 답변을 운영에 연결한 결과를 기록했다. 모델 내장 검색과 독립 검색 서비스를 비교해 고른 근거, 한국어 질문 8개로 Tavily를 시험한 결과와 확인된 문제, 작성 시점 표시·기간 제한·전화번호 제거·인용 번호 처리 보완, 운영 검증과 남은 한계를 남겼다. [15절](wiki/decisions/commercial-district-chat-handoff.md#15)과 [제품 구상](wiki/ideas/startup-site-watch.md), [개발 로드맵](wiki/research/commercial-district-site-fit.md#5)의 상태 문장을 고쳤다.
+
 * **Update** — [자리봄 개발 인수인계 15절](wiki/decisions/commercial-district-chat-handoff.md#15)에 네이버 뉴스·웹문서 검색의 운영 배포와 실제 조회 결과, 검색 특약에 따른 모델 입력 제한을 기록했다. 서울시 자료와 가상 기사를 이용한 분석 프롬프트 실험을 구분하고 [제품 구상](wiki/ideas/startup-site-watch.md)과 [개발 로드맵](wiki/research/commercial-district-site-fit.md#5)의 상태를 갱신했다.
 
 * **Update** — [자리봄 개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md#13)에 주별 판정 기록을 회원의 추적 패널에 연결한 결과, 가입·로그인 화면 정리와 비밀번호 최소 8자, 조회 카드의 꺾은선그래프와 세로축 규칙을 기록했다. [14절](wiki/decisions/commercial-district-chat-handoff.md#14)에는 업종 비율 질문에 지도가 반복되던 원인과 외식 업종 구성 조회, 쓰론에 질문 6개를 보내 관찰한 처리 방식, 모델 회사에 묶이지 않는 웹 검색 답변의 설계를 남겼다. 웹 검색은 구현했으나 네이버 검색 키 발급 전이라 실제 호출 검증과 배포는 하지 않았다. [개발 로드맵](wiki/research/commercial-district-site-fit.md#5)과 [제품 구상](wiki/ideas/startup-site-watch.md)의 구현 상태를 고쳤다.
