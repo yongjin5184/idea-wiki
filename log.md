@@ -2,6 +2,8 @@
 
 ## 2026-12-19
 
+* **Update** — [자리봄 개발 인수인계 17절](wiki/decisions/commercial-district-chat-handoff.md#17)에 세 곳 비교 지도에서 3위 동이 보이지 않던 원인과, 동이 몇 곳만 나올 때 경계선과 채움 색을 진하게 한 변경, 고르지 않은 대안, 운영 확인 결과를 기록했다.
+
 * **Update** — 12월 19일 자리봄 작업을 관련 문서에 정리했다. [개발 인수인계 17절](wiki/decisions/commercial-district-chat-handoff.md#17)에 법정동 대응표를 파일로 싣는 근거와 운영 DB로 옮길 만한 조건을 미결정 제안으로 적고, 코드 읽는 순서와 내장 데이터 절에 새 파일을 연결했다. [제품 구상](wiki/ideas/startup-site-watch.md)의 대화에서 답하는 범위와 [개발 로드맵](wiki/research/commercial-district-site-fit.md#5)의 구현 상태에 법정동 이름 처리, 지도 경계 표시, 답의 숫자 대조를 반영했다.
 
 * **Update** — [자리봄 개발 인수인계 17절](wiki/decisions/commercial-district-chat-handoff.md#17)에 지도에서 마우스를 올린 행정동의 경계를 순위에 없는 동까지 그리게 한 변경과 운영 확인 결과를 기록했다.
