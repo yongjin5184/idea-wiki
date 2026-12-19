@@ -28,7 +28,7 @@ okf_version: "0.1"
 * [상권 AI의 구매 고객과 여러 채널의 방문 수요 신호](wiki/research/commercial-district-demand.md) - 고객이 돈을 내는 결정과 반복 사용 이유, 서울 외식업 개업 규모, SNS와 행사 정보의 수집 제약 및 경쟁 제품을 비교한다
 * [1인 개발자가 먼저 검증할 아이디어 비교](wiki/research/idea-priorities.md) - 여섯 제품 구상과 입시·부동산 조사를 비교하고 투자 근거 복기, 카톡 운영 보고서, 상권 후보지 비교의 진행·중단 조건을 제안한다
 
-* [상권 분석용 공개 데이터와 최신성, 신당역 상권 실측](wiki/research/commercial-district-data-sources.md) - 카페·음식점 창업 상권 분석에 쓸 공개 API의 범위와 최소 지역 단위, 카드 매출·임대료·권리금의 확보 경로, 신당역 상권의 2024~2026년 개업·폐업 실측값
+* [상권 분석용 공개 데이터와 최신성, 신당역 상권 실측](wiki/research/commercial-district-data-sources.md) - 카페·음식점 창업 상권 분석에 쓸 공개 API의 범위와 최소 지역 단위, 카드 매출·임대료·권리금의 확보 경로, 세부 업종별 경쟁 점포 수를 분기 기준으로만 얻을 수 있다는 확인, 신당역 상권의 2024~2026년 개업·폐업 실측값
 
 * [상권 AI 경쟁 서비스의 고객층 검색과 변화 구독](wiki/research/commercial-district-ai-services.md) - 서울시 조건 검색 실험, U+ 이용 자격, 마이프차 AI와 오픈업 PRO의 대상·가격, 소상공인365의 대화와 구독 범위를 대조한다
 
