@@ -2,6 +2,8 @@
 
 ## 2026-12-19
 
+* **Update** — [개발 로드맵 5절](wiki/research/commercial-district-site-fit.md#5)과 [상권 분석용 공개 데이터](wiki/research/commercial-district-data-sources.md)에 세부 업종 점포 수를 분기 기준으로 자리봄 운영에 연결한 사실과 적재 결과를 반영했다. 현재 기준 경쟁 점포 확인은 계속 나중에 구현할 대상으로 남긴다.
+
 * **Update** — [상권 분석용 공개 데이터](wiki/research/commercial-district-data-sources.md)에 피자 같은 세부 업종의 경쟁 점포 수는 소상공인시장진흥공단 상가(상권)정보에서 분기 기준으로만 얻을 수 있다는 확인 결과를 기록했다. 파일과 API를 직접 받아 기준월과 건수가 같음을 확인했고, 인허가와 카카오 로컬 검색을 대안으로 살핀 결과를 함께 적었다. 사용자 요청에 따라 현재 기준 경쟁 점포 확인을 [개발 로드맵 5절](wiki/research/commercial-district-site-fit.md#5)에 나중에 구현할 대상으로 올렸다.
 
 * **Update** — [자리봄 개발 인수인계 17절](wiki/decisions/commercial-district-chat-handoff.md#17)에 쓰론의 질문 바로가기 막대를 관찰한 내용과, 자리봄의 질문 막대가 마우스를 올리면 질문 목록으로 펼쳐지게 한 변경, 쓰론과 다르게 한 점, 운영 확인 결과를 기록했다.
