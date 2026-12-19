@@ -1,5 +1,9 @@
 # 연대기
 
+## 2026-12-20
+
+* **Update** — [자리봄 개발 인수인계 18절](wiki/decisions/commercial-district-chat-handoff.md#18)에 세부 업종 점포 수를 행정동 세 곳까지 표로 비교하고 지도로 보여 주게 한 변경을 기록했다. 운영 대화 두 번에서 제한 안내와 카페 지도가 나온 원인, 대화 맥락은 전달되고 있었다는 확인, 모델에 매개변수를 추가했다가 기존 질문이 바뀌어 서버에서 묶기로 한 경위, 실제 모델과 운영 화면 검증, 임대료 질문 경로를 잘못 보고했다가 바로잡은 내용과 남은 한계를 남겼다. [제품 구상](wiki/ideas/startup-site-watch.md)의 대화에서 답하는 범위와 [개발 로드맵 5절](wiki/research/commercial-district-site-fit.md#5)을 함께 고쳤다.
+
 ## 2026-12-19
 
 * **Update** — [개발 로드맵 5절](wiki/research/commercial-district-site-fit.md#5)과 [상권 분석용 공개 데이터](wiki/research/commercial-district-data-sources.md)에 세부 업종 점포 수를 분기 기준으로 자리봄 운영에 연결한 사실과 적재 결과를 반영했다. 현재 기준 경쟁 점포 확인은 계속 나중에 구현할 대상으로 남긴다.
