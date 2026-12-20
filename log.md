@@ -2,6 +2,8 @@
 
 ## 2026-12-20
 
+* **Update** — [자리봄 교통 지도](wiki/research/commercial-district-transit-map.md)와 [개발 인수인계 22절](wiki/decisions/commercial-district-chat-handoff.md#22)에 홍대입구역 확대 요청이 도보 조회로 해석된 재현 결과와 수정 내용을 기록했다. [제품 구상](wiki/ideas/startup-site-watch.md)에 역 중심 확대, 버스정류장 겹쳐 보기, 이전 지도 복원과 도보 출구 선택을 반영했다.
+
 * **Update** — [자리봄 교통 지도](wiki/research/commercial-district-transit-map.md)와 [개발 인수인계 21절](wiki/decisions/commercial-district-chat-handoff.md#21)에 지하철역·버스정류장, 출구별 도보 5분·10분 경로와 행정동 지표의 운영 배포를 기록했다. 초기안과 달리 경유 노선을 미리 수집한 이유, 첫 로딩 중 교통 목록이 빠진 문제와 수정, 데이터 범위와 검증 결과를 남겼다. [제품 구상](wiki/ideas/startup-site-watch.md)의 이용 흐름도 갱신했다.
 
 * **Creation** — [자리봄 교통 지도 설계](wiki/research/commercial-district-transit-map.md)에 연남동 지하철역 질문이 카페 지도로 이어진 사례, 지하철역 우선·버스정류장 동시 고려 방향, 위치 사전 수집과 정류소별 경유 노선 조회 제안을 기록했다. 제품 구상과 공개 데이터 조사에 연결했다.
