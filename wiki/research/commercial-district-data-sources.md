@@ -2,7 +2,7 @@
 type: Research
 title: 상권 분석용 공개 데이터와 최신성, 신당역 상권 실측
 description: 카페·음식점 창업 상권 분석에 쓸 공개 API의 범위와 최소 지역 단위, 카드 매출·임대료·권리금의 확보 경로, 세부 업종별 경쟁 점포 수를 분기 기준으로만 얻을 수 있다는 확인, 신당역 상권의 2024~2026년 개업·폐업 실측값
-timestamp: '2026-12-19T14:05:00+09:00'
+timestamp: '2026-12-20T09:26:02+09:00'
 tags: [commercial-district, data, research, open-api]
 ---
 
@@ -257,5 +257,7 @@ tags: [commercial-district, data, research, open-api]
 - 세부 업종의 경쟁 점포를 현재 기준으로 확인할 수 있는 공개 자료
 
 ## 관련 문서
+
+* [지하철역·버스정류장 위치와 경유 노선의 수집·조회 설계](commercial-district-transit-map.md)
 
 [후보지 감시 구상](../ideas/startup-site-watch.md) · [기존 서비스 조사](../research/commercial-district-ai-services.md) · [탐색 방향](../decisions/vertical-proactive-agent-search.md)
