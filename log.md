@@ -2,6 +2,7 @@
 
 ## 2026-12-22
 
+* **Update** — J-034(채팅의 필요 월매출 배수)에 대한 사용자 결정을 [8회차 기록](wiki/experiments/jaribom-first-user/20261222-0712-test-1.md)에 남겼다. 허용 임차비율을 가정하지 않고, 질문에 적은 필요 월매출이나 사용자가 저장한 임차비율로만 배수를 답한다. [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 다음 바퀴 우선으로 표시했다.
 * **Update** — [8회차 결과](wiki/experiments/jaribom-first-user/20261222-0712-test-1.md)에 두 동 질문의 지도 메모 흡수 수정(J-042), 여러 동 분석 후속 카드 수정(J-044)과 새 기능 답사 체크리스트(J-008 일부)의 배포 결과를 기록했다(앱 커밋 a7e143c·86fc44c·9222006). [제품 구상](wiki/ideas/startup-site-watch.md) 현황과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표를 갱신했다.
 * **Creation** — [자리봄 첫 사용자 테스트 8회차](wiki/experiments/jaribom-first-user/20261222-0712-test-1.md)를 기록했다. J-018·J-033·J-037·J-029는 해결됐다. 최종 정리 답변이 평일·주말 표와 반대로 말한 J-040 등 새 문제 7건(J-040~J-046)을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 추가하고, 사업계획서 2.2·3.2의 현장 확인 안내를 근거로 답사 순서 답변의 동별 체크리스트를 이번 바퀴 새 기능으로 골랐다.
 
