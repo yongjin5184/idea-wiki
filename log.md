@@ -1,5 +1,9 @@
 # 연대기
 
+## 2026-12-22
+
+* **Creation** — [자리봄 첫 사용자 테스트 8회차](wiki/experiments/jaribom-first-user/20261222-0712-test-1.md)를 기록했다. J-018·J-033·J-037·J-029는 해결됐다. 최종 정리 답변이 평일·주말 표와 반대로 말한 J-040 등 새 문제 7건(J-040~J-046)을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 추가하고, 사업계획서 2.2·3.2의 현장 확인 안내를 근거로 답사 순서 답변의 동별 체크리스트를 이번 바퀴 새 기능으로 골랐다.
+
 ## 2026-12-21
 
 * **Update** — [7회차 결과](wiki/experiments/jaribom-first-user/20261221-2225-test-1.md)에 답사 순서 고정(J-033), 순서 답변의 분기·한계 표시(J-018), 후보 비교 조건 통일(J-029)과 새 기능 두세 동 평일·주말 비교(J-037)의 배포 결과를 기록했다(앱 커밋 90aa830·74771d3·8d68ec7·6715d7a). [제품 구상](wiki/ideas/startup-site-watch.md) 현황과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표·도구 호출 설명을 갱신했다.
