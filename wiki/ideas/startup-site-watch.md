@@ -2,7 +2,7 @@
 type: Idea
 title: 내 고객이 모이는 곳을 찾고 변화를 추적하는 대화형 상권 AI
 description: 창업자·중개업자·점주가 고객 조건으로 입지를 발견하고 변화를 관찰하며 다음 수요를 예측하는 서비스의 가치와 남은 검증 과제
-timestamp: '2026-12-21T18:48:50+09:00'
+timestamp: '2026-12-21T21:00:00+09:00'
 status: building
 tags: [idea, commercial-district, startup, agent, vertical]
 ---
@@ -22,6 +22,8 @@ tags: [idea, commercial-district, startup, agent, vertical]
 [대화 중심 레이아웃](../decisions/commercial-district-chat-layout.md)을 구현하고 [Codex 질문 실험](../experiments/commercial-district-codex.md)에서 30개 문장의 해석을 검증했다. 상위 두 곳을 비교한 뒤에도 전체 조건으로 새 후보를 찾거나 비교한 곳만 지켜볼 수 있다. [개발 인수인계](../decisions/commercial-district-chat-handoff.md)에 실행 절차와 남은 과제를 정리했다.
 
 **다음 개발 순서 제안** — [추천 로드맵 7개 항목](../research/commercial-district-site-fit.md#5) 중 변화 감지를 앞당긴다. [서교동 비교 사례](../research/commercial-district-site-fit.md#6)를 바탕으로 관심 동의 변화와 저장한 조건에 새로 들어온 동을 따로 계산한다. 같은 동의 매물 비교와 필요 주문량 계산을 병행하고 실제 발송은 변화의 지속성과 유용성을 확인한 뒤 시작한다.
+
+**2026년 12월 21일 · 질문에 적은 월세와 답변 표시** — 두 동의 매출을 비교하며 “월세랑 관리비 300만 원”처럼 금액을 적으면, 동마다 기존 점포 평균 월 환산(분기 점포당 매출 ÷ 3)과 그 금액의 비율을 함께 보여 준다. 감당 가능 여부는 판정하지 않고 허용 임차비율과 객단가는 후보 비교에서 넣도록 안내한다. “같은 조건으로” 다른 구를 물으면 직전 검색의 고객층을 유지하고, 답변의 마크다운 기호와 설명 중간에 글로 나온 분석·웹 호출문은 화면에 보이지 않는다. [5회차 검증](../experiments/jaribom-first-user/20261221-2028-test-1.md)
 
 **2026년 12월 21일 · 평일과 주말 답사 비교** — 회원은 “행당1동은 주말만 붐비나요? 평일 오후랑 비교해 주세요”라고 묻거나 생활인구 카드에서 ‘평일·주말 비교’를 누를 수 있다. 같은 동과 시간대의 최근 4주 평균, 인원 차이와 차이율, 현장에서 확인할 점을 한 답변에 표시한다. [평일·주말 실험](../experiments/commercial-district-backtest.md)과 [4회차 후속 결정](../experiments/jaribom-first-user/20261221-1822-test-1.md)을 반영했다. 생활인구를 실제 구매자 수나 매출로 환산하지 않는다.
 

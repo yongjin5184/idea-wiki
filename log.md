@@ -2,6 +2,7 @@
 
 ## 2026-12-21
 
+* **Creation** — [자리봄 첫 사용자 테스트 5회차](wiki/experiments/jaribom-first-user/20261221-2028-test-1.md)를 기록했다. J-005·J-009·J-011 해결을 확인했고 J-023·J-004가 재발했다. 대화는 Codex가 진행하고 사용량 한도로 멈춘 뒤 Claude가 기록부터 이어서 했다. 호출문이 설명 중간에 나오는 J-023, “같은 조건” 후속 질문의 고객층이 바뀌는 J-004, 마크다운 기호 J-007을 고치고, 새 기능으로 질문에 적은 월세·관리비를 기존 점포 평균 월 환산과 비교하는 J-019를 배포했다(앱 커밋 fb65d90·47e0cb1·15c8d1b·bfce2bd). [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 J-024를 추가하고, [제품 구상](wiki/ideas/startup-site-watch.md) 현황과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표를 갱신했다.
 * **Update** — [4회차 후속 결정](wiki/experiments/jaribom-first-user/20261221-1822-test-1.md)에 따라 평일·주말 생활인구 비교를 배포하고 [개선 루프](wiki/experiments/jaribom-first-user/README.md)의 판단 기준을 실험 결과와 보류 결정에 맞춰 갱신했다. 제품 현황과 인수인계에 계산식과 범위를 반영했다.
 * **Update** — [4회차 결과](wiki/experiments/jaribom-first-user/20261221-1822-test-1.md)에 Gemini 재시도와 경쟁 순위 안내, 복합 질문, 분석 호출 처리의 배포 결과를 기록하고 제품 현황과 인수인계를 갱신했다.
 * **Creation** — [자리봄 첫 사용자 테스트 4회차](wiki/experiments/jaribom-first-user/20261221-1822-test-1.md)에서 재시도 배포 후 J-001·004 해결, J-005·007 재현, HTTP 200 뒤 답변 실패와 J-023을 기록했다.
