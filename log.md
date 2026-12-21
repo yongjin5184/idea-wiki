@@ -2,6 +2,7 @@
 
 ## 2026-12-22
 
+* **Update** — [9회차 결과](wiki/experiments/jaribom-first-user/20261222-0806-test-1.md)에 필요 월매출 배수(J-034, 사용자 결정 반영), 두세 동 걸을 곳 질문의 동별 지도 버튼(J-047), 화면 밖 지도 메모(J-048)와 새 기능 카페·빵집 점포 수 함께 세기(J-045)의 배포 결과를 기록했다(앱 커밋 d7c1af2·d73b164·ad7ae92·df6816d·87ff157). [제품 구상](wiki/ideas/startup-site-watch.md) 현황과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표를 갱신했다.
 * **Creation** — [자리봄 첫 사용자 테스트 9회차](wiki/experiments/jaribom-first-user/20261222-0806-test-1.md)를 기록했다. J-008(체크리스트)·J-042·J-044는 해결됐다. 새 문제 4건(J-047~J-050)을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 추가하고, 다음 바퀴 우선인 J-034와 J-047·J-048을 고칠 문제로, 사업계획서의 카페·디저트 첫 구매자와 “동종 점포” 표시를 근거로 카페·빵집 점포 수 함께 세기(J-045)를 새 기능으로 골랐다.
 * **Update** — J-034(채팅의 필요 월매출 배수)에 대한 사용자 결정을 [8회차 기록](wiki/experiments/jaribom-first-user/20261222-0712-test-1.md)에 남겼다. 허용 임차비율을 가정하지 않고, 질문에 적은 필요 월매출이나 사용자가 저장한 임차비율로만 배수를 답한다. [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 다음 바퀴 우선으로 표시했다.
 * **Update** — [8회차 결과](wiki/experiments/jaribom-first-user/20261222-0712-test-1.md)에 두 동 질문의 지도 메모 흡수 수정(J-042), 여러 동 분석 후속 카드 수정(J-044)과 새 기능 답사 체크리스트(J-008 일부)의 배포 결과를 기록했다(앱 커밋 a7e143c·86fc44c·9222006). [제품 구상](wiki/ideas/startup-site-watch.md) 현황과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표를 갱신했다.
