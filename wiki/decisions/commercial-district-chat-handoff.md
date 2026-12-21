@@ -2,7 +2,7 @@
 type: Decision
 title: 자리봄 대화형 상권 분석 시안 개발 인수인계
 description: 자리봄의 대화형 상권 분석, 회원 저장, 서울시 집계, 네이버 지도와 교통시설·주변 점포 비교, 배포 검증과 복구 절차
-timestamp: '2026-12-21T11:38:18+09:00'
+timestamp: '2026-12-21T11:52:53+09:00'
 tags: [commercial-district, chat, prototype, handoff, testing]
 ---
 
@@ -870,6 +870,8 @@ SQLite와 폐기 가능한 PostgreSQL에서도 계정 간 분리와 서버 재�
 운영 게스트 Chrome에서 실제 네이버 지도를 열어 PC와 모바일 폭에서 출구·버스정류장·점포 비교, 밀집 확대와 복귀, 점포 클릭과 목록 조회, 새로고침 후 복원과 신당역 격자 선택을 확인했다. 신규 Gemini 호출은 모의 응답으로 검사했다. 운영 회원의 실제 모델 응답과 기기 간 기록 복원은 이번 배포에서 검증하지 않았다.
 
 ## 24. 지도 요청 즉시 표시와 회원별 이용 동의
+
+**임시 작업** — [신당역에 버스정류장을 추가하면 이전 답변의 기본 지도가 다시 나타나는 문제](../experiments/jaribom-map-preview-regression.md)를 재현했다. 수정과 검증이 남아 있다.
 
 2026년 12월 21일 [앱 변경분](https://github.com/yongjin5184/jaribom/commit/bef84eff74d5d1ff4fe7ed084cb0a764e86d1c20)을 [운영 사이트](https://jaribom-two.vercel.app/)에 배포했다. [제품 구상](../ideas/startup-site-watch.md)과 [회원·비회원별 표시 기준](../research/commercial-district-transit-map.md#map-consent)을 함께 참고한다.
 
