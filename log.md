@@ -2,6 +2,7 @@
 
 ## 2026-12-21
 
+* **Update** — [자리봄 개발 인수인계 24절](wiki/decisions/commercial-district-chat-handoff.md#24-preview)에 운영 회원 계정으로 다시 확인한 결과를 추가했다. 원래 재현 질문과 실제 Gemini 응답, PC·모바일에서 버스정류장을 반복해 켜고 끈 결과, 새로고침과 대화 전환 뒤 복원을 기록했다. 회원 계정을 확인하지 않았다는 이전 문장은 지웠다.
 * **Update** — [자리봄 개발 인수인계 24절](wiki/decisions/commercial-district-chat-handoff.md#24-preview)에 신당역 버스정류장 추가 후 이전 답변의 기본 지도가 다시 보이던 문제의 원인, 수정 커밋, 회귀 테스트, 자동 검사와 운영 PC·모바일 확인 결과를 기록했다. 해결에 따라 임시 작업 문서(버스정류장 추가 후 이전 기본 지도 재노출)와 `index.md`의 해당 항목을 삭제했다.
 * **Creation** — [자리봄 개발 인수인계 24절](wiki/decisions/commercial-district-chat-handoff.md#24)에 신당역 버스정류장 추가 후 기본 지도 재노출 문제의 임시 작업 문서를 연결했다. 재현 순서, 원인, 회귀 검사와 해결 후 정리 절차를 기록했다.
 * **Update** — [자리봄](wiki/ideas/startup-site-watch.md)의 [첫 지도 요청과 회원가입 선택 동의](wiki/research/commercial-district-transit-map.md#map-consent), 계정별 철회·재동의 기록과 [운영 배포 검증](wiki/decisions/commercial-district-chat-handoff.md#24)을 정리했다.
