@@ -2,6 +2,7 @@
 
 ## 2026-12-21
 
+* **Update** — [7회차 결과](wiki/experiments/jaribom-first-user/20261221-2225-test-1.md)에 답사 순서 고정(J-033), 순서 답변의 분기·한계 표시(J-018), 후보 비교 조건 통일(J-029)과 새 기능 두세 동 평일·주말 비교(J-037)의 배포 결과를 기록했다(앱 커밋 90aa830·74771d3·8d68ec7·6715d7a). [제품 구상](wiki/ideas/startup-site-watch.md) 현황과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표·도구 호출 설명을 갱신했다.
 * **Creation** — [자리봄 첫 사용자 테스트 7회차](wiki/experiments/jaribom-first-user/20261221-2225-test-1.md)를 기록했다. J-004·J-024·J-025는 해결, J-018은 기준·한계가 빠진 채 일부만 동작했고, 같은 대화에서 답사 순서가 세 번 바뀌었다. 새 문제 7건(J-033~J-039)을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 추가하고, 사업계획서 2.2의 두 구역 평일 → 주말 비교를 근거로 두세 동의 평일·주말 비교를 이번 바퀴의 새 기능으로 골랐다.
 * **Update** — [6회차 결과](wiki/experiments/jaribom-first-user/20261221-2144-test-1.md)에 두 동 월세 웹 검색 병합(J-024), 같은 조건 후속 질문의 정렬 유지(J-004), 답변 끝 조회 조건 JSON 숨김(J-025)과 새 기능 답사 순서(J-018)의 배포 결과를 기록했다(앱 커밋 19b02d5·7e94bfa·6556289·c06e0c8). [제품 구상](wiki/ideas/startup-site-watch.md) 현황과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표를 갱신했다.
 * **Creation** — [자리봄 첫 사용자 테스트 6회차](wiki/experiments/jaribom-first-user/20261221-2144-test-1.md)를 기록했다. 재확인에서 J-007·J-019·J-023은 해결, J-004는 정렬이 바뀌는 형태로 남았고 J-024가 재현됐다. 새 문제 8건(J-025~J-032)을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 추가했다. 실제 Gemini 재현으로 J-024·J-004의 원인을 적고, 제품 구상의 “첫 이용에서 전달할 결과” 문장을 근거로 답사 순서를 이번 바퀴의 새 기능으로 골랐다.
