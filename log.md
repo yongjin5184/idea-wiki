@@ -2,6 +2,7 @@
 
 ## 2026-12-21
 
+* **Update** — [자리봄 개발 인수인계 28절](wiki/decisions/commercial-district-chat-handoff.md#28)에 두 배포를 기록했다. 하나는 매출·점포 수 기준 지도와 추적 창에서 쓰지 않는 고객층을 빼고 쓰는 곳에서는 이름을 밝힌 수정이다. 다른 하나는 쓰론을 직접 사용해 보고 만든 질문·답변 복사와 답변별 좋았어요·아쉬웠어요 의견이다. 쓰론 관찰, 의견을 답변 기록에 저장하기로 한 구현자 판단과 이유, 자동 검사와 운영 회원 계정 확인 결과, 한계를 남겼다. 27절의 쓰론 링크를 https://throneinvest.ai 로 바로잡고 [제품 구상](wiki/ideas/startup-site-watch.md)의 대화 범위에 기능을 추가했다.
 * **Update** — [자리봄 개발 인수인계 27절](wiki/decisions/commercial-district-chat-handoff.md#27)에 지도를 오른쪽 네이버 지도 패널에서 각 답변 안의 네이버 지도 카드로 옮긴 변경을 기록했다. 새로고침 뒤 기본 지도가 나오던 원인, 사용자가 고른 동의 안내 카드와 답변별 지도, 동의 문구 수정과 재동의, 자동 검사와 운영 회원 계정 확인 결과, 지도 사용량 등 남은 한계를 남겼다. [지도 사용 흐름](wiki/research/commercial-district-transit-map.md#map-consent)의 동의 표와 [제품 구상](wiki/ideas/startup-site-watch.md)의 지도 설명을 함께 고쳤다.
 * **Update** — [자리봄 개발 인수인계 26절](wiki/decisions/commercial-district-chat-handoff.md#26)에 점포 수 답변 뒤 “지도로 보여줘”가 패널에 열려 있던 이전 서교동 지도를 다시 보여 주던 문제와 수정을 기록했다. 사용자가 고른 동 경계 기준, 업종별 행정동 점포 번호 파일, 자동 검사와 운영 회원 계정의 신당동 피자 10곳 확인 결과, 남은 한계를 남겼다. [제품 구상](wiki/ideas/startup-site-watch.md)의 대화에서 답하는 범위를 함께 고쳤다.
 * **Update** — [자리봄 개발 인수인계 25절](wiki/decisions/commercial-district-chat-handoff.md#25)에 원인·비교 질문의 근거 분석과 후속 조회 카드의 운영 배포를 기록했다. 신당5동·신당동 치킨전문점 질문에 일반론만 나온 원인, 서버가 계산하고 모델은 해석만 하는 구조를 고른 이유(출시 후 모델 교체 계획), 앱 코드가 정한 목록에서만 고르는 카드와 모델이 붙인 링크를 잘라 내게 된 경위, 자동 검사·실제 모델 평가·운영 회원 계정 확인 결과와 남은 한계를 남겼다. [제품 구상](wiki/ideas/startup-site-watch.md)의 대화에서 답하는 범위를 함께 고쳤다.
