@@ -2,6 +2,7 @@
 
 ## 2026-12-21
 
+* **Update** — [4회차 후속 결정](wiki/experiments/jaribom-first-user/20261221-1822-test-1.md)에 따라 평일·주말 생활인구 비교를 배포하고 [개선 루프](wiki/experiments/jaribom-first-user/README.md)의 판단 기준을 실험 결과와 보류 결정에 맞춰 갱신했다. 제품 현황과 인수인계에 계산식과 범위를 반영했다.
 * **Update** — [4회차 결과](wiki/experiments/jaribom-first-user/20261221-1822-test-1.md)에 Gemini 재시도와 경쟁 순위 안내, 복합 질문, 분석 호출 처리의 배포 결과를 기록하고 제품 현황과 인수인계를 갱신했다.
 * **Creation** — [자리봄 첫 사용자 테스트 4회차](wiki/experiments/jaribom-first-user/20261221-1822-test-1.md)에서 재시도 배포 후 J-001·004 해결, J-005·007 재현, HTTP 200 뒤 답변 실패와 J-023을 기록했다.
 * **Creation** — [자리봄 첫 사용자 테스트 3회차](wiki/experiments/jaribom-first-user/20261221-1756-test-1.md)에서 J-017 해결을 확인했다. J-009 연속 실패로 개선 루프를 중단했다. 운영 배포 없음.
