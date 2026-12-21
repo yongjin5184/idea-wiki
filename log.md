@@ -2,6 +2,7 @@
 
 ## 2026-12-21
 
+* **Update** — [자리봄](wiki/ideas/startup-site-watch.md)의 [첫 지도 요청과 회원가입 선택 동의](wiki/research/commercial-district-transit-map.md#map-consent), 계정별 철회·재동의 기록과 [운영 배포 검증](wiki/decisions/commercial-district-chat-handoff.md#24)을 정리했다.
 * **Update** — [자리봄 제품 구상](wiki/ideas/startup-site-watch.md), [교통 지도와 출구 주변 점포 비교](wiki/research/commercial-district-transit-map.md#shop-map), [개발 인수인계 23절](wiki/decisions/commercial-district-chat-handoff.md#23)에 네이버 지도 운영 배포와 홍대입구역 검증 결과를 기록했다. 업종 비교와 밀집 확대의 계산 기준, 자료 갱신과 검증 한계를 명시하고 사업계획·시안의 연동 상태를 갱신했다.
 
 ## 2026-12-20
