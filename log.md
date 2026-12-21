@@ -2,6 +2,7 @@
 
 ## 2026-12-21
 
+* **Update** — [자리봄 개발 인수인계 25절](wiki/decisions/commercial-district-chat-handoff.md#25)에 원인·비교 질문의 근거 분석과 후속 조회 카드의 운영 배포를 기록했다. 신당5동·신당동 치킨전문점 질문에 일반론만 나온 원인, 서버가 계산하고 모델은 해석만 하는 구조를 고른 이유(출시 후 모델 교체 계획), 앱 코드가 정한 목록에서만 고르는 카드와 모델이 붙인 링크를 잘라 내게 된 경위, 자동 검사·실제 모델 평가·운영 회원 계정 확인 결과와 남은 한계를 남겼다. [제품 구상](wiki/ideas/startup-site-watch.md)의 대화에서 답하는 범위를 함께 고쳤다.
 * **Update** — [자리봄 개발 인수인계 24절](wiki/decisions/commercial-district-chat-handoff.md#24-preview)에 운영 회원 계정으로 다시 확인한 결과를 추가했다. 원래 재현 질문과 실제 Gemini 응답, PC·모바일에서 버스정류장을 반복해 켜고 끈 결과, 새로고침과 대화 전환 뒤 복원을 기록했다. 회원 계정을 확인하지 않았다는 이전 문장은 지웠다.
 * **Update** — [자리봄 개발 인수인계 24절](wiki/decisions/commercial-district-chat-handoff.md#24-preview)에 신당역 버스정류장 추가 후 이전 답변의 기본 지도가 다시 보이던 문제의 원인, 수정 커밋, 회귀 테스트, 자동 검사와 운영 PC·모바일 확인 결과를 기록했다. 해결에 따라 임시 작업 문서(버스정류장 추가 후 이전 기본 지도 재노출)와 `index.md`의 해당 항목을 삭제했다.
 * **Creation** — [자리봄 개발 인수인계 24절](wiki/decisions/commercial-district-chat-handoff.md#24)에 신당역 버스정류장 추가 후 기본 지도 재노출 문제의 임시 작업 문서를 연결했다. 재현 순서, 원인, 회귀 검사와 해결 후 정리 절차를 기록했다.
