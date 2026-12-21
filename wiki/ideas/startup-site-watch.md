@@ -2,7 +2,7 @@
 type: Idea
 title: 내 고객이 모이는 곳을 찾고 변화를 추적하는 대화형 상권 AI
 description: 창업자·중개업자·점주가 고객 조건으로 입지를 발견하고 변화를 관찰하며 다음 수요를 예측하는 서비스의 가치와 남은 검증 과제
-timestamp: '2026-12-21T13:38:31+09:00'
+timestamp: '2026-12-21T14:19:10+09:00'
 status: building
 tags: [idea, commercial-district, startup, agent, vertical]
 ---
@@ -23,9 +23,9 @@ tags: [idea, commercial-district, startup, agent, vertical]
 
 **다음 개발 순서 제안** — [추천 로드맵 7개 항목](../research/commercial-district-site-fit.md#5) 중 변화 감지를 앞당긴다. [서교동 비교 사례](../research/commercial-district-site-fit.md#6)를 바탕으로 관심 동의 변화와 저장한 조건에 새로 들어온 동을 따로 계산한다. 같은 동의 매물 비교와 필요 주문량 계산을 병행하고 실제 발송은 변화의 지속성과 유용성을 확인한 뒤 시작한다.
 
-**2026년 12월 21일 · 첫 지도 요청부터 네이버 지도로** — 사장님이 “지도로 보여줘”라고 했을 때 다시 버튼을 찾아야 하는 단계를 없앴다. 회원가입 때 네이버 지도 이용에 선택 동의하면 새 지도 요청에 바로 네이버 지도가 열린다. 동의하지 않아도 가입하고 기본 지도로 상권을 살펴볼 수 있다. 내 계정에서 바꿀 수 있다. [지도 사용 흐름](../research/commercial-district-transit-map.md#map-consent) · [동의 기록과 검증](../decisions/commercial-district-chat-handoff.md#24)
+**2026년 12월 21일 · 첫 지도 요청부터 네이버 지도로** — 사장님이 “지도로 보여줘”라고 했을 때 다시 버튼을 찾아야 하는 단계를 없앴다. 회원가입 때 네이버 지도 이용에 선택 동의하면 새 지도 요청에 바로 네이버 지도가 열린다. 같은 날 지도는 오른쪽 패널이 아니라 [각 답변 안의 네이버 지도](../decisions/commercial-district-chat-handoff.md#27)로 옮겼다. 새로고침해도 다시 나온다. 동의하지 않으면 지도 자리에서 동의할 수 있고, 동의하지 않아도 가입해 대화와 집계 결과를 볼 수 있다. 내 계정에서 바꿀 수 있다. [지도 사용 흐름](../research/commercial-district-transit-map.md#map-consent) · [동의 기록과 검증](../decisions/commercial-district-chat-handoff.md#24)
 
-**2026년 12월 21일 · 역 출구에서 경쟁 점포까지** — [자리봄](https://jaribom-two.vercel.app/)에서 “홍대입구역 3번 출구를 중심으로 카페만 보여줘”라고 물은 뒤 버스정류장을 켜고 치킨집을 추가할 수 있다. 네이버 지도를 열어 둔 채 반경을 바꾸고, 최대 세 업종을 비교하거나 점포가 모인 구역을 확대한다. 지도에 표시한 점포를 누르면 상호와 도로명주소를 확인할 수 있다. [대화 예시와 실제 결과](../research/commercial-district-transit-map.md#shop-map) · [구현과 운영 검증](../decisions/commercial-district-chat-handoff.md#23)
+**2026년 12월 21일 · 역 출구에서 경쟁 점포까지** — [자리봄](https://jaribom-two.vercel.app/)에서 “홍대입구역 3번 출구를 중심으로 카페만 보여줘”라고 물은 뒤 버스정류장을 켜고 치킨집을 추가할 수 있다. 답변 안의 네이버 지도에서 반경을 바꾸고, 최대 세 업종을 비교하거나 점포가 모인 구역을 확대한다. 지도에 표시한 점포를 누르면 상호와 도로명주소를 확인할 수 있다. [대화 예시와 실제 결과](../research/commercial-district-transit-map.md#shop-map) · [구현과 운영 검증](../decisions/commercial-district-chat-handoff.md#23)
 
 **다음에 확인할 가설** — 출구별로 업종 분포를 본 점주가 행정동 전체 순위만 봤을 때와 다른 답사 후보를 고르는지 확인한다. 점포가 모여 있다는 사실만으로 유동인구나 매출, 경쟁 강도를 판단할 수 없다.
 
