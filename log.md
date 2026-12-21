@@ -2,6 +2,7 @@
 
 ## 2026-12-21
 
+* **Update** — [4회차 결과](wiki/experiments/jaribom-first-user/20261221-1822-test-1.md)에 Gemini 재시도와 경쟁 순위 안내, 복합 질문, 분석 호출 처리의 배포 결과를 기록하고 제품 현황과 인수인계를 갱신했다.
 * **Creation** — [자리봄 첫 사용자 테스트 4회차](wiki/experiments/jaribom-first-user/20261221-1822-test-1.md)에서 재시도 배포 후 J-001·004 해결, J-005·007 재현, HTTP 200 뒤 답변 실패와 J-023을 기록했다.
 * **Creation** — [자리봄 첫 사용자 테스트 3회차](wiki/experiments/jaribom-first-user/20261221-1756-test-1.md)에서 J-017 해결을 확인했다. J-009 연속 실패로 개선 루프를 중단했다. 운영 배포 없음.
 * **Update** — [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)의 J-005(지원하지 않는 순위를 안내 없이 다른 기준으로 답함)를 사용자 지정으로 다음 바퀴 우선 처리로 표시하고, J-006을 되돌린 뒤의 실제 Gemini 재현 결과와 [고치는 방향](wiki/experiments/jaribom-first-user/2026-12-21-1635-test-1.md)을 기록했다.
