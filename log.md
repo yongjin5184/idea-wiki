@@ -2,6 +2,7 @@
 
 ## 2026-12-21
 
+* **Update** — [자리봄 첫 사용자 개선 루프](wiki/experiments/jaribom-first-user/README.md)의 순서에 새 기능 판단과 구현을 넣었다. 지금 없는 기능은 [자리봄 제품 구상](wiki/ideas/startup-site-watch.md)의 근거 문장으로 만들지 판단하고, 결정이 필요한 사항이나 근거가 없는 것은 사용자에게 묻는 기준과 사용자가 이 판단을 루프에 맡긴 사실을 기록했다.
 * **Update** — [자리봄 첫 사용자 테스트 1회차](wiki/experiments/jaribom-first-user/2026-12-21-1544-test-1.md#이번-바퀴에서-고친-것)에 첫 개선 바퀴 결과를 기록했다. 순위 질문이 지도 메모로 흡수되던 문제(J-001), 같은 동의 평일·주말 질문 거절(J-003), 비교 카드의 분기·월 매출 혼동(J-002)의 원인과 수정, 자동 검사와 실제 Gemini 확인 결과, 운영 배포를 남기고 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)의 상태를 배포됨으로 바꿨다.
 * **Creation** — [자리봄 첫 사용자 개선 루프](wiki/experiments/jaribom-first-user/README.md) 폴더를 만들었다. 테스트 계정의 AI 첫 사용자가 운영 사이트에서 대화하고 기록·수정·테스트·배포를 반복하는 순서, 사용자가 루프 안의 배포와 DB 변경을 미리 승인한 사실, 문제 16건의 추적 표를 남겼다. 수동으로 돌린 [1회차 실행](wiki/experiments/jaribom-first-user/2026-12-21-1544-test-1.md)의 결론, 채점표, 문제, 사장님 관점 총평과 한계를 기록했다.
 * **Update** — [자리봄 개발 인수인계 28절](wiki/decisions/commercial-district-chat-handoff.md#28)에 답변 의견 표를 당분간 자동 삭제 없이 두기로 한 사용자 결정을 기록했다.
