@@ -2,6 +2,7 @@
 
 ## 2026-12-21
 
+* **Update** — [자리봄 개발 인수인계 29절](wiki/decisions/commercial-district-chat-handoff.md#29-ai)에 개선 루프의 버그 수정 상한을 한 바퀴 3개로 유지하기로 한 사용자 결정을 기록했다.
 * **Update** — [자리봄 첫 사용자 테스트 2회차](wiki/experiments/jaribom-first-user/2026-12-21-1635-test-1.md)의 다음 바퀴 재확인 목록에서 되돌린 J-006을 뺐다.
 * **Update** — [자리봄 첫 사용자 개선 루프](wiki/experiments/jaribom-first-user/README.md)의 순서에 결과 정리 단계를 추가했다. 배포 뒤 실행 문서의 결과 절, 제품 구상 현황과 개발 인수인계 요약 표의 갱신과 낡은 문장 점검, 변경 기록을 매번 하도록 했고, 새 기능 판단에 실험·보류 문장을 먼저 검색하는 절차를 적었다.
 * **Update** — [자리봄 제품 구상](wiki/ideas/startup-site-watch.md)의 대화에서 답하는 범위와 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표에 남아 있던 "지도와 순위는 네 업종만"을 바로잡았다. 12월 20일 확장(앱 커밋 7e8ee43)부터 순위는 서울시 생활밀접업종 100개 모두 제공하고, 네 업종 밖은 물을 때 불러오며 기본 고객층이 전체 시간 생활인구라는 점, 세부 업종 247개는 점포 수만 답한다는 점을 적었다.
