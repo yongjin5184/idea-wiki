@@ -2,6 +2,7 @@
 
 ## 2026-12-21
 
+* **Creation** — [자리봄 첫 사용자 테스트 3회차](wiki/experiments/jaribom-first-user/20261221-1756-test-1.md)에서 J-017 해결을 확인했다. J-009 연속 실패로 개선 루프를 중단했다. 운영 배포 없음.
 * **Update** — [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)의 J-005(지원하지 않는 순위를 안내 없이 다른 기준으로 답함)를 사용자 지정으로 다음 바퀴 우선 처리로 표시하고, J-006을 되돌린 뒤의 실제 Gemini 재현 결과와 [고치는 방향](wiki/experiments/jaribom-first-user/2026-12-21-1635-test-1.md)을 기록했다.
 * **Update** — [자리봄 개발 인수인계 29절](wiki/decisions/commercial-district-chat-handoff.md#29-ai)에 개선 루프의 버그 수정 상한을 한 바퀴 3개로 유지하기로 한 사용자 결정을 기록했다.
 * **Update** — [자리봄 첫 사용자 테스트 2회차](wiki/experiments/jaribom-first-user/2026-12-21-1635-test-1.md)의 다음 바퀴 재확인 목록에서 되돌린 J-006을 뺐다.
