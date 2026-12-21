@@ -2,6 +2,7 @@
 
 ## 2026-12-21
 
+* **Creation** — [자리봄 첫 사용자 개선 루프](wiki/experiments/jaribom-first-user/README.md) 폴더를 만들었다. 테스트 계정의 AI 첫 사용자가 운영 사이트에서 대화하고 기록·수정·테스트·배포를 반복하는 순서, 사용자가 루프 안의 배포와 DB 변경을 미리 승인한 사실, 문제 16건의 추적 표를 남겼다. 수동으로 돌린 [1회차 실행](wiki/experiments/jaribom-first-user/2026-12-21-1544-test-1.md)의 결론, 채점표, 문제, 사장님 관점 총평과 한계를 기록했다.
 * **Update** — [자리봄 개발 인수인계 28절](wiki/decisions/commercial-district-chat-handoff.md#28)에 답변 의견 표를 당분간 자동 삭제 없이 두기로 한 사용자 결정을 기록했다.
 * **Update** — [자리봄 개발 인수인계 28절](wiki/decisions/commercial-district-chat-handoff.md#28)에 답변 의견을 계정 없는 별도 표로 모으도록 바꾼 경위를 추가했다. 답변 기록에만 저장한 처음 방식의 한계, 사용자가 SQL Editor로 표를 적용한 결정, 모델 이름과 개인정보 가리기, 운영에서 저장·삭제 응답을 확인한 결과, 정해지지 않은 보관 기간을 남겼다. [제품 구상](wiki/ideas/startup-site-watch.md)의 의견 설명을 함께 고쳤다.
 * **Update** — [자리봄 개발 인수인계 28절](wiki/decisions/commercial-district-chat-handoff.md#28)에 두 배포를 기록했다. 하나는 매출·점포 수 기준 지도와 추적 창에서 쓰지 않는 고객층을 빼고 쓰는 곳에서는 이름을 밝힌 수정이다. 다른 하나는 쓰론을 직접 사용해 보고 만든 질문·답변 복사와 답변별 좋았어요·아쉬웠어요 의견이다. 쓰론 관찰, 의견을 답변 기록에 저장하기로 한 구현자 판단과 이유, 자동 검사와 운영 회원 계정 확인 결과, 한계를 남겼다. 27절의 쓰론 링크를 https://throneinvest.ai 로 바로잡고 [제품 구상](wiki/ideas/startup-site-watch.md)의 대화 범위에 기능을 추가했다.

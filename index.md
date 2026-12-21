@@ -60,6 +60,8 @@ okf_version: "0.1"
 
 ## 실험
 
+* [자리봄 첫 사용자 개선 루프와 문제 추적 표](wiki/experiments/jaribom-first-user/README.md) - 테스트 계정의 AI 첫 사용자가 운영 자리봄을 써 보고, 기록·수정·테스트·배포를 반복하는 방식과 발견한 문제의 상태
+* [자리봄 첫 사용자 테스트 1회차 · 디저트 카페 예비 창업자](wiki/experiments/jaribom-first-user/2026-12-21-1544-test-1.md) - AI 테스터가 운영 자리봄에서 토요일 답사 후보와 순서를 정해 보며 찾은 문제 16건과 채점표, 사장님 관점 총평
 * [자리봄 Codex 질문 해석과 추적 범위 검증](wiki/experiments/commercial-district-codex.md) - 한국어 질문 30개의 조건 추출 결과, 저장 응답으로 지도와 추적을 검증한 방법, 실시간 연동 전 남은 과제
 * [자리봄 상권 검색 프로토타입과 대화형 AI 사용 흐름](wiki/experiments/commercial-district-prototype.md) - 서울 상권 검색 두 건의 실제 순위와 지도·임차비 비교·조건 저장 결과를 기록하고, 후속 질문으로 지도를 바꾸는 AI 설계와 사용자 시험을 제안한다
 * [서울 생활인구·매출·경쟁과 임대료 검증 8가지](wiki/experiments/commercial-district-sales.md) - 2024~2025년 행정동별 매출과 2023년 상가임대차 조사를 구분해 분석하고, 추천 순위의 한계와 다음 화면 검증 과제를 정리한다
