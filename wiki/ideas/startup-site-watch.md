@@ -23,7 +23,7 @@ tags: [idea, commercial-district, startup, agent, vertical]
 
 **다음 개발 순서 제안** — [추천 로드맵 7개 항목](../research/commercial-district-site-fit.md#5) 중 변화 감지를 앞당긴다. [서교동 비교 사례](../research/commercial-district-site-fit.md#6)를 바탕으로 관심 동의 변화와 저장한 조건에 새로 들어온 동을 따로 계산한다. 같은 동의 매물 비교와 필요 주문량 계산을 병행하고 실제 발송은 변화의 지속성과 유용성을 확인한 뒤 시작한다.
 
-**2026년 12월 21일 · AI 첫 사용자로 답사 결정까지 검증** — 디저트 카페 예비 창업자 역할의 AI가 테스트 계정으로 운영 사이트를 써 보고 "이번 토요일 답사할 곳과 순서"를 정할 수 있는지 확인한다. 첫 실행은 절반까지 갔다. 순위 질문이 지도 메모로 흡수되던 문제, 같은 동의 평일·주말 질문 거절, 후보 비교의 분기 매출과 월 필요 매출 혼동을 고쳤다. 이후 대화·기록·수정·새 기능 판단·테스트·배포를 루프로 반복하며, 새 기능은 이 문서의 근거 문장으로 판단한다. [실행 기록과 문제 추적 표](../experiments/jaribom-first-user/README.md) · [결정과 안전장치](../decisions/commercial-district-chat-handoff.md#29)
+**2026년 12월 21일 · AI 첫 사용자로 답사 결정까지 검증** — 디저트 카페 예비 창업자 역할의 AI가 테스트 계정으로 운영 사이트를 써 보고 "이번 토요일 답사할 곳과 순서"를 정할 수 있는지 확인한다. 첫 실행은 절반까지 갔다. 순위 질문이 지도 메모로 흡수되던 문제, 같은 동의 평일·주말 질문 거절, 후보 비교의 분기 매출과 월 필요 매출 혼동을 고쳤다. 이후 대화·기록·수정·새 기능 판단·테스트·배포를 루프로 반복하며, 새 기능은 이 문서의 근거 문장으로 판단한다. [실행 기록과 문제 추적 표](../experiments/jaribom-first-user/README.md) · [결정과 안전장치](../decisions/commercial-district-chat-handoff.md#29-ai)
 
 **2026년 12월 21일 · 첫 지도 요청부터 네이버 지도로** — 사장님이 “지도로 보여줘”라고 했을 때 다시 버튼을 찾아야 하는 단계를 없앴다. 회원가입 때 네이버 지도 이용에 선택 동의하면 새 지도 요청에 바로 네이버 지도가 열린다. 같은 날 지도는 오른쪽 패널이 아니라 [각 답변 안의 네이버 지도](../decisions/commercial-district-chat-handoff.md#27)로 옮겼다. 새로고침해도 다시 나온다. 동의하지 않으면 지도 자리에서 동의할 수 있고, 동의하지 않아도 가입해 대화와 집계 결과를 볼 수 있다. 내 계정에서 바꿀 수 있다. [지도 사용 흐름](../research/commercial-district-transit-map.md#map-consent) · [동의 기록과 검증](../decisions/commercial-district-chat-handoff.md#24)
 
