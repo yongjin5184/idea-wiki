@@ -2,7 +2,7 @@
 type: Experiment
 title: 자리봄 상권 검색 프로토타입과 대화형 AI 사용 흐름
 description: 서울 상권 검색 두 건의 실제 순위와 지도·임차비 비교·조건 저장 결과를 기록하고, 후속 질문으로 지도를 바꾸는 AI 설계와 사용자 시험을 제안한다
-timestamp: '2026-12-17T21:13:52+09:00'
+timestamp: '2026-12-21T11:10:13+09:00'
 tags: [commercial-district, prototype, seoul, conversation, ux]
 ---
 
@@ -68,4 +68,4 @@ Chrome에서 화면 폭 1,366·390·320px로 검색과 지도, 상세, 격자, �
 
 - 2026-12-16 사용자 대화, 로컬 프로토타입 검색 결과와 화면별 동작 기록. 위키에는 검증 내용과 설계안을 남겼다. 시안과 입력값은 공개하지 않았다.
 - 출처: 서울특별시·KT, 서울시 통신데이터. [내국인](https://data.seoul.go.kr/dataList/OA-23016/S/1/datasetView.do) · [장기체류 외국인](https://data.seoul.go.kr/dataList/OA-23017/S/1/datasetView.do) · [단기체류 외국인](https://data.seoul.go.kr/dataList/OA-23018/S/1/datasetView.do) · [추정매출](https://data.seoul.go.kr/dataList/OA-22175/S/1/datasetView.do) · [점포](https://data.seoul.go.kr/dataList/OA-22172/S/1/datasetView.do). 서울 비교 기간은 2024년 1분기~2025년 4분기다.
-- 화면의 [신당역 250m 격자 4주 비교](commercial-district-backtest.md)는 2026년 9월 7일~10월 4일 자료다. 같은 두 격자의 [11월·12월 관찰](commercial-district-watch.md)은 별도 기록이다. 서울 지도에는 [SGIS 행정동 경계 가공본](https://github.com/vuski/admdongkor)과 [OpenStreetMap](https://www.openstreetmap.org/copyright) 기반 도로·공원·물길을 사용했다. 네이버 지도 연동은 검토 단계다.
+- 화면의 [신당역 250m 격자 4주 비교](commercial-district-backtest.md)는 2026년 9월 7일~10월 4일 자료다. 같은 두 격자의 [11월·12월 관찰](commercial-district-watch.md)은 별도 기록이다. 서울 지도에는 [SGIS 행정동 경계 가공본](https://github.com/vuski/admdongkor)과 [OpenStreetMap](https://www.openstreetmap.org/copyright) 기반 도로·공원·물길을 사용했다. 이후 2026년 12월 21일 [네이버 지도를 선택할 수 있게 했다](../decisions/commercial-district-chat-handoff.md#23).

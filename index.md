@@ -28,7 +28,7 @@ okf_version: "0.1"
 * [상권 AI의 구매 고객과 여러 채널의 방문 수요 신호](wiki/research/commercial-district-demand.md) - 고객이 돈을 내는 결정과 반복 사용 이유, 서울 외식업 개업 규모, SNS와 행사 정보의 수집 제약 및 경쟁 제품을 비교한다
 * [1인 개발자가 먼저 검증할 아이디어 비교](wiki/research/idea-priorities.md) - 여섯 제품 구상과 입시·부동산 조사를 비교하고 투자 근거 복기, 카톡 운영 보고서, 상권 후보지 비교의 진행·중단 조건을 제안한다
 
-* [자리봄에서 대화로 지하철역과 버스정류장을 지도에 표시하기](wiki/research/commercial-district-transit-map.md) - 연남동 지하철역과 버스정류장을 대화로 지도에 표시하는 방법, 출구별 도보 경로와 행정동 상권 지표, 초안에서 달라진 데이터 수집 기준
+* [자리봄에서 대화로 지하철역과 버스정류장을 지도에 표시하기](wiki/research/commercial-district-transit-map.md) - 네이버 지도에서 지하철역·출구·버스정류장과 등록 점포를 함께 보고, 도보 경로와 반경별 업종 분포 및 밀집 구역을 비교한 사례
 * [상권 분석용 공개 데이터와 최신성, 신당역 상권 실측](wiki/research/commercial-district-data-sources.md) - 카페·음식점 창업 상권 분석에 쓸 공개 API의 범위와 최소 지역 단위, 카드 매출·임대료·권리금의 확보 경로, 세부 업종별 경쟁 점포 수를 분기 기준으로만 얻을 수 있다는 확인, 신당역 상권의 2024~2026년 개업·폐업 실측값
 
 * [상권 AI 경쟁 서비스의 고객층 검색과 변화 구독](wiki/research/commercial-district-ai-services.md) - 서울시 조건 검색 실험, U+ 이용 자격, 마이프차 AI와 오픈업 PRO의 대상·가격, 소상공인365의 대화와 구독 범위를 대조한다
@@ -76,7 +76,7 @@ okf_version: "0.1"
 
 ## 결정
 
-* [자리봄 대화형 상권 분석 시안 개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) - Gemini 후속 질문과 회원 기록, Vercel 배포, 서울 생활인구·인허가·분기 매출의 정기 수집과 회원 대화·지도 연결, 주별 생활인구 변화 판정과 추적 패널 표시, 조회 카드 그래프, 네이버 검색과 AI 분석의 적용 범위, 웹 자료를 인용하는 분석 답변의 운영 연결, 법정동 이름을 행정동으로 바꾸는 처리, 세부 업종 점포 수의 여러 동 비교와 지도, 점포 수 표의 원형·가로 막대 그래프, 업종 없는 구 지도 요청의 행정동 경계 지도, 교통 지도와 출구별 도보 경로, 적재 검증·복구 절차
+* [자리봄 대화형 상권 분석 시안 개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) - 자리봄의 대화형 상권 분석, 회원 저장, 서울시 집계, 네이버 지도와 교통시설·주변 점포 비교, 배포 검증과 복구 절차
 * [자리봄 대화 중심 레이아웃 구현안](wiki/decisions/commercial-district-chat-layout.md) - 쓰론 채팅에서 확인한 화면 전환을 바탕으로 대화 속 지도와 비교표, 확대 보기, 추적 패널의 동작과 검증 기준을 정한다
 * [대화형 상권 AI 사업계획서](wiki/decisions/commercial-district-business-plan.md) - 서울 독립 창업자의 첫 답사 후보 비교부터 다점포의 수요 예측까지 고객·시장·판매·손익과 12주 검증 기준을 제안한다
 * [버티컬 도메인의 선제형 에이전트로 아이디어 탐색 방향 전환](wiki/decisions/vertical-proactive-agent-search.md) - 채용 알림 조사에서 얻은 결론과 사용자가 제안한 도메인 선별 방식, 그에 대한 검토 의견과 선별 기준 초안

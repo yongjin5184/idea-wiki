@@ -2,7 +2,7 @@
 type: Idea
 title: 내 고객이 모이는 곳을 찾고 변화를 추적하는 대화형 상권 AI
 description: 창업자·중개업자·점주가 고객 조건으로 입지를 발견하고 변화를 관찰하며 다음 수요를 예측하는 서비스의 가치와 남은 검증 과제
-timestamp: '2026-12-20T19:16:55+09:00'
+timestamp: '2026-12-21T11:10:13+09:00'
 status: building
 tags: [idea, commercial-district, startup, agent, vertical]
 ---
@@ -22,6 +22,10 @@ tags: [idea, commercial-district, startup, agent, vertical]
 [대화 중심 레이아웃](../decisions/commercial-district-chat-layout.md)을 구현하고 [Codex 질문 실험](../experiments/commercial-district-codex.md)에서 30개 문장의 해석을 검증했다. 상위 두 곳을 비교한 뒤에도 전체 조건으로 새 후보를 찾거나 비교한 곳만 지켜볼 수 있다. [개발 인수인계](../decisions/commercial-district-chat-handoff.md)에 실행 절차와 남은 과제를 정리했다.
 
 **다음 개발 순서 제안** — [추천 로드맵 7개 항목](../research/commercial-district-site-fit.md#5) 중 변화 감지를 앞당긴다. [서교동 비교 사례](../research/commercial-district-site-fit.md#6)를 바탕으로 관심 동의 변화와 저장한 조건에 새로 들어온 동을 따로 계산한다. 같은 동의 매물 비교와 필요 주문량 계산을 병행하고 실제 발송은 변화의 지속성과 유용성을 확인한 뒤 시작한다.
+
+**2026년 12월 21일 · 역 출구에서 경쟁 점포까지** — [자리봄](https://jaribom-two.vercel.app/)에서 “홍대입구역 3번 출구를 중심으로 카페만 보여줘”라고 물은 뒤 버스정류장을 켜고 치킨집을 추가할 수 있다. 네이버 지도를 열어 둔 채 반경을 바꾸고, 최대 세 업종을 비교하거나 점포가 모인 구역을 확대한다. 지도에 표시한 점포를 누르면 상호와 도로명주소를 확인할 수 있다. [대화 예시와 실제 결과](../research/commercial-district-transit-map.md#shop-map) · [구현과 운영 검증](../decisions/commercial-district-chat-handoff.md#23)
+
+**다음에 확인할 가설** — 출구별로 업종 분포를 본 점주가 행정동 전체 순위만 봤을 때와 다른 답사 후보를 고르는지 확인한다. 점포가 모여 있다는 사실만으로 유동인구나 매출, 경쟁 강도를 판단할 수 없다.
 
 ## Discovery · Monitoring · Prediction
 
@@ -51,7 +55,7 @@ tags: [idea, commercial-district, startup, agent, vertical]
 
 사용자는 유튜브·인스타그램 등 여러 채널에서 특정 장소가 주목받기 시작하는 흐름을 관찰하고, 평소와 다른 수요를 지도에서 보고 싶다고 했다. 예비 창업자에게는 일시적인 유행을 구분하는 자료가 되고, 기존 점주에게는 인력·발주 계획을 재검토할 근거가 될 수 있다.
 
-신당역 로컬 시안에서는 인접한 250m 격자를 눌러 고객층·시간대별 인원과 상권 경계를 비교할 수 있다. 실제 배경은 OpenStreetMap이다. 네이버 지도 연동과 상권 자료의 실시간 갱신는 검토 단계다.
+신당역 로컬 시안에서는 인접한 250m 격자를 눌러 고객층·시간대별 인원과 상권 경계를 비교할 수 있다. 기본 지도와 네이버 지도 중에서 배경을 선택할 수 있다. 상권 지표와 등록 점포에는 각각 자료 기준일이 있다.
 
 ## 숙박과 중개 상담으로 넓히는 경우
 

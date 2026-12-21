@@ -1,5 +1,9 @@
 # 연대기
 
+## 2026-12-21
+
+* **Update** — [자리봄 제품 구상](wiki/ideas/startup-site-watch.md), [교통 지도와 출구 주변 점포 비교](wiki/research/commercial-district-transit-map.md#shop-map), [개발 인수인계 23절](wiki/decisions/commercial-district-chat-handoff.md#23)에 네이버 지도 운영 배포와 홍대입구역 검증 결과를 기록했다. 업종 비교와 밀집 확대의 계산 기준, 자료 갱신과 검증 한계를 명시하고 사업계획·시안의 연동 상태를 갱신했다.
+
 ## 2026-12-20
 
 * **Update** — [자리봄 교통 지도](wiki/research/commercial-district-transit-map.md)와 [개발 인수인계 22절](wiki/decisions/commercial-district-chat-handoff.md#22)에 홍대입구역 확대 요청이 도보 조회로 해석된 재현 결과와 수정 내용을 기록했다. [제품 구상](wiki/ideas/startup-site-watch.md)에 역 중심 확대, 버스정류장 겹쳐 보기, 이전 지도 복원과 도보 출구 선택을 반영했다.
