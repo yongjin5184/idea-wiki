@@ -2,6 +2,7 @@
 
 ## 2026-12-22
 
+* **Update** — J-059(사람 수 대비 카페 수)에 대한 사용자 결정을 [12회차 기록](wiki/experiments/jaribom-first-user/20261222-1158-test-1.md)에 남겼다. 비율은 순위 없이도 내지 않고 목표층 인구와 동종 점포 수를 나란히 보여 주며, 비율을 내지 않는 이유와 현장 확인 방법을 안내한다. [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 다음 바퀴 우선으로 표시했다.
 * **Update** — [12회차 결과](wiki/experiments/jaribom-first-user/20261222-1158-test-1.md)에 체크리스트 아래 개업·폐업 안내(J-055), 열린 지도의 업종으로 만드는 걸을 길 버튼(J-056), 두 구 순위 질문의 구별 버튼(J-010)과 새 기능 고객층을 되묻는 답사 순서(J-064)의 배포 결과를 기록했다(앱 커밋 0863c77·ae5b6af·fad18b0·229d6b6). [제품 구상](wiki/ideas/startup-site-watch.md) 현황과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표를 갱신했다.
 * **Creation** — [자리봄 첫 사용자 테스트 12회차](wiki/experiments/jaribom-first-user/20261222-1158-test-1.md)를 기록했다. J-039·J-057은 해결됐고 J-055는 한계 문장이 화면에 없었으며 J-056은 업종 없이 물으면 버튼이 지도 메모로 들어갔다. 새 문제 6건(J-063~J-068)을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 추가했다. J-055, J-056, J-010(두 구를 동으로 읽음)을 고칠 문제로, 사업계획서 1.2의 “업종과 고객 조건을 먼저 받고”를 근거로 고객층을 말하지 않은 답사 순서 질문에 고객층 버튼으로 되묻는 기능(J-064)을 새 기능으로 골랐다.
 * **Update** — [11회차 결과](wiki/experiments/jaribom-first-user/20261222-1049-test-1.md)에 두 동 평일 인구 질문의 비교 표(J-057), 동 지도의 같은 건물 안 매장 분리(J-039), 한 동 걸을 길 질문의 지도 버튼(J-056)과 새 기능 체크리스트의 동별 개업·폐업 수(J-055)의 배포 결과를 기록했다(앱 커밋 2403cc1·7d99b80·c7e5635·f080411). [제품 구상](wiki/ideas/startup-site-watch.md) 현황과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표를 갱신했다.
