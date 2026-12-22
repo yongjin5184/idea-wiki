@@ -2,6 +2,7 @@
 
 ## 2026-12-22
 
+* **Creation** — [자리봄 첫 사용자 테스트 14회차](wiki/experiments/jaribom-first-user/20261222-1445-test-1.md)를 기록했다. J-064·J-010·J-059·J-065는 해결됐다. 새 문제 6건(J-074~J-079)을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 추가했다. 구 이름을 적은 순위가 직전 두 동 안에서만 계산되는 버그(J-075), 약 2% 차이에도 정해지는 답사 순서(J-073), 체크리스트의 업종 누락(J-070)을 고칠 문제로, 제품 구상의 “후보의 기존 매출·경쟁 점포를 함께 대조”와 사업계획서 2.2의 “동종 점포와 개폐업 이력”을 근거로 두세 동의 점포 수·점포당 매출·개업·폐업 표(J-074)를 새 기능으로 골랐다.
 * **Update** — [13회차 결과](wiki/experiments/jaribom-first-user/20261222-1410-test-1.md)에 고객층 버튼 네 개 표시(J-064), 나머지 구 제외로 넘어온 두 구 순위(J-010), 사용자 결정에 따른 사람 수 대비 카페 질문의 나란히 보기(J-059)와 새 기능 동 이름 지도 질문의 동 지도(J-065)의 배포 결과를 기록했다(앱 커밋 7156762·ba3a1b0·0d6e413·abc5ba8). [제품 구상](wiki/ideas/startup-site-watch.md) 현황과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표를 갱신했다.
 * **Creation** — [자리봄 첫 사용자 테스트 13회차](wiki/experiments/jaribom-first-user/20261222-1410-test-1.md)를 기록했다. J-055·J-056은 해결됐고 J-064는 화면이 버튼 네 개를 버려 막혔으며 J-010은 다른 경로로 막혔다. 새 문제 5건(J-069~J-073)을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 추가했다. 다음 바퀴 우선인 J-059와 J-064·J-010을 고칠 문제로, 사용자가 정한 방향의 지도 탐색을 근거로 동 이름 지도 질문을 동 지도로 바로 그리는 기능(J-065)을 새 기능으로 골랐다.
 * **Update** — J-059(사람 수 대비 카페 수)에 대한 사용자 결정을 [12회차 기록](wiki/experiments/jaribom-first-user/20261222-1158-test-1.md)에 남겼다. 비율은 순위 없이도 내지 않고 목표층 인구와 동종 점포 수를 나란히 보여 주며, 비율을 내지 않는 이유와 현장 확인 방법을 안내한다. [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 다음 바퀴 우선으로 표시했다.
