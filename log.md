@@ -2,6 +2,7 @@
 
 ## 2026-12-23
 
+* **Creation** — [자리봄 열린 문제 12건 수정](wiki/experiments/jaribom-first-user/20261223-0530-open-fixes.md)과 재확인 두 번([1](wiki/experiments/jaribom-first-user/20261223-0558-test-1.md), [2](wiki/experiments/jaribom-first-user/20261223-0619-test-1.md))을 기록했다. 사용자가 남은 열린 문제도 추천대로 진행하기로 해 12건을 고쳐 배포했고(앱 `f22bea8`~`10c7872`, 이어서 `6700eb4`, `e617eca`, `1d5f24f`) 10건이 확인됐으며 J-053과 J-102는 배포됨으로 두었다. 월세 자료의 다음 단계는 서울시 상권분석서비스로 연결하는 쪽으로 정해져 [결정 기록](wiki/decisions/jaribom-open-decisions.md)과 [상권분석 데이터 출처](wiki/research/commercial-district-data-sources.md)에 적었다. 그 서비스의 챗봇이 지금 답하지 않는 것(J-116)을 포함해 새 문제 J-112~J-117을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 더하고 [제품 구상](wiki/ideas/startup-site-watch.md)의 현황과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표를 고쳤다.
 * **Creation** — [자리봄 첫 사용자 테스트의 결정 필요 항목 처리](wiki/decisions/jaribom-open-decisions.md)를 기록했다. 사용자가 2026-12-22에 결정 필요 항목을 추천안대로 진행하기로 해, 경쟁 조건 질문(J-063), 월세로 자리를 구할 수 있는지(J-091), 다른 구를 섞는 후보 비교(J-089, J-043), 시간대 표 문구(J-090)를 고쳐 배포했고(앱 `3ae4bd1`, `b9ef757`, `383e657`, `2da1e91`) [재확인](wiki/experiments/jaribom-first-user/20261222-2323-test-1.md)에서 모두 확인됐다. 답사 일정표는 만들지 않기로 해 J-060과 J-090을 보류로 옮겼다. [상권분석 데이터 출처](wiki/research/commercial-district-data-sources.md)에 무료 공공 임대료 자료가 행정동과 맞지 않는다는 조사 결과를 더했고 자료는 새로 싣지 않았다. 새 문제 J-108~J-111을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 더하고 [제품 구상](wiki/ideas/startup-site-watch.md)의 현황과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표를 고쳤다.
 
 ## 2026-12-22
