@@ -2,6 +2,7 @@
 
 ## 2026-12-22
 
+* **Update** — [10회차 결과](wiki/experiments/jaribom-first-user/20261222-0849-test-1.md)에 분석과 웹 검색을 함께 부를 때의 실패 수정(J-035), 분석 답변의 월세 비교 줄(J-052), 순서를 정한 두 동 걸을 길 질문의 동별 버튼(J-051)과 새 기능 동 지도의 점포가 모인 구역과 가까운 역(J-039)의 배포 결과를 기록했다(앱 커밋 7a4ad9b·cbba656·07456d7·5b15130). [제품 구상](wiki/ideas/startup-site-watch.md) 현황과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표를 갱신했다.
 * **Creation** — [자리봄 첫 사용자 테스트 10회차](wiki/experiments/jaribom-first-user/20261222-0849-test-1.md)를 기록했다. J-034·J-045·J-047·J-048은 해결됐다. 새 문제 5건(J-051~J-055)을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 추가하고, 분석과 웹 검색을 함께 부를 때의 실패(J-035), 두 동의 걸을 길 질문이 지도 메모로 흡수되는 문제(J-051), 월세를 분기 매출로 나눈 비율(J-052)을 고칠 문제로, 제품 구상의 지도 탐색 방향을 근거로 동 지도에서 점포가 모인 구역과 가까운 역을 알리는 기능(J-039)을 새 기능으로 골랐다.
 * **Update** — [9회차 결과](wiki/experiments/jaribom-first-user/20261222-0806-test-1.md)에 필요 월매출 배수(J-034, 사용자 결정 반영), 두세 동 걸을 곳 질문의 동별 지도 버튼(J-047), 화면 밖 지도 메모(J-048)와 새 기능 카페·빵집 점포 수 함께 세기(J-045)의 배포 결과를 기록했다(앱 커밋 d7c1af2·d73b164·ad7ae92·df6816d·87ff157). [제품 구상](wiki/ideas/startup-site-watch.md) 현황과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표를 갱신했다.
 * **Creation** — [자리봄 첫 사용자 테스트 9회차](wiki/experiments/jaribom-first-user/20261222-0806-test-1.md)를 기록했다. J-008(체크리스트)·J-042·J-044는 해결됐다. 새 문제 4건(J-047~J-050)을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 추가하고, 다음 바퀴 우선인 J-034와 J-047·J-048을 고칠 문제로, 사업계획서의 카페·디저트 첫 구매자와 “동종 점포” 표시를 근거로 카페·빵집 점포 수 함께 세기(J-045)를 새 기능으로 골랐다.
