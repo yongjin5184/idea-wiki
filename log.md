@@ -2,6 +2,7 @@
 
 ## 2026-12-23
 
+* **Update** — 사용자 지시로 월세 답의 서울시 상권분석서비스 챗봇 안내를 빼는 변경(J-116)을 운영에 배포했다(앱 `aa3c51f`, 보류돼 있던 `d6a3b83`과 같은 변경). [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)의 J-116을 배포됨으로 바꾸고 [결정 기록](wiki/decisions/jaribom-open-decisions.md), [제품 구상](wiki/ideas/startup-site-watch.md) 현황, [인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표를 고쳤다.
 * **Update** — [첫 사용자 테스트 19회차](wiki/experiments/jaribom-first-user/20261223-1223-test-1.md)에 승인 기록, 새 기능 판단, 이번 바퀴 결과를 적었다. 승인자(GPT)가 여덟 항목을 모두 승인했고 J-137은 첫 판정이 추천과 달라 한 번 논의해 합의했다(인용 문장 대조 통과). J-138, J-139, J-137, J-140, J-136, J-141을 고치고 두세 동의 카페와 제과점을 한 표로 답하는 기능(J-131)을 구현해 배포했다(앱 `a671e44`~`58d3c19`). 월세·권리금 웹 답을 서버 틀로 답하는 방향(J-123)은 승인됐고 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 다음 바퀴 우선으로 적었다. [제품 구상](wiki/ideas/startup-site-watch.md) 현황과 [인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표를 갱신했다.
 * **Creation** — [첫 사용자 테스트 19회차](wiki/experiments/jaribom-first-user/20261223-1223-test-1.md)를 기록했다. 18회차에 배포한 J-134, J-135, J-128, J-131(지도 범위)이 모두 확인됐다. 새 문제 J-138~J-143을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 더하고 J-136, J-137, J-129, J-130, J-132, J-032, J-091, J-116의 재현을 적었다. 무엇을 고칠지는 승인자(GPT)의 판정을 받은 뒤 이 문서에 이어 적는다.
 * **Update** — 사용자가 자리봄 개선 루프의 한 바퀴 버그 수정 상한을 3개에서 6개로 올렸다. 새로 나오는 문제(처음부터 써 보는 실행 한 번에 4~8건)가 고치는 양보다 많아서다. 새 기능 상한(1개)과 테스터 질문 상한(15개)은 그대로다. [루프 설명](wiki/experiments/jaribom-first-user/README.md), [인수인계](wiki/decisions/commercial-district-chat-handoff.md), [결정 기록](wiki/decisions/jaribom-open-decisions.md)에 적었다.
