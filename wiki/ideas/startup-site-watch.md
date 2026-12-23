@@ -2,7 +2,7 @@
 type: Idea
 title: 내 고객이 모이는 곳을 찾고 변화를 추적하는 대화형 상권 AI
 description: 창업자·중개업자·점주가 고객 조건으로 입지를 발견하고 변화를 관찰하며 다음 수요를 예측하는 서비스의 가치와 남은 검증 과제
-timestamp: '2026-12-23T12:40:00+09:00'
+timestamp: '2026-12-23T12:20:00+09:00'
 status: building
 tags: [idea, commercial-district, startup, agent, vertical]
 ---

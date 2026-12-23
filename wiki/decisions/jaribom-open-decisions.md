@@ -2,7 +2,7 @@
 type: Decision
 title: 자리봄 첫 사용자 테스트의 결정 필요 항목 처리
 description: 답사 일정, 임차비율, 경쟁 조건, 두 목록, 월세 자료, 개선 루프 속도 규칙을 추천안대로 처리하기로 한 결정과 항목별 근거, 다시 볼 조건
-timestamp: '2026-12-23T13:20:00+09:00'
+timestamp: '2026-12-23T12:20:00+09:00'
 tags: [commercial-district, decision, usability, loop]
 ---
 

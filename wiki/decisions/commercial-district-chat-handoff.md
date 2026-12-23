@@ -2,7 +2,7 @@
 type: Decision
 title: 자리봄 대화형 상권 분석 시안 개발 인수인계
 description: 자리봄의 대화형 상권 분석, 회원 저장, 서울시 집계, 답변 안의 네이버 지도와 교통시설·주변 점포 비교, 근거 분석과 후속 조회 카드, 질문·답변 복사와 답변 의견, 테스트 계정의 AI 첫 사용자와 자동 개선 루프, 배포 검증과 복구 절차
-timestamp: '2026-12-23T13:20:00+09:00'
+timestamp: '2026-12-23T12:20:00+09:00'
 tags: [commercial-district, chat, prototype, handoff, testing]
 ---
 

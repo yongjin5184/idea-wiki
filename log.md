@@ -2,6 +2,7 @@
 
 ## 2026-12-23
 
+* **Creation** — [첫 사용자 테스트 19회차](wiki/experiments/jaribom-first-user/20261223-1223-test-1.md)를 기록했다. 18회차에 배포한 J-134, J-135, J-128, J-131(지도 범위)이 모두 확인됐다. 새 문제 J-138~J-143을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 더하고 J-136, J-137, J-129, J-130, J-132, J-032, J-091, J-116의 재현을 적었다. 무엇을 고칠지는 승인자(GPT)의 판정을 받은 뒤 이 문서에 이어 적는다.
 * **Update** — 사용자가 자리봄 개선 루프의 한 바퀴 버그 수정 상한을 3개에서 6개로 올렸다. 새로 나오는 문제(처음부터 써 보는 실행 한 번에 4~8건)가 고치는 양보다 많아서다. 새 기능 상한(1개)과 테스터 질문 상한(15개)은 그대로다. [루프 설명](wiki/experiments/jaribom-first-user/README.md), [인수인계](wiki/decisions/commercial-district-chat-handoff.md), [결정 기록](wiki/decisions/jaribom-open-decisions.md)에 적었다.
 * **Update** — [첫 사용자 테스트 18회차](wiki/experiments/jaribom-first-user/20261223-1123-test-1.md)에 승인 기록, 새 기능 판단, 이번 바퀴 결과를 적었다. 승인자(GPT)가 네 항목을 모두 추천과 같은 선택지로 승인했다(인용 문장 대조 통과). J-134, J-135, J-128을 고치고 한 동의 지도에 카페와 빵/도넛을 함께 찍는 기능(J-131)을 구현해 배포했다(앱 `78ed415`~`c1e82e2`). [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)의 네 건을 배포됨으로 바꾸고 [제품 구상](wiki/ideas/startup-site-watch.md) 현황과 [인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표를 고쳤다.
 * **Creation** — [첫 사용자 테스트 18회차](wiki/experiments/jaribom-first-user/20261223-1123-test-1.md)를 기록했다. 17회차에 배포한 J-127, J-126, J-125, J-133이 모두 확인됐다. 새 문제 J-134~J-137을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 더하고 J-128, J-129, J-131, J-132, J-032, J-091의 재현을 적었다. 무엇을 고칠지는 승인자(GPT)의 판정을 받은 뒤 이 문서에 이어 적는다.
