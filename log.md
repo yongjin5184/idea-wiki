@@ -2,6 +2,7 @@
 
 ## 2026-12-23
 
+* **Creation** — [첫 사용자 테스트 17회차](wiki/experiments/jaribom-first-user/20261223-1033-test-1.md)를 기록했다. 세 동 답사 결정까지 갔고 J-119가 확인됐다. 새 문제 J-127~J-133을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 더하고 J-123, J-126, J-109의 재현을 적었다. 무엇을 고칠지는 아직 정하지 않았고 승인자(GPT)의 판정을 받은 뒤 이 문서에 이어 적는다.
 * **Update** — 사용자가 자리봄 개선 루프의 승인을 GPT에게 맡겼다. [루프 설명](wiki/experiments/jaribom-first-user/README.md)의 한 바퀴 순서에 승인 단계와 의견이 갈릴 때의 논의, 사람에게만 올릴 일, `사람 결정` 상태를 적었다. [제품 구상](wiki/ideas/startup-site-watch.md)의 "사용자가 정한 방향"에는 사용자가 말한 "지금의 규모"(자영업자 100만 명이 아니라 자리를 찾는 사장님 100명이 만족하는 것에 더 중점)를 더했다. 새 절차로 루프를 돌린 기록은 아직 없다.
 * **Update** — 서울시 상권분석서비스 챗봇 안내를 추천대로 빼기로 한 사용자 결정을 [결정 기록](wiki/decisions/jaribom-open-decisions.md)에 적고 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)의 J-116을 고치는 중으로 바꿨다. 변경은 작업 브랜치의 커밋(앱 `d6a3b83`)으로만 있고, 사용자 지시로 운영 배포는 하지 않았다.
 * **Creation** — [남은 문제 4건의 재확인](wiki/experiments/jaribom-first-user/20261223-0849-test-1.md)을 기록했다. J-120, J-121, J-102가 확인됐고, J-118은 일부만 확인돼 열림으로 돌렸으며, J-119의 안내와 버튼은 그 상황이 나오지 않아 배포됨으로 남았다. 서울시 챗봇은 다시 답하지 않아(J-116) 챗봇 안내를 뺄 조건이 됐고 그 변경은 사용자 확인을 기다린다([결정 기록](wiki/decisions/jaribom-open-decisions.md)). 새 문제 J-122~J-126을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 더했다.
