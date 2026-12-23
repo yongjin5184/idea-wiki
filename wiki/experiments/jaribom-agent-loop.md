@@ -2,7 +2,7 @@
 type: Experiment
 title: 자리봄 단계별 조회 구조와 모델 비교 실험
 description: 모델이 조회 결과를 읽고 다음 조회를 정하는 구조를 앱에 연결한 상태(운영에 배포했고 설정이 없어 꺼져 있음), 무료 Gemini 모델과 Claude Sonnet 5.5·Opus 5.5로 잰 결과, 토큰 실측과 API 비용 추산, 평가 기준, 남은 결정과 다음에 이어 갈 일
-timestamp: '2026-12-23T22:40:00+09:00'
+timestamp: '2026-12-23T21:40:00+09:00'
 tags: [commercial-district, agent, llm, evaluation, cost]
 ---
 
@@ -108,7 +108,7 @@ tags: [commercial-district, agent, llm, evaluation, cost]
 
 ### Claude Sonnet 5.5와 Opus 5.5 (구독 로그인의 터미널 실행)
 
-사용자가 구독 계정의 남는 사용량으로 Claude Sonnet 5.5와 Opus 5.5를 확인해 달라고 해서, 터미널 명령(`claude -p`)을 모델처럼 부르는 실험 전용 연결을 만들었다(앱 `72b40f1`, `eval/agent-claude-cli.mjs`). 운영 코드는 바꾸지 않았고 운영은 Gemini를 쓴다. 구독 로그인은 운영 서비스에 쓸 수 없다.
+사용자가 구독 계정의 남는 사용량으로 Claude Sonnet 5.5와 Opus 5.5를 확인해 달라고 해서, 터미널 명령(`claude -p`)을 모델처럼 부르는 실험 전용 연결을 만들었다(앱 `72b40f1`, `eval/agent-claude-cli.mjs`). 운영 코드는 바꾸지 않았고 운영은 Gemini를 쓴다. 구독 로그인은 운영 서비스에 쓸 수 없다. 연결 코드의 동작, 실행 명령, 세는 규칙은 [다른 모델로 되풀이하는 방법](jaribom-agent-loop-method.md)에 적었다. 사용자는 같은 방식으로 `gpt-6.2-sol`을 재 보려고 한다.
 
 이 연결은 공급자의 도구 호출 기능을 쓰지 않는다. 명령줄이 우리 도구를 받지 않아 도구 설명을 지시문 뒤에 붙이고, 답을 “조회 요청 목록과 글” 형식으로 받는다. 명령줄이 요청마다 수천 토큰을 더하므로 시간과 토큰 수는 어림값이다. 사용자와 프로젝트의 설정 없이 저장소 밖에서 실행했다.
 
