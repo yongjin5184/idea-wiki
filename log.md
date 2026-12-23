@@ -2,6 +2,7 @@
 
 ## 2026-12-23
 
+* **Update** — [첫 사용자 테스트 18회차](wiki/experiments/jaribom-first-user/20261223-1123-test-1.md)에 승인 기록, 새 기능 판단, 이번 바퀴 결과를 적었다. 승인자(GPT)가 네 항목을 모두 추천과 같은 선택지로 승인했다(인용 문장 대조 통과). J-134, J-135, J-128을 고치고 한 동의 지도에 카페와 빵/도넛을 함께 찍는 기능(J-131)을 구현해 배포했다(앱 `78ed415`~`c1e82e2`). [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)의 네 건을 배포됨으로 바꾸고 [제품 구상](wiki/ideas/startup-site-watch.md) 현황과 [인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표를 고쳤다.
 * **Creation** — [첫 사용자 테스트 18회차](wiki/experiments/jaribom-first-user/20261223-1123-test-1.md)를 기록했다. 17회차에 배포한 J-127, J-126, J-125, J-133이 모두 확인됐다. 새 문제 J-134~J-137을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 더하고 J-128, J-129, J-131, J-132, J-032, J-091의 재현을 적었다. 무엇을 고칠지는 승인자(GPT)의 판정을 받은 뒤 이 문서에 이어 적는다.
 * **Update** — [첫 사용자 테스트 17회차](wiki/experiments/jaribom-first-user/20261223-1033-test-1.md)에 승인 기록, 새 기능 판단, 이번 바퀴 결과를 적었다. 승인자(GPT)가 다섯 항목을 모두 추천과 같은 선택지로 승인했다(인용 문장 대조 통과). J-133, J-125, J-126을 고치고 숫자로 적은 점포 수 조건(J-127)을 구현해 배포했다(앱 `f4474d8`~`165ed6a`). J-128은 승인된 방향을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 다음 바퀴 우선으로 적었다. [제품 구상](wiki/ideas/startup-site-watch.md) 현황과 [인수인계](wiki/decisions/commercial-district-chat-handoff.md) 요약 표를 갱신했다.
 * **Creation** — [첫 사용자 테스트 17회차](wiki/experiments/jaribom-first-user/20261223-1033-test-1.md)를 기록했다. 세 동 답사 결정까지 갔고 J-119가 확인됐다. 새 문제 J-127~J-133을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 더하고 J-123, J-126, J-109의 재현을 적었다. 무엇을 고칠지는 아직 정하지 않았고 승인자(GPT)의 판정을 받은 뒤 이 문서에 이어 적는다.
