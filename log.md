@@ -1,5 +1,10 @@
 # 연대기
 
+## 2026-12-24
+
+* **Update** — [단계별 조회 구조와 모델 비교 실험](wiki/experiments/jaribom-agent-loop.md)에 사용자가 ChatGPT 구독의 Codex 명령줄로 돌려 전해 준 `gpt-6.2-sol` 결과를 더했다. 11문항은 72점 중 71점으로 Claude 두 모델(70점)과 비슷했고, 결과를 읽은 뒤 다음 조회를 고른 것은 안내가 있을 때 4번 중 4번이었다. Opus가 더 높은 모델인데 sol의 결과가 좋아 보인 이유(미리 다 조회하는 방식과 결과를 따라 조회하는 방식의 차이), 구독 실행을 API 값으로 바꾼 비용과 DeepSeek 비교, 생각 요약을 제목 한 줄로 보여 주기로 한 사용자 결정도 적었다. 운영에서 단계별 분석이 꺼져 있음을 실제 질문으로 확인했다. 남은 결정과 다음 일을 고쳤고 [되풀이하는 방법](wiki/experiments/jaribom-agent-loop-method.md)의 “GPT로는 돌리지 않았다”를 바로잡았다.
+* **Creation** — [자리봄 로컬 개발 환경 결정](wiki/decisions/jaribom-local-opus-environment.md)을 기록했다. 사용자가 구독 계정으로는 Claude를 쓰고 로컬 개발을 Opus 5.6으로 하기로 해, 로컬 개발 서버가 모든 차례를 구독 Claude 명령줄로 답하고(Gemini로 보내지 않음) 운영 DB를 로컬 전용 역할로 운영과 같은 범위로 읽고 쓰게 했다. 운영은 그대로 Gemini다. 개선 루프에 대화를 로컬 서버에서 하는 로컬 방식을 더했고, 사용자가 운영에 나중에 Opus API를 쓸 생각이라고 해 로컬 방식의 기준 모델을 로컬 서버의 모델로 정했다. 로컬 모델이 쓴 토큰을 호출마다 기록한다. 앱 커밋 15개를 두 번에 나눠 운영에 배포했다(앱 `72b40f1`~`3cc1146`, 운영 사용자가 보는 변화 없음). 로컬 방식으로 루프를 돌린 기록은 아직 없다. [루프 설명](wiki/experiments/jaribom-first-user/README.md), [인수인계](wiki/decisions/commercial-district-chat-handoff.md) 30절, [제품 구상](wiki/ideas/startup-site-watch.md)의 관련 문서 줄에서 연결했다.
+
 ## 2026-12-23
 
 * **Creation** — 사용자 요청으로 [자리봄 모델 비교 실험을 다른 모델로 되풀이하는 방법](wiki/experiments/jaribom-agent-loop-method.md)을 기록했다. Claude를 구독 로그인의 터미널 실행으로 잰 절차(명령, 지시문에 붙인 글, 대화를 보내는 모양, 답의 형식, 실행 횟수, “결과를 읽은 뒤 다음 조회를 고름”을 세는 규칙)와, ChatGPT 구독의 Codex 명령줄로 `gpt-6.2-sol`을 같은 방식으로 잴 때 같게 둘 것, 도움말에서 확인한 옵션, 확인하지 못한 것을 적었다. GPT로는 아직 돌리지 않았다. [실험 문서](wiki/experiments/jaribom-agent-loop.md)에서 연결했다.

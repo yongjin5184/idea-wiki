@@ -2,7 +2,7 @@
 type: Idea
 title: 내 고객이 모이는 곳을 찾고 변화를 추적하는 대화형 상권 AI
 description: 창업자·중개업자·점주가 고객 조건으로 입지를 발견하고 변화를 관찰하며 다음 수요를 예측하는 서비스의 가치와 남은 검증 과제
-timestamp: '2026-12-23T20:55:00+09:00'
+timestamp: '2026-12-24T10:45:00+09:00'
 status: building
 tags: [idea, commercial-district, startup, agent, vertical]
 ---
@@ -223,5 +223,5 @@ tags: [idea, commercial-district, startup, agent, vertical]
 - [부동산 분야의 대화형 AI 서비스](../research/real-estate-vertical-ai-services.md)
 - [버티컬 AI와 선제형 에이전트](../concepts/vertical-proactive-agent.md)
 - [탐색 방향 전환](../decisions/vertical-proactive-agent-search.md)
-- [단계별 조회 구조와 모델 비교 실험](../experiments/jaribom-agent-loop.md) — 모델이 조회 결과를 읽고 다음 조회를 정하는 구조. 2026년 12월 23일 운영에 배포했으나 설정이 없어 꺼져 있다
+- [단계별 조회 구조와 모델 비교 실험](../experiments/jaribom-agent-loop.md) — 모델이 조회 결과를 읽고 다음 조회를 정하는 구조. 2026년 12월 23일 운영에 배포했으나 설정이 없어 꺼져 있다. 로컬 개발 서버에서는 Opus 5.6으로 켜져 있다([로컬 개발 환경 결정](../decisions/jaribom-local-opus-environment.md))
 - [초기 스타트업의 LLM 토큰 비용 대응 조사](../research/llm-cost-for-startups.md)
