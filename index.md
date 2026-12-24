@@ -124,7 +124,7 @@ okf_version: "0.1"
 ## 결정
 
 * [자리봄 로컬 개발 환경 · 구독 Claude의 Opus로 운영과 같은 자료에서 다듬기](wiki/decisions/jaribom-local-opus-environment.md) - 로컬 개발 서버가 모든 차례를 구독 Claude 명령줄의 Opus 5.6으로 답하고 운영 DB를 로컬 전용 역할로 운영과 같은 범위로 쓰게 한 결정과 구조, 운영과 남은 차이, 개선 루프의 로컬 방식, 토큰 사용량 기록, 한계와 남은 결정
-* [자리봄 대화형 상권 분석 시안 개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) - 자리봄의 대화형 상권 분석, 회원 저장, 서울시 집계, 답변 안의 네이버 지도와 교통시설·주변 점포 비교, 근거 분석과 후속 조회 카드, 질문·답변 복사와 답변 의견, 테스트 계정의 AI 첫 사용자와 자동 개선 루프, 배포 검증과 복구 절차
+* [자리봄 대화형 상권 분석 시안 개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) - 자리봄의 대화형 상권 분석, 회원 저장과 로그인(로그인해야 질문, Google 로그인), 서울시 집계, 답변 안의 네이버 지도와 교통시설·주변 점포 비교, 근거 분석과 후속 조회 카드, 질문·답변 복사와 답변 의견, 테스트 계정의 AI 첫 사용자와 자동 개선 루프, 배포 검증과 복구 절차
 * [자리봄 대화 중심 레이아웃 구현안](wiki/decisions/commercial-district-chat-layout.md) - 쓰론 채팅에서 확인한 화면 전환을 바탕으로 대화 속 지도와 비교표, 확대 보기, 추적 패널의 동작과 검증 기준을 정한다
 * [자리봄 첫 사용자 테스트의 결정 필요 항목 처리](wiki/decisions/jaribom-open-decisions.md) - 답사 일정, 임차비율, 경쟁 조건, 두 목록, 월세 자료, 개선 루프 속도 규칙을 추천안대로 처리하기로 한 결정과 항목별 근거, 다시 볼 조건
 * [대화형 상권 AI 사업계획서](wiki/decisions/commercial-district-business-plan.md) - 서울 독립 창업자의 첫 답사 후보 비교부터 다점포의 수요 예측까지 고객·시장·판매·손익과 12주 검증 기준을 제안한다
