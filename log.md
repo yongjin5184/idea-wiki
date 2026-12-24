@@ -2,6 +2,7 @@
 
 ## 2026-12-24
 
+* **Creation** — [첫 사용자 테스트 20회차](wiki/experiments/jaribom-first-user/20261224-1031-test-1-local.md)를 기록했다. 개선 루프를 로컬 방식으로 돌린 첫 실행이고 Claude Opus 5.6이 답했다. 19회차에 배포한 J-136, J-141, J-138, J-139, J-137, J-140, J-131(표), J-116이 모두 확인됐다. 새 문제 J-144~J-150을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 더하고 J-091, J-123, J-142, J-143의 재현을 적었다. 무엇을 고칠지는 승인자(GPT)의 판정을 받은 뒤 이 문서에 이어 적는다.
 * **Update** — [단계별 조회 구조와 모델 비교 실험](wiki/experiments/jaribom-agent-loop.md)에 사용자가 ChatGPT 구독의 Codex 명령줄로 돌려 전해 준 `gpt-6.2-sol` 결과를 더했다. 11문항은 72점 중 71점으로 Claude 두 모델(70점)과 비슷했고, 결과를 읽은 뒤 다음 조회를 고른 것은 안내가 있을 때 4번 중 4번이었다. Opus가 더 높은 모델인데 sol의 결과가 좋아 보인 이유(미리 다 조회하는 방식과 결과를 따라 조회하는 방식의 차이), 구독 실행을 API 값으로 바꾼 비용과 DeepSeek 비교, 생각 요약을 제목 한 줄로 보여 주기로 한 사용자 결정도 적었다. 운영에서 단계별 분석이 꺼져 있음을 실제 질문으로 확인했다. 남은 결정과 다음 일을 고쳤고 [되풀이하는 방법](wiki/experiments/jaribom-agent-loop-method.md)의 “GPT로는 돌리지 않았다”를 바로잡았다.
 * **Creation** — [자리봄 로컬 개발 환경 결정](wiki/decisions/jaribom-local-opus-environment.md)을 기록했다. 사용자가 구독 계정으로는 Claude를 쓰고 로컬 개발을 Opus 5.6으로 하기로 해, 로컬 개발 서버가 모든 차례를 구독 Claude 명령줄로 답하고(Gemini로 보내지 않음) 운영 DB를 로컬 전용 역할로 운영과 같은 범위로 읽고 쓰게 했다. 운영은 그대로 Gemini다. 개선 루프에 대화를 로컬 서버에서 하는 로컬 방식을 더했고, 사용자가 운영에 나중에 Opus API를 쓸 생각이라고 해 로컬 방식의 기준 모델을 로컬 서버의 모델로 정했다. 로컬 모델이 쓴 토큰을 호출마다 기록한다. 앱 커밋 15개를 두 번에 나눠 운영에 배포했다(앱 `72b40f1`~`3cc1146`, 운영 사용자가 보는 변화 없음). 로컬 방식으로 루프를 돌린 기록은 아직 없다. [루프 설명](wiki/experiments/jaribom-first-user/README.md), [인수인계](wiki/decisions/commercial-district-chat-handoff.md) 30절, [제품 구상](wiki/ideas/startup-site-watch.md)의 관련 문서 줄에서 연결했다.
 

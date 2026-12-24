@@ -8,7 +8,7 @@ tags: [commercial-district, agent, llm, local-development, loop, decision]
 
 # 자리봄 로컬 개발 환경 · 구독 Claude의 Opus로 운영과 같은 자료에서 다듬기
 
-**2026년 12월 24일 기준 결론** — [자리봄](../ideas/startup-site-watch.md)을 이 컴퓨터에서 띄우면(로컬 개발 서버) 모든 질문을 구독 Claude 명령줄의 Opus 5.6이 답하고, Gemini로는 아무것도 보내지 않는다. 계정, 저장된 대화, 답변 의견, 질문 기록, 상권 자료는 운영 DB에 로컬 전용 역할로 접속해 운영과 같은 범위로 읽고 쓴다. 운영 사이트는 전과 같이 Gemini의 가벼운 모델로 답하고 [단계별 분석](../experiments/jaribom-agent-loop.md)은 꺼져 있다. [개선 루프](../experiments/jaribom-first-user/README.md)에는 대화를 로컬 서버에서 하는 “로컬 방식”을 더했다. **로컬 방식으로 루프를 돌린 기록은 아직 없다.**
+**2026년 12월 24일 기준 결론** — [자리봄](../ideas/startup-site-watch.md)을 이 컴퓨터에서 띄우면(로컬 개발 서버) 모든 질문을 구독 Claude 명령줄의 Opus 5.6이 답하고, Gemini로는 아무것도 보내지 않는다. 계정, 저장된 대화, 답변 의견, 질문 기록, 상권 자료는 운영 DB에 로컬 전용 역할로 접속해 운영과 같은 범위로 읽고 쓴다. 운영 사이트는 전과 같이 Gemini의 가벼운 모델로 답하고 [단계별 분석](../experiments/jaribom-agent-loop.md)은 꺼져 있다. [개선 루프](../experiments/jaribom-first-user/README.md)에는 대화를 로컬 서버에서 하는 “로컬 방식”을 더했다. 로컬 방식의 첫 실행은 [20회차](../experiments/jaribom-first-user/20261224-1031-test-1-local.md)다.
 
 이렇게 한 이유는 사용자의 계획에 있다. 운영에는 나중에 Opus API를 쓸 생각이고, 그 전까지는 API 비용을 쓰지 않으면서 같은 모델로 제품을 계속 다듬고 싶다는 것이다.
 
@@ -110,7 +110,6 @@ tags: [commercial-district, agent, llm, local-development, loop, decision]
 
 ## 한계와 확인하지 못한 것
 
-- 로컬 방식의 루프는 아직 돌지 않았다. 스킬 문서의 절차가 실제로 끝까지 도는지는 첫 실행에서 확인된다.
 - Opus 5.6으로는 [11문항 모델 실험](../experiments/jaribom-agent-loop.md)을 돌리지 않았다. 그 실험의 Opus는 5.5다.
 - 명령줄을 거친 속도와 토큰은 API의 값이 아니다. 운영의 제한 시간(서버 함수 60초) 안에 Opus가 답할 수 있는지는 API로 재야 안다.
 - 로컬에서 다듬은 프롬프트와 조회 안내는 운영의 Gemini에도 그대로 나간다. Gemini에서는 오류 없이 답하는지만 보므로, Gemini의 답이 전보다 나빠져도 놓칠 수 있다.
@@ -129,7 +128,7 @@ tags: [commercial-district, agent, llm, local-development, loop, decision]
 
 ## 다음에 이어 갈 일
 
-1. 로컬 방식으로 개선 루프를 한 바퀴 돌리고 실행 문서에 결과와 사용량을 적는다.
+1. 로컬 방식의 개선 루프를 이어서 돌리고 실행 문서마다 결과와 사용량을 적는다(첫 실행은 [20회차](../experiments/jaribom-first-user/20261224-1031-test-1-local.md)).
 2. 몇 바퀴 쌓이면 질문 하나의 평균 토큰과 환산 비용을 계산해 둔다. 사용자가 물으면 답한다.
 3. API를 붙이기로 하면 Claude API용 모델 함수와 기존 대화 차례의 연결을 만들고, 속도와 토큰을 API로 다시 잰다.
 
