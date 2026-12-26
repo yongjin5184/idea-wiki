@@ -1,5 +1,9 @@
 # 연대기
 
+## 2026-12-27
+
+* **Creation** — [첫 사용자 테스트 43회차](wiki/experiments/jaribom-first-user/20261227-0052-test-1-local.md)를 기록했다. 사용자 결정으로 새 기능을 멈추고 공개 기준 넷에 맞춰 마무리하는 첫 바퀴다. 디저트 카페 예비 창업자(1번 인물)가 답사 결정까지 갔고(채점표 있음 8, 일부 1), 앞에서 말한 동네를 가리키는 말이 다른 동네로 가는 문제를 찾았다. 열린 문제를 공개 전 필수와 나중으로 나누고 새 문제 J-356~J-362를 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 더했다.
+
 ## 2026-12-26
 
 * **Update** — [42회차](wiki/experiments/jaribom-first-user/20261226-2200-test-4-local.md)의 결과를 적었다. 답변과 표 여섯(J-303, J-326, J-346, J-348~J-350)과 사용성 셋(J-352, J-353, J-355)을 고치고 새 기능으로 본전과 가져갈 돈에 필요한 하루 손님 수(J-347)를 더해 main에 합쳤다. 승인자(GPT)를 쓸 수 없어 개발자가 미리 적어 둔 추천대로 진행했다. [제품 구상](wiki/ideas/startup-site-watch.md)과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md), [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)를 갱신했다.
