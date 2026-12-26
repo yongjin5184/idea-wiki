@@ -2,6 +2,7 @@
 
 ## 2026-12-26
 
+* **Creation** — [첫 사용자 테스트 32회차](wiki/experiments/jaribom-first-user/20261226-0931-test-3-local.md)를 기록했다. 장사 중인 고깃집 사장님의 다섯 번째 실행이고 로컬 개발 서버에서 Claude Opus 5.6이 답했다. J-233, J-223, J-235, J-202가 해결로 확인됐고 J-232와 J-225는 남았다. 사장님은 재계약 월세의 기준까지 받았지만 조건으로 옮길 동네를 찾지 못했다(채점표 있음 6, 일부 3). 새 문제 J-241~J-251을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 더하고 J-183, J-209, J-213, J-225, J-232에 이번에 본 것을 적었다.
 * **Update** — [31회차](wiki/experiments/jaribom-first-user/20261226-0822-test-2-local.md)의 결과를 적었다. J-232, J-233, J-225, J-235, J-223, J-213(일부), 사용성 셋(J-154, J-236, J-202)을 고치고 새 기능으로 관심 상권 카드에 최근 4주 생활인구의 변화를 줄어든 것까지 더해(J-209 일부) main에 합쳤다. 승인자(GPT)를 쓸 수 없어 개발자가 미리 적어 둔 추천대로 진행했다. 같은 날 사용자 요청으로 합친 점포 지도 변경(항상 원으로 시작, 원 끄기 버튼, 동 경계가 따라감, 조작 안내 문구 제거)도 [제품 구상](wiki/ideas/startup-site-watch.md)과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md)에 반영하고 낡은 문장을 고쳤다. [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)의 상태를 갱신했다.
 * **Creation** — [첫 사용자 테스트 31회차](wiki/experiments/jaribom-first-user/20261226-0822-test-2-local.md)를 기록했다. 테스터 2번(장사 중인 고깃집 사장님)의 네 번째 실행이고 로컬 개발 서버에서 Claude Opus 5.6이 답했다. 요일·시간대·나이로 나눈 매출과 인구(J-215 일부), J-226, J-228, J-227, J-231이 해결로 확인됐고, 사장님은 버틸지 옮길지의 기준과 답사할 동네까지 받았다(채점표 있음 6, 일부 3). 새 문제 J-232~J-240을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 더하고 J-154, J-202, J-209, J-213, J-223, J-225, J-229에 이번에 본 것을 적었다.
 * **Update** — [수집 설계](wiki/decisions/jaribom-proactive-data-collection.md)의 3단계(고깃집 같은 세부 업종의 과거 점포 수 변화)를 만들지 않는 것이 사용자 결정으로 정해졌다. 개발자의 추천에 사용자가 동의했다.
