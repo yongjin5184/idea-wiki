@@ -2,6 +2,7 @@
 
 ## 2026-12-26
 
+* **Update** — [38회차](wiki/experiments/jaribom-first-user/20261226-1650-test-3-local.md)의 결과를 적었다. 답변과 표 일곱(J-295, J-302~J-306, J-308)과 사용성 셋(J-311~J-313)을 고치고 새 기능으로 남기, 옮기기, 줄여 옮기기를 한 달에 드는 돈으로 견준 표(J-314)를 더해 main에 합쳤다. 승인자(GPT)를 쓸 수 없어 개발자가 미리 적어 둔 추천대로 진행했다. [제품 구상](wiki/ideas/startup-site-watch.md)과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md), [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)를 갱신했다.
 * **Creation** — [첫 사용자 테스트 38회차](wiki/experiments/jaribom-first-user/20261226-1650-test-3-local.md)를 기록했다. 장사 중인 고깃집 사장님의 열한 번째 실행이고 로컬 개발 서버에서 Claude Opus 5.6이 답했다. 다시 확인한 일곱 문제 가운데 여섯이 해결, 하나(J-294)가 일부 해결이다. 월세 400만 원이면 옮기라는 결론이 이전 비용 계산과 어긋났다(채점표 있음 5, 일부 4). 새 문제 J-302~J-314를 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 올렸다.
 * **Update** — [37회차](wiki/experiments/jaribom-first-user/20261226-1604-test-3-local.md)의 결과를 적었다. 답변 여섯(J-281, J-290~J-294)과 사용성 셋(J-297~J-299)을 고치고 새 기능으로 지금 동네와 후보의 비교표(J-301)를 더해 main에 합쳤다. 승인자(GPT)를 쓸 수 없어 개발자가 미리 적어 둔 추천대로 진행했다. [제품 구상](wiki/ideas/startup-site-watch.md)과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md), [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)를 갱신했다.
 * **Creation** — [첫 사용자 테스트 37회차](wiki/experiments/jaribom-first-user/20261226-1604-test-3-local.md)를 기록했다. 장사 중인 고깃집 사장님의 열 번째 실행이고 로컬 개발 서버에서 Claude Opus 5.6이 답했다. 36회차에 고친 열 문제 가운데 아홉이 해결, 하나(J-281)가 일부 해결로 확인됐다. 정리 한 장에 기준 금액이 모두 들어갔지만 화곡역을 지나는 지하철 공사를 놓쳤다(채점표 있음 4, 일부 5). 새 문제 J-290~J-301을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 올렸다.
