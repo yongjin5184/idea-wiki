@@ -2,6 +2,7 @@
 
 ## 2026-12-27
 
+* **Creation** — [자리봄 첫 사용자 테스트 44회차](wiki/experiments/jaribom-first-user/20261227-1015-test-3-local.md): 3번 인물(장사 중인 고깃집 사장님)이 남아서 월세를 협상하기로 정했다. 맥락 점검에서 J-183과 J-222가 재현됐고 새 문제 J-364~J-373을 추적 표에 더했다. 바퀴 밖에서 고친 사용자 보고 셋(J-374~J-376)도 함께 적었다.
 * **Update** — 사용자 요청으로 38회차 보고에 남겨 둔 여덟 문제를 다시 봤다. 셋(J-285, J-294, J-307)은 43회차 맥락 점검에서 이미 확인됨이었고, 나머지 다섯(J-286, J-296, J-300, J-309, J-310)을 바퀴 밖에서 고쳐 main에 합쳤다. 로컬의 Claude Opus 5.6과 PC·휴대폰 폭의 화면으로 확인했다. [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)와 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md)를 갱신했다.
 * **Update** — [43회차](wiki/experiments/jaribom-first-user/20261227-0052-test-1-local.md)의 고친 결과를 적었다. 낱말만 보고 가로채던 질문을 모델이 읽게 하고(J-356, J-358, J-359), 저장된 후보보다 지금 대화를 먼저 쓰며(J-357), 웹 자료의 개인정보를 지워 답이 만들어지지 않던 원인을 없앴다(J-151). 새로 J-363을 더했다.
 * **Creation** — [첫 사용자 테스트 43회차](wiki/experiments/jaribom-first-user/20261227-0052-test-1-local.md)를 기록했다. 사용자 결정으로 새 기능을 멈추고 공개 기준 넷에 맞춰 마무리하는 첫 바퀴다. 디저트 카페 예비 창업자(1번 인물)가 답사 결정까지 갔고(채점표 있음 8, 일부 1), 앞에서 말한 동네를 가리키는 말이 다른 동네로 가는 문제를 찾았다. 열린 문제를 공개 전 필수와 나중으로 나누고 새 문제 J-356~J-362를 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)에 더했다.
