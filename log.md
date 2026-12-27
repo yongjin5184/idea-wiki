@@ -2,6 +2,7 @@
 
 ## 2026-12-27
 
+* **Update** — 외부 AI에 보내는 정보의 안내(J-392)를 사용자가 정한 대로 실제로 보내는 것을 모두 적게 고친 것을 [문제 추적 표](wiki/experiments/jaribom-first-user/README.md)와 [47회차](wiki/experiments/jaribom-first-user/20261227-1231-test-3-local.md)에 적었다.
 * **Update** — [48회차](wiki/experiments/jaribom-first-user/20261227-1341-test-4-local.md)의 고친 결과를 적었다. 승인자(GPT)가 여섯 건을 승인했고, 47회차 수정의 남은 부분까지 일곱 커밋으로 main에 합쳤다. 뺀 동네를 다시 넣을 수 있게 하고(J-404), 주소에 따라 결론이 뒤집히는 것을 먼저 말하게 했다(J-316). [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md)와 [제품 구상](wiki/ideas/startup-site-watch.md)의 현황도 고쳤다.
 * **Creation** — [자리봄 첫 사용자 테스트 48회차](wiki/experiments/jaribom-first-user/20261227-1341-test-4-local.md): 4번 인물(술집 예비 창업자)이 이번 주에는 세 자리 모두 서명하지 않기로 정했다. 앞서 고친 것 여덟을 확인했고 새 문제 J-404~J-410을 추적 표에 더했다.
 * **Update** — [47회차](wiki/experiments/jaribom-first-user/20261227-1231-test-3-local.md)의 고친 결과를 적었다. 승인자(GPT)가 일곱 건을 승인했고 일곱 커밋으로 main에 합쳤다. 빼 달라고 한 동네의 까닭을 바꿔 적지 않게 하고(J-394), 후보 비교가 대화의 손님을 이어 쓰게 했다(J-395). 외부 AI에 보내는 정보의 안내 범위(J-392)는 사람 결정으로 뒀다. [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md)와 [제품 구상](wiki/ideas/startup-site-watch.md)의 현황도 고쳤다.
