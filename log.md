@@ -1,5 +1,9 @@
 # 연대기
 
+## 2026-12-28
+
+* **Creation** — [자리봄 첫 사용자 테스트 56회차](wiki/experiments/jaribom-first-user/20261227-2335-test-5-local.md): 실제 예비 사장님들의 입지 고민으로 5번 인물(점심 밥집 예비 창업자)을 만들어 첫 실행을 돌렸다. 새 문제 J-474~J-479를 모두 고쳐 main에 합쳤고, 5번을 테스터 순서에 더했다(사용자 결정).
+
 ## 2026-12-27
 
 * **Update** — [55회차](wiki/experiments/jaribom-first-user/20261227-2217-test-1-local.md)의 고친 결과를 적었다. 승인자(GPT)가 여덟 건을 모두 승인했고 여덟 커밋으로 main에 합쳤다. 뺀 동네의 까닭을 지금 기준으로 적고(J-464), 정한 시간대로 앞의 동네를 다시 보여 주게 했다(J-467). [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md)와 [제품 구상](wiki/ideas/startup-site-watch.md)의 현황도 고쳤다.
