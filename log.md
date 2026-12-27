@@ -2,6 +2,7 @@
 
 ## 2026-12-27
 
+* **Update** — [47회차](wiki/experiments/jaribom-first-user/20261227-1231-test-3-local.md)의 고친 결과를 적었다. 승인자(GPT)가 일곱 건을 승인했고 일곱 커밋으로 main에 합쳤다. 빼 달라고 한 동네의 까닭을 바꿔 적지 않게 하고(J-394), 후보 비교가 대화의 손님을 이어 쓰게 했다(J-395). 외부 AI에 보내는 정보의 안내 범위(J-392)는 사람 결정으로 뒀다. [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md)와 [제품 구상](wiki/ideas/startup-site-watch.md)의 현황도 고쳤다.
 * **Creation** — [자리봄 첫 사용자 테스트 47회차](wiki/experiments/jaribom-first-user/20261227-1231-test-3-local.md): 3번 인물(장사 중인 고깃집 사장님)이 남아서 월세를 협상하기로 정했다. 앞서 고친 것 여덟을 확인했고 새 문제 J-392~J-401을 추적 표에 더했다.
 * **Update** — [46회차](wiki/experiments/jaribom-first-user/20261227-1140-test-1-local.md)의 고친 결과를 적었다. 승인자(GPT)가 다섯 건을 모두 승인했고 다섯 커밋으로 main에 합쳤다. 긴 대화의 정리가 앞쪽 답도 읽게 하고(J-381), 시간대 비중을 평일의 비중처럼 말하지 않게 했다(J-387). 확인하다가 J-066이 다시 나타나 열었다. [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md)와 [제품 구상](wiki/ideas/startup-site-watch.md)의 현황도 고쳤다.
 * **Creation** — [자리봄 첫 사용자 테스트 46회차](wiki/experiments/jaribom-first-user/20261227-1140-test-1-local.md): 1번 인물(디저트 카페 예비 창업자)이 토요일에 성산2동과 행당1동을 보기로 정했다. 앞서 고친 것 여섯을 확인했고 새 문제 J-387~J-391을 추적 표에 더했다.
