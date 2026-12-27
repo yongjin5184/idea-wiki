@@ -2,6 +2,7 @@
 
 ## 2026-12-27
 
+* **Creation** — [자리봄 첫 사용자 테스트 46회차](wiki/experiments/jaribom-first-user/20261227-1140-test-1-local.md): 1번 인물(디저트 카페 예비 창업자)이 토요일에 성산2동과 행당1동을 보기로 정했다. 앞서 고친 것 여섯을 확인했고 새 문제 J-387~J-391을 추적 표에 더했다.
 * **Update** — [45회차](wiki/experiments/jaribom-first-user/20261227-1050-test-4-local.md)의 고친 결과를 적었다. 승인자(GPT)가 아홉 건을 모두 승인했고 아홉 커밋으로 main에 합쳤다. 자료 읽기의 한도를 대화 답과 나누고(J-385), 나이를 말하지 않은 저녁 질문은 전체 인구로 답하며(J-370), 매물 조건을 이어 가는 계산과 담기에서 빠지거나 잘리던 것(J-377~J-380)을 바로잡고, 이미 본 비교표를 접었다(J-384). [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md)와 [제품 구상](wiki/ideas/startup-site-watch.md)의 현황도 고쳤다.
 * **Creation** — [자리봄 첫 사용자 테스트 45회차](wiki/experiments/jaribom-first-user/20261227-1050-test-4-local.md): 4번 인물(술집 예비 창업자)이 세 자리 모두 지금 조건으로는 계약하지 않기로 정했다. 앞서 고친 것 열여섯을 확인했고 새 문제 J-377~J-386을 추적 표에 더했다.
 * **Update** — [44회차](wiki/experiments/jaribom-first-user/20261227-1015-test-3-local.md)의 고친 결과를 적었다. 승인자(GPT)가 아홉 건을 모두 승인했고 여덟 커밋으로 main에 합쳤다. 업종만 바꿔도 말한 손님을 이어 쓰고(J-183), “마곡 말고”는 뺄 동을 단추로 고르며(J-222), “화곡동”은 답하기 전에 되묻고(J-238), 남기와 옮기기 표는 말한 월세만으로 만들고 비용이 메워지는 기간을 적는다(J-366, J-367). [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md)와 [제품 구상](wiki/ideas/startup-site-watch.md)의 현황도 고쳤다.
