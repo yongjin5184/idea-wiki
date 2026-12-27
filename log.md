@@ -2,6 +2,7 @@
 
 ## 2026-12-27
 
+* **Update** — [54회차](wiki/experiments/jaribom-first-user/20261227-2052-test-4-local.md)의 고친 결과를 적었다. 승인자(GPT)가 아홉 건을 모두 승인했고 아홉 커밋으로 main에 합쳤다. 하루 손님을 하루 전체 평균과도 견주고(J-457), 후보 비교가 마지막에 본 손님으로 열리게 했다(J-431). [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md)와 [제품 구상](wiki/ideas/startup-site-watch.md)의 현황도 고쳤다.
 * **Creation** — [자리봄 첫 사용자 테스트 54회차](wiki/experiments/jaribom-first-user/20261227-2052-test-4-local.md): 4번 인물(술집 예비 창업자)이 합정동만 남기고 확인이 안 되면 모두 넘기기로 정했다. 앞서 고친 것 여섯을 확인했고 새 문제 J-457~J-461을 추적 표에 더했다.
 * **Update** — [53회차](wiki/experiments/jaribom-first-user/20261227-1935-test-3-local.md)의 고친 결과를 적었다. 승인자(GPT)가 여덟 건을 모두 승인했고 일곱 커밋으로 main에 합쳤다. 관심 상권 부탁과 함께 물은 것에도 답하고(J-448), 옮길 가게의 관리비를 따로 셈하게 했다(J-449). [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md)와 [제품 구상](wiki/ideas/startup-site-watch.md)의 현황도 고쳤다.
 * **Creation** — [자리봄 첫 사용자 테스트 53회차](wiki/experiments/jaribom-first-user/20261227-1935-test-3-local.md): 3번 인물(장사 중인 고깃집 사장님)이 월세 310만 원을 목표로 남기로 정했다. 앞서 고친 것 일곱을 확인했고 새 문제 J-447~J-456을 추적 표에 더했다.
