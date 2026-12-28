@@ -2,7 +2,7 @@
 type: Decision
 title: 자리봄 로컬 개발 환경 · 구독 Claude의 Opus로 운영과 같은 자료에서 다듬기
 description: 로컬 개발 서버가 모든 차례를 구독 Claude 명령줄의 Opus 5.6으로 답하고 운영 DB를 로컬 전용 역할로 운영과 같은 범위로 쓰게 한 결정과 구조, 운영과 남은 차이, 개선 루프의 로컬 방식, 토큰 사용량 기록, 한계와 남은 결정
-timestamp: '2026-12-24T18:40:00+09:00'
+timestamp: '2026-12-28T11:41:00+09:00'
 tags: [commercial-district, agent, llm, local-development, loop, decision]
 ---
 
@@ -130,6 +130,7 @@ tags: [commercial-district, agent, llm, local-development, loop, decision]
 - 명령줄을 거친 속도와 토큰은 API의 값이 아니다. 운영의 제한 시간(서버 함수 60초) 안에 Opus가 답할 수 있는지는 API로 재야 안다.
 - 로컬에서 다듬은 프롬프트와 조회 안내는 운영의 Gemini에도 그대로 나간다. Gemini에서는 오류 없이 답하는지만 보므로, Gemini의 답이 전보다 나빠져도 놓칠 수 있다.
 - 확인하면서 운영의 질문 기록에 테스트 표시가 없는 행 두 개가 남았다.
+- 이 개발 컴퓨터의 Claude 명령줄에는 조직이 관리하는 보안 지침이 적용돼, 이름·연락처·상세 주소가 보이는 입력에는 경고로만 답한다(2026년 12월 28일 확인). 그래서 상세 주소가 적힌 매물 캡처는 로컬의 Opus로 확인할 수 없다. 주소를 동 이름까지만 적은 가짜 매물 화면은 일곱 값을 모두 맞게 읽었다. 의도해 둔 장치라 우회하지 않으며, 운영의 API에는 해당하지 않는다. 자세한 것은 [첫 입구 결정](jaribom-first-entry.md#limits)에 있다.
 
 ## 남은 결정
 

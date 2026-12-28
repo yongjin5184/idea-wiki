@@ -2,6 +2,7 @@
 
 ## 2026-12-28
 
+* **Creation** — [자리봄 대화의 첫 입구](wiki/decisions/jaribom-first-entry.md): 사용자가 대화를 시작하는 쉬운 행동 하나를 공개 전에 만들기로 정했고, 매물 캡처와 주소 두 갈래로 ‘내 자리’에 저장하게 구현해 main에 합쳤다. 쓰론 관찰, 합의한 설계, 로컬에서 확인하지 못한 것, 이용약관·개인정보 처리방침·계정 삭제·선택 동의, 서브 에이전트를 쓸 만한 곳의 검토를 함께 적었다. [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 32절, [제품 구상](wiki/ideas/startup-site-watch.md)의 현황, [로컬 개발 환경](wiki/decisions/jaribom-local-opus-environment.md)의 한계, [사업계획서](wiki/decisions/commercial-district-business-plan.md) 2.1절도 고쳤다.
 * **Update** — [57회차](wiki/experiments/jaribom-first-user/20261228-0719-test-4-local.md)의 고친 결과를 적었다. 승인자(GPT)가 두 건을 승인했고 두 커밋으로 main에 합쳤다(J-462, J-481). [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md)와 [제품 구상](wiki/ideas/startup-site-watch.md)의 현황도 56회차의 것과 함께 고쳤다.
 * **Creation** — [자리봄 첫 사용자 테스트 57회차](wiki/experiments/jaribom-first-user/20261228-0719-test-4-local.md): 술집 예비 창업자(4번 인물)가 실제 고민을 섞어 물었다. 합정동만 조건부로 남겼고, J-462가 재현됐고 J-480~J-482를 더했다.
 * **Creation** — [자리봄 첫 사용자 테스트 56회차](wiki/experiments/jaribom-first-user/20261227-2335-test-5-local.md): 실제 예비 사장님들의 입지 고민으로 5번 인물(점심 밥집 예비 창업자)을 만들어 첫 실행을 돌렸다. 새 문제 J-474~J-479를 모두 고쳐 main에 합쳤고, 5번을 테스터 순서에 더했다(사용자 결정).
