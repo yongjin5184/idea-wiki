@@ -1,5 +1,9 @@
 # 연대기
 
+## 2026-12-29
+
+* **Creation** — [쓰론 대화 표본으로 본 답변 방식과 자리봄 답변 원칙 제안](wiki/research/jaribom-answer-ux.md): 쓰론의 한 대화에서 이어 물은 질문 6개의 처리를 관찰(확인한 것, 확인하지 못한 것, 추론을 구분)하고, 자리봄 화면에서 한 작업(운영 반영과 반영 전을 구분)과 확정되지 않은 답변 원칙 제안, 신당역 카페 가상 예시를 적었다. [제품 구상](wiki/ideas/startup-site-watch.md)의 진행 상황과 관련 문서, [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 14절에서 연결했다.
+
 ## 2026-12-28
 
 * **Creation** — [자리봄 대화의 첫 입구](wiki/decisions/jaribom-first-entry.md): 사용자가 대화를 시작하는 쉬운 행동 하나를 공개 전에 만들기로 정했고, 매물 캡처와 주소 두 갈래로 ‘내 자리’에 저장하게 구현해 main에 합쳤다. 쓰론 관찰, 합의한 설계, 로컬에서 확인하지 못한 것, 이용약관·개인정보 처리방침·계정 삭제·선택 동의, 서브 에이전트를 쓸 만한 곳의 검토를 함께 적었다. [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 32절, [제품 구상](wiki/ideas/startup-site-watch.md)의 현황, [로컬 개발 환경](wiki/decisions/jaribom-local-opus-environment.md)의 한계, [사업계획서](wiki/decisions/commercial-district-business-plan.md) 2.1절도 고쳤다.
