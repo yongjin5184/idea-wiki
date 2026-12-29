@@ -2,6 +2,7 @@
 
 ## 2026-12-29
 
+* **Update** — [쓰론 대화 표본으로 본 답변 방식과 자리봄 답변 원칙](wiki/research/jaribom-answer-ux.md): 같은 날 자리봄 답변 화면에 적용한 것을 적고 원칙 열 가지를 적용과 제안으로 나눴다. 질문별 답 형식, 문장별 줄 바꿈, 답 끝의 접힌 출처 한 곳, 지도 위 제목·요약과 조작 뒤 같은 숫자를 되풀이하던 줄, 개수 답 아래 접힌 동별 수와 모인 구역을 없앤 이유, 범위가 달라질 때의 예외 안내, 후속 질문 맥락의 보존을 담았다. 사용자가 전한 쓰론의 글 모양과 출처 자리 관찰을 덧붙였고 제목에서 ‘제안’을 뺐다. [제품 구상](wiki/ideas/startup-site-watch.md)의 진행 상황과 [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 14절도 고쳤다.
 * **Creation** — [쓰론 대화 표본으로 본 답변 방식과 자리봄 답변 원칙 제안](wiki/research/jaribom-answer-ux.md): 쓰론의 한 대화에서 이어 물은 질문 6개의 처리를 관찰(확인한 것, 확인하지 못한 것, 추론을 구분)하고, 자리봄 화면에서 한 작업(운영 반영과 반영 전을 구분)과 확정되지 않은 답변 원칙 제안, 신당역 카페 가상 예시를 적었다. [제품 구상](wiki/ideas/startup-site-watch.md)의 진행 상황과 관련 문서, [개발 인수인계](wiki/decisions/commercial-district-chat-handoff.md) 14절에서 연결했다.
 
 ## 2026-12-28
